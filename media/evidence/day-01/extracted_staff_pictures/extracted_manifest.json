@@ -1,0 +1,562 @@
+[
+  {
+    "index": 1,
+    "name": "YAB CHOW KON YEOW",
+    "filename": "YAB CHOW KON YEOW.jpg",
+    "filepath": "D:\\GitHub\\uitm-course\\IML310\\progress\\logbook-images\\Day-01\\extracted_staff_pictures\\YAB CHOW KON YEOW.jpg",
+    "role": "PENGERUSI LEMBAGA PENGARAH PPAPP",
+    "department": "Pengurusan Tertinggi",
+    "coordinates": {
+      "x": 4760,
+      "y": 850,
+      "width": 340,
+      "height": 420
+    }
+  },
+  {
+    "index": 2,
+    "name": "YB HENG LEE LEE",
+    "filename": "YB HENG LEE LEE.jpg",
+    "filepath": "D:\\GitHub\\uitm-course\\IML310\\progress\\logbook-images\\Day-01\\extracted_staff_pictures\\YB HENG LEE LEE.jpg",
+    "role": "TIMBALAN PENGERUSI LEMBAGA PENGARAH PPAPP",
+    "department": "Pengurusan Tertinggi",
+    "coordinates": {
+      "x": 4740,
+      "y": 1310,
+      "width": 340,
+      "height": 430
+    }
+  },
+  {
+    "index": 3,
+    "name": "PUAN NORLINA BINTI AHMAD",
+    "filename": "PUAN NORLINA BINTI AHMAD.jpg",
+    "filepath": "D:\\GitHub\\uitm-course\\IML310\\progress\\logbook-images\\Day-01\\extracted_staff_pictures\\PUAN NORLINA BINTI AHMAD.jpg",
+    "role": "PENGARAH",
+    "department": "Pengurusan Tertinggi",
+    "coordinates": {
+      "x": 4730,
+      "y": 1740,
+      "width": 340,
+      "height": 440
+    }
+  },
+  {
+    "index": 4,
+    "name": "NORMA BINTI ABDULLAH @ OMAR",
+    "filename": "NORMA BINTI ABDULLAH @ OMAR.jpg",
+    "filepath": "D:\\GitHub\\uitm-course\\IML310\\progress\\logbook-images\\Day-01\\extracted_staff_pictures\\NORMA BINTI ABDULLAH @ OMAR.jpg",
+    "role": "KETUA BAHAGIAN / PEN. PUSTAKAWAN KANAN",
+    "department": "Bahagian Khidmat Pengurusan",
+    "coordinates": {
+      "x": 720,
+      "y": 2480,
+      "width": 330,
+      "height": 420
+    }
+  },
+  {
+    "index": 5,
+    "name": "MURNIWATI BINTI ROSLANI",
+    "filename": "MURNIWATI BINTI ROSLANI.jpg",
+    "filepath": "D:\\GitHub\\uitm-course\\IML310\\progress\\logbook-images\\Day-01\\extracted_staff_pictures\\MURNIWATI BINTI ROSLANI.jpg",
+    "role": "PENOLONG PEGAWAI TADBIR",
+    "department": "Unit Pentadbiran & Sumber Manusia",
+    "coordinates": {
+      "x": 460,
+      "y": 4350,
+      "width": 320,
+      "height": 410
+    }
+  },
+  {
+    "index": 6,
+    "name": "NOOR NAJIHAH BINTI HARUN",
+    "filename": "NOOR NAJIHAH BINTI HARUN.jpg",
+    "filepath": "D:\\GitHub\\uitm-course\\IML310\\progress\\logbook-images\\Day-01\\extracted_staff_pictures\\NOOR NAJIHAH BINTI HARUN.jpg",
+    "role": "PENOLONG AKAUNTAN",
+    "department": "Unit Kewangan",
+    "coordinates": {
+      "x": 840,
+      "y": 4330,
+      "width": 320,
+      "height": 410
+    }
+  },
+  {
+    "index": 7,
+    "name": "NURUL HIDAYAH BINTI YUSOF",
+    "filename": "NURUL HIDAYAH BINTI YUSOF.jpg",
+    "filepath": "D:\\GitHub\\uitm-course\\IML310\\progress\\logbook-images\\Day-01\\extracted_staff_pictures\\NURUL HIDAYAH BINTI YUSOF.jpg",
+    "role": "PENOLONG AKAUNTAN",
+    "department": "Unit Kewangan",
+    "coordinates": {
+      "x": 1260,
+      "y": 4330,
+      "width": 330,
+      "height": 410
+    }
+  },
+  {
+    "index": 8,
+    "name": "NORAHANIN BINTI HUSSAIN",
+    "filename": "NORAHANIN BINTI HUSSAIN.jpg",
+    "filepath": "D:\\GitHub\\uitm-course\\IML310\\progress\\logbook-images\\Day-01\\extracted_staff_pictures\\NORAHANIN BINTI HUSSAIN.jpg",
+    "role": "PEMBANTU TADBIR (P/O) KANAN",
+    "department": "Unit Pentadbiran & Sumber Manusia",
+    "coordinates": {
+      "x": 470,
+      "y": 5170,
+      "width": 320,
+      "height": 410
+    }
+  },
+  {
+    "index": 9,
+    "name": "NUR SYAZWANY BINTI MAHAYADDIN",
+    "filename": "NUR SYAZWANY BINTI MAHAYADDIN.jpg",
+    "filepath": "D:\\GitHub\\uitm-course\\IML310\\progress\\logbook-images\\Day-01\\extracted_staff_pictures\\NUR SYAZWANY BINTI MAHAYADDIN.jpg",
+    "role": "PEMBANTU TADBIR (P/O)",
+    "department": "Unit Pentadbiran & Sumber Manusia",
+    "coordinates": {
+      "x": 860,
+      "y": 5170,
+      "width": 320,
+      "height": 410
+    }
+  },
+  {
+    "index": 10,
+    "name": "MAIZOL BINTI ABDULLAH",
+    "filename": "MAIZOL BINTI ABDULLAH.jpg",
+    "filepath": "D:\\GitHub\\uitm-course\\IML310\\progress\\logbook-images\\Day-01\\extracted_staff_pictures\\MAIZOL BINTI ABDULLAH.jpg",
+    "role": "PEMBANTU AKAUNTAN",
+    "department": "Unit Kewangan",
+    "coordinates": {
+      "x": 1260,
+      "y": 5170,
+      "width": 320,
+      "height": 410
+    }
+  },
+  {
+    "index": 11,
+    "name": "SYARIFUL NAHAR BIN MAT SAAD",
+    "filename": "SYARIFUL NAHAR BIN MAT SAAD.jpg",
+    "filepath": "D:\\GitHub\\uitm-course\\IML310\\progress\\logbook-images\\Day-01\\extracted_staff_pictures\\SYARIFUL NAHAR BIN MAT SAAD.jpg",
+    "role": "KETUA BAHAGIAN / PUSTAKAWAN KANAN",
+    "department": "Bahagian Pengurusan dan Pembangunan Koleksi",
+    "coordinates": {
+      "x": 2020,
+      "y": 2470,
+      "width": 330,
+      "height": 420
+    }
+  },
+  {
+    "index": 12,
+    "name": "NOR HAYATI BINTI YUSOF",
+    "filename": "NOR HAYATI BINTI YUSOF.jpg",
+    "filepath": "D:\\GitHub\\uitm-course\\IML310\\progress\\logbook-images\\Day-01\\extracted_staff_pictures\\NOR HAYATI BINTI YUSOF.jpg",
+    "role": "PENOLONG PUSTAKAWAN KANAN",
+    "department": "Bahagian Pengurusan dan Pembangunan Koleksi",
+    "coordinates": {
+      "x": 2020,
+      "y": 3700,
+      "width": 330,
+      "height": 410
+    }
+  },
+  {
+    "index": 13,
+    "name": "HAZRAWATY BINTI MUSTAPHA",
+    "filename": "HAZRAWATY BINTI MUSTAPHA.jpg",
+    "filepath": "D:\\GitHub\\uitm-course\\IML310\\progress\\logbook-images\\Day-01\\extracted_staff_pictures\\HAZRAWATY BINTI MUSTAPHA.jpg",
+    "role": "PENOLONG PUSTAKAWAN KANAN (PEROLEHAN)",
+    "department": "Unit Perolehan Koleksi",
+    "coordinates": {
+      "x": 2450,
+      "y": 3700,
+      "width": 330,
+      "height": 410
+    }
+  },
+  {
+    "index": 14,
+    "name": "ZIRA MAZLINNA BINTI ZAHARI",
+    "filename": "ZIRA MAZLINNA BINTI ZAHARI.jpg",
+    "filepath": "D:\\GitHub\\uitm-course\\IML310\\progress\\logbook-images\\Day-01\\extracted_staff_pictures\\ZIRA MAZLINNA BINTI ZAHARI.jpg",
+    "role": "PEMBANTU PUSTAKAWAN",
+    "department": "Unit Perolehan Koleksi",
+    "coordinates": {
+      "x": 1860,
+      "y": 4340,
+      "width": 320,
+      "height": 410
+    }
+  },
+  {
+    "index": 15,
+    "name": "FAIZAH BINTI CHE DON",
+    "filename": "FAIZAH BINTI CHE DON.jpg",
+    "filepath": "D:\\GitHub\\uitm-course\\IML310\\progress\\logbook-images\\Day-01\\extracted_staff_pictures\\FAIZAH BINTI CHE DON.jpg",
+    "role": "PEMBANTU PUSTAKAWAN",
+    "department": "Unit Perolehan Koleksi",
+    "coordinates": {
+      "x": 2290,
+      "y": 4340,
+      "width": 320,
+      "height": 410
+    }
+  },
+  {
+    "index": 16,
+    "name": "HASLIZA BINTI ABD MAJID",
+    "filename": "HASLIZA BINTI ABD MAJID.jpg",
+    "filepath": "D:\\GitHub\\uitm-course\\IML310\\progress\\logbook-images\\Day-01\\extracted_staff_pictures\\HASLIZA BINTI ABD MAJID.jpg",
+    "role": "PEMBANTU PUSTAKAWAN KANAN (TEKNIKAL)",
+    "department": "Unit Pendokumentasian dan Teknikal",
+    "coordinates": {
+      "x": 2460,
+      "y": 5160,
+      "width": 330,
+      "height": 410
+    }
+  },
+  {
+    "index": 17,
+    "name": "PARMESWARAN A_L BALASUBRAMANIAM",
+    "filename": "PARMESWARAN A_L BALASUBRAMANIAM.jpg",
+    "filepath": "D:\\GitHub\\uitm-course\\IML310\\progress\\logbook-images\\Day-01\\extracted_staff_pictures\\PARMESWARAN A_L BALASUBRAMANIAM.jpg",
+    "role": "PEMBANTU PUSTAKAWAN",
+    "department": "Unit Pendokumentasian dan Teknikal",
+    "coordinates": {
+      "x": 1860,
+      "y": 5160,
+      "width": 320,
+      "height": 410
+    }
+  },
+  {
+    "index": 18,
+    "name": "AZIZAH BINTI ZAINON",
+    "filename": "AZIZAH BINTI ZAINON.jpg",
+    "filepath": "D:\\GitHub\\uitm-course\\IML310\\progress\\logbook-images\\Day-01\\extracted_staff_pictures\\AZIZAH BINTI ZAINON.jpg",
+    "role": "KETUA BAHAGIAN / PUSTAKAWAN KANAN",
+    "department": "Bahagian Perancangan dan Pembangunan",
+    "coordinates": {
+      "x": 3280,
+      "y": 2470,
+      "width": 330,
+      "height": 420
+    }
+  },
+  {
+    "index": 19,
+    "name": "AKMAL BIN JAFFRI",
+    "filename": "AKMAL BIN JAFFRI.jpg",
+    "filepath": "D:\\GitHub\\uitm-course\\IML310\\progress\\logbook-images\\Day-01\\extracted_staff_pictures\\AKMAL BIN JAFFRI.jpg",
+    "role": "PENOLONG PUSTAKAWAN",
+    "department": "Bahagian Perancangan dan Pembangunan",
+    "coordinates": {
+      "x": 3280,
+      "y": 4320,
+      "width": 330,
+      "height": 410
+    }
+  },
+  {
+    "index": 20,
+    "name": "ZARIMI BIN KAMIS",
+    "filename": "ZARIMI BIN KAMIS.jpg",
+    "filepath": "D:\\GitHub\\uitm-course\\IML310\\progress\\logbook-images\\Day-01\\extracted_staff_pictures\\ZARIMI BIN KAMIS.jpg",
+    "role": "PEMBANTU PUSTAKAWAN",
+    "department": "Bahagian Perancangan dan Pembangunan",
+    "coordinates": {
+      "x": 3120,
+      "y": 5150,
+      "width": 320,
+      "height": 410
+    }
+  },
+  {
+    "index": 21,
+    "name": "NORASHIKIN BINTI AHMAD SOID",
+    "filename": "NORASHIKIN BINTI AHMAD SOID.jpg",
+    "filepath": "D:\\GitHub\\uitm-course\\IML310\\progress\\logbook-images\\Day-01\\extracted_staff_pictures\\NORASHIKIN BINTI AHMAD SOID.jpg",
+    "role": "PEMBANTU PUSTAKAWAN",
+    "department": "Bahagian Perancangan dan Pembangunan",
+    "coordinates": {
+      "x": 3520,
+      "y": 5150,
+      "width": 320,
+      "height": 410
+    }
+  },
+  {
+    "index": 22,
+    "name": "ASMAH BINTI AHMAD",
+    "filename": "ASMAH BINTI AHMAD.jpg",
+    "filepath": "D:\\GitHub\\uitm-course\\IML310\\progress\\logbook-images\\Day-01\\extracted_staff_pictures\\ASMAH BINTI AHMAD.jpg",
+    "role": "KETUA BAHAGIAN / PEN. PEGAWAI TEKNOLOGI MAKLUMAT",
+    "department": "Bahagian Teknologi Maklumat",
+    "coordinates": {
+      "x": 4000,
+      "y": 4310,
+      "width": 330,
+      "height": 420
+    }
+  },
+  {
+    "index": 23,
+    "name": "JOHARI BIN SALLEH",
+    "filename": "JOHARI BIN SALLEH.jpg",
+    "filepath": "D:\\GitHub\\uitm-course\\IML310\\progress\\logbook-images\\Day-01\\extracted_staff_pictures\\JOHARI BIN SALLEH.jpg",
+    "role": "PENOLONG PEGAWAI TEKNOLOGI MAKLUMAT",
+    "department": "Bahagian Teknologi Maklumat",
+    "coordinates": {
+      "x": 4400,
+      "y": 4310,
+      "width": 330,
+      "height": 420
+    }
+  },
+  {
+    "index": 24,
+    "name": "HAIRUL FIKRI BIN OMAR",
+    "filename": "HAIRUL FIKRI BIN OMAR.jpg",
+    "filepath": "D:\\GitHub\\uitm-course\\IML310\\progress\\logbook-images\\Day-01\\extracted_staff_pictures\\HAIRUL FIKRI BIN OMAR.jpg",
+    "role": "PENOLONG PEGAWAI TEKNOLOGI MAKLUMAT",
+    "department": "Bahagian Teknologi Maklumat",
+    "coordinates": {
+      "x": 4000,
+      "y": 5130,
+      "width": 330,
+      "height": 410
+    }
+  },
+  {
+    "index": 25,
+    "name": "MOHD FADLY BIN MOHD ISMAIL",
+    "filename": "MOHD FADLY BIN MOHD ISMAIL.jpg",
+    "filepath": "D:\\GitHub\\uitm-course\\IML310\\progress\\logbook-images\\Day-01\\extracted_staff_pictures\\MOHD FADLY BIN MOHD ISMAIL.jpg",
+    "role": "JURUTEKNIK KOMPUTER",
+    "department": "Bahagian Teknologi Maklumat",
+    "coordinates": {
+      "x": 4400,
+      "y": 5130,
+      "width": 330,
+      "height": 410
+    }
+  },
+  {
+    "index": 26,
+    "name": "ZAIRUL IFTARSANI BIN ZULKIFLE",
+    "filename": "ZAIRUL IFTARSANI BIN ZULKIFLE.jpg",
+    "filepath": "D:\\GitHub\\uitm-course\\IML310\\progress\\logbook-images\\Day-01\\extracted_staff_pictures\\ZAIRUL IFTARSANI BIN ZULKIFLE.jpg",
+    "role": "JURUTEKNIK KOMPUTER",
+    "department": "Bahagian Teknologi Maklumat",
+    "coordinates": {
+      "x": 4200,
+      "y": 5500,
+      "width": 330,
+      "height": 410
+    }
+  },
+  {
+    "index": 27,
+    "name": "AZARIAH BINTI AHMAD",
+    "filename": "AZARIAH BINTI AHMAD.jpg",
+    "filepath": "D:\\GitHub\\uitm-course\\IML310\\progress\\logbook-images\\Day-01\\extracted_staff_pictures\\AZARIAH BINTI AHMAD.jpg",
+    "role": "KETUA BAHAGIAN / PEN. PUSTAKAWAN KANAN",
+    "department": "Bahagian Perkhidmatan dan Perpustakaan Maklumat",
+    "coordinates": {
+      "x": 5320,
+      "y": 3690,
+      "width": 330,
+      "height": 420
+    }
+  },
+  {
+    "index": 28,
+    "name": "UMMIL KHAIRIAH BINTI AZHAR",
+    "filename": "UMMIL KHAIRIAH BINTI AZHAR.jpg",
+    "filepath": "D:\\GitHub\\uitm-course\\IML310\\progress\\logbook-images\\Day-01\\extracted_staff_pictures\\UMMIL KHAIRIAH BINTI AZHAR.jpg",
+    "role": "PENOLONG PUSTAKAWAN KANAN",
+    "department": "Bahagian Perkhidmatan dan Perpustakaan Maklumat",
+    "coordinates": {
+      "x": 5970,
+      "y": 3670,
+      "width": 330,
+      "height": 420
+    }
+  },
+  {
+    "index": 29,
+    "name": "NUR FATIN INSYIRAH BINTI ZULKEFLY",
+    "filename": "NUR FATIN INSYIRAH BINTI ZULKEFLY.jpg",
+    "filepath": "D:\\GitHub\\uitm-course\\IML310\\progress\\logbook-images\\Day-01\\extracted_staff_pictures\\NUR FATIN INSYIRAH BINTI ZULKEFLY.jpg",
+    "role": "PENOLONG PUSTAKAWAN",
+    "department": "Bahagian Perkhidmatan dan Perpustakaan Maklumat",
+    "coordinates": {
+      "x": 5130,
+      "y": 4290,
+      "width": 330,
+      "height": 410
+    }
+  },
+  {
+    "index": 30,
+    "name": "SABARIAH BINTI AYUB",
+    "filename": "SABARIAH BINTI AYUB.jpg",
+    "filepath": "D:\\GitHub\\uitm-course\\IML310\\progress\\logbook-images\\Day-01\\extracted_staff_pictures\\SABARIAH BINTI AYUB.jpg",
+    "role": "PEMBANTU PUSTAKAWAN (RUJUKAN)",
+    "department": "Unit Perkhidmatan Perpustakaan - Rujukan",
+    "coordinates": {
+      "x": 5540,
+      "y": 4300,
+      "width": 330,
+      "height": 410
+    }
+  },
+  {
+    "index": 31,
+    "name": "BADROL HISHAM BIN BONYAAMIN",
+    "filename": "BADROL HISHAM BIN BONYAAMIN.jpg",
+    "filepath": "D:\\GitHub\\uitm-course\\IML310\\progress\\logbook-images\\Day-01\\extracted_staff_pictures\\BADROL HISHAM BIN BONYAAMIN.jpg",
+    "role": "PEMBANTU PUSTAKAWAN (SIRKULASI)",
+    "department": "Unit Perkhidmatan Perpustakaan - Sirkulasi",
+    "coordinates": {
+      "x": 5980,
+      "y": 4750,
+      "width": 330,
+      "height": 410
+    }
+  },
+  {
+    "index": 32,
+    "name": "RAJA IZZAD IZZUDDIN BIN RAJA ASAHAR NAZAR SHAH",
+    "filename": "RAJA IZZAD IZZUDDIN BIN RAJA ASAHAR NAZAR SHAH.jpg",
+    "filepath": "D:\\GitHub\\uitm-course\\IML310\\progress\\logbook-images\\Day-01\\extracted_staff_pictures\\RAJA IZZAD IZZUDDIN BIN RAJA ASAHAR NAZAR SHAH.jpg",
+    "role": "PEMBANTU PUSTAKAWAN",
+    "department": "Unit Perkhidmatan Perpustakaan - Sirkulasi",
+    "coordinates": {
+      "x": 5540,
+      "y": 5120,
+      "width": 330,
+      "height": 410
+    }
+  },
+  {
+    "index": 33,
+    "name": "MANJA BINTI AWANG",
+    "filename": "MANJA BINTI AWANG.jpg",
+    "filepath": "D:\\GitHub\\uitm-course\\IML310\\progress\\logbook-images\\Day-01\\extracted_staff_pictures\\MANJA BINTI AWANG.jpg",
+    "role": "PEMBANTU PUSTAKAWAN KANAN",
+    "department": "Unit Gerakan Literasi",
+    "coordinates": {
+      "x": 1800,
+      "y": 5160,
+      "width": 330,
+      "height": 410
+    }
+  },
+  {
+    "index": 34,
+    "name": "AHMAD ZAINI EFFANDY BIN MAT YUSOP",
+    "filename": "AHMAD ZAINI EFFANDY BIN MAT YUSOP.jpg",
+    "filepath": "D:\\GitHub\\uitm-course\\IML310\\progress\\logbook-images\\Day-01\\extracted_staff_pictures\\AHMAD ZAINI EFFANDY BIN MAT YUSOP.jpg",
+    "role": "KETUA BAHAGIAN / PEN. PUSTAKAWAN KANAN",
+    "department": "Bahagian Rangkaian Perpustakaan",
+    "coordinates": {
+      "x": 7390,
+      "y": 3670,
+      "width": 330,
+      "height": 420
+    }
+  },
+  {
+    "index": 35,
+    "name": "SABRINA BINTI ABDUL RASHID",
+    "filename": "SABRINA BINTI ABDUL RASHID.jpg",
+    "filepath": "D:\\GitHub\\uitm-course\\IML310\\progress\\logbook-images\\Day-01\\extracted_staff_pictures\\SABRINA BINTI ABDUL RASHID.jpg",
+    "role": "PENOLONG PUSTAKAWAN KANAN (TIMUR LAUT)",
+    "department": "PPAPP @ Daerah Timur Laut",
+    "coordinates": {
+      "x": 6420,
+      "y": 4280,
+      "width": 330,
+      "height": 410
+    }
+  },
+  {
+    "index": 36,
+    "name": "KALAIVEHNI A_P MOGAN",
+    "filename": "KALAIVEHNI A_P MOGAN.jpg",
+    "filepath": "D:\\GitHub\\uitm-course\\IML310\\progress\\logbook-images\\Day-01\\extracted_staff_pictures\\KALAIVEHNI A_P MOGAN.jpg",
+    "role": "PENOLONG PUSTAKAWAN (SEBERANG PERAI SELATAN)",
+    "department": "PPAPP @ Daerah Seberang Perai Selatan",
+    "coordinates": {
+      "x": 6760,
+      "y": 4280,
+      "width": 330,
+      "height": 410
+    }
+  },
+  {
+    "index": 37,
+    "name": "NURAISYAH HAJJAR BINTI ISMAIL",
+    "filename": "NURAISYAH HAJJAR BINTI ISMAIL.jpg",
+    "filepath": "D:\\GitHub\\uitm-course\\IML310\\progress\\logbook-images\\Day-01\\extracted_staff_pictures\\NURAISYAH HAJJAR BINTI ISMAIL.jpg",
+    "role": "PENOLONG PUSTAKAWAN",
+    "department": "Bahagian Rangkaian Perpustakaan",
+    "coordinates": {
+      "x": 7150,
+      "y": 4280,
+      "width": 330,
+      "height": 410
+    }
+  },
+  {
+    "index": 38,
+    "name": "MOHD SYAHRIL BIN ALAIDIN",
+    "filename": "MOHD SYAHRIL BIN ALAIDIN.jpg",
+    "filepath": "D:\\GitHub\\uitm-course\\IML310\\progress\\logbook-images\\Day-01\\extracted_staff_pictures\\MOHD SYAHRIL BIN ALAIDIN.jpg",
+    "role": "PENOLONG PUSTAKAWAN (BARAT DAYA)",
+    "department": "PPAPP @ Daerah Barat Daya",
+    "coordinates": {
+      "x": 7500,
+      "y": 4280,
+      "width": 330,
+      "height": 410
+    }
+  },
+  {
+    "index": 39,
+    "name": "AMIRUL BIN AHMAD",
+    "filename": "AMIRUL BIN AHMAD.jpg",
+    "filepath": "D:\\GitHub\\uitm-course\\IML310\\progress\\logbook-images\\Day-01\\extracted_staff_pictures\\AMIRUL BIN AHMAD.jpg",
+    "role": "PEMBANTU PUSTAKAWAN",
+    "department": "Bahagian Rangkaian Perpustakaan",
+    "coordinates": {
+      "x": 7950,
+      "y": 5100,
+      "width": 330,
+      "height": 410
+    }
+  },
+  {
+    "index": 40,
+    "name": "SOHAIME BIN ABU HASSAN",
+    "filename": "SOHAIME BIN ABU HASSAN.jpg",
+    "filepath": "D:\\GitHub\\uitm-course\\IML310\\progress\\logbook-images\\Day-01\\extracted_staff_pictures\\SOHAIME BIN ABU HASSAN.jpg",
+    "role": "PEMBANTU PUSTAKAWAN KANAN (TIMUR LAUT)",
+    "department": "PPAPP @ Daerah Timur Laut",
+    "coordinates": {
+      "x": 8350,
+      "y": 5100,
+      "width": 330,
+      "height": 410
+    }
+  }
+]

@@ -1,0 +1,326 @@
+[
+  {
+    "id": "dir_norlina",
+    "name": "Norlina binti Hj. Ahmad",
+    "role": "PENGARAH",
+    "grade": "GRED S54 / S12",
+    "department": "Bahagian Khidmat Pengurusan",
+    "image_filename": "dir_norlina.png",
+    "image_rel_path": "enhanced_portraits/dir_norlina.png"
+  },
+  {
+    "id": "kp_norma",
+    "name": "Norma binti Abdullah @ Omar",
+    "role": "KETUA BAHAGIAN / PUSTAKAWAN",
+    "grade": "GRED S48 / S9",
+    "department": "Bahagian Khidmat Pengurusan",
+    "image_filename": "kp_norma.png",
+    "image_rel_path": "enhanced_portraits/kp_norma.png"
+  },
+  {
+    "id": "kp_hidayah",
+    "name": "Nurul Hidayah binti Yusof",
+    "role": "PENOLONG AKAUNTAN",
+    "grade": "GRED W29 / W5",
+    "department": "Unit Kewangan",
+    "image_filename": "kp_hidayah.png",
+    "image_rel_path": "enhanced_portraits/kp_hidayah.png"
+  },
+  {
+    "id": "kp_najihah",
+    "name": "Noor Najihah binti Harun",
+    "role": "PENOLONG AKAUNTAN",
+    "grade": "GRED W32 / W6",
+    "department": "Unit Kewangan",
+    "image_filename": "kp_najihah.png",
+    "image_rel_path": "enhanced_portraits/kp_najihah.png"
+  },
+  {
+    "id": "kp_maizol",
+    "name": "Maizol binti Abdullah",
+    "role": "PEMBANTU AKAUNTAN",
+    "grade": "GRED W19 / W2",
+    "department": "Unit Kewangan",
+    "image_filename": "kp_maizol.png",
+    "image_rel_path": "enhanced_portraits/kp_maizol.png"
+  },
+  {
+    "id": "kp_norahanin",
+    "name": "Norahanin binti Hussain",
+    "role": "PEMBANTU TADBIR (P/O)",
+    "grade": "GRED N22 / N2",
+    "department": "Unit Pentadbiran & Sumber Manusia",
+    "image_filename": "kp_norahanin.png",
+    "image_rel_path": "enhanced_portraits/kp_norahanin.png"
+  },
+  {
+    "id": "kp_syazwany",
+    "name": "Nur Syazwany binti Mahayaddin",
+    "role": "PEMBANTU TADBIR (P/O)",
+    "grade": "GRED N22 / N2",
+    "department": "Unit Pentadbiran & Sumber Manusia",
+    "image_filename": "kp_syazwany.png",
+    "image_rel_path": "enhanced_portraits/kp_syazwany.png"
+  },
+  {
+    "id": "bppk_syariful",
+    "name": "Syariful Nahar bin Mat Saad",
+    "role": "KETUA BAHAGIAN / PUSTAKAWAN",
+    "grade": "GRED S44 / S10",
+    "department": "Bahagian Pengurusan Dan Pembangunan Koleksi",
+    "image_filename": "bppk_syariful.png",
+    "image_rel_path": "enhanced_portraits/bppk_syariful.png"
+  },
+  {
+    "id": "bppk_hayati",
+    "name": "Nor Hayati binti Yusof",
+    "role": "PENOLONG PUSTAKAWAN",
+    "grade": "GRED S29 / S6",
+    "department": "Bahagian Pengurusan Dan Pembangunan Koleksi",
+    "image_filename": "bppk_hayati.png",
+    "image_rel_path": "enhanced_portraits/bppk_hayati.png"
+  },
+  {
+    "id": "bppk_hazrawaty",
+    "name": "Hazrawaty binti Mustapha",
+    "role": "PENOLONG PUSTAKAWAN KANAN",
+    "grade": "GRED S29 / S6",
+    "department": "Unit Perolehan Koleksi",
+    "image_filename": "bppk_hazrawaty.png",
+    "image_rel_path": "enhanced_portraits/bppk_hazrawaty.png"
+  },
+  {
+    "id": "bppk_zira",
+    "name": "Zira Mazlinna binti Zahari",
+    "role": "PEMBANTU PUSTAKAWAN",
+    "grade": "GRED S22 / S2",
+    "department": "Unit Perolehan Koleksi",
+    "image_filename": "bppk_zira.png",
+    "image_rel_path": "enhanced_portraits/bppk_zira.png"
+  },
+  {
+    "id": "bppk_faizah",
+    "name": "Faizah binti Che Don",
+    "role": "PEMBANTU PUSTAKAWAN",
+    "grade": "GRED S22 / S2",
+    "department": "Unit Perolehan Koleksi",
+    "image_filename": "bppk_faizah.png",
+    "image_rel_path": "enhanced_portraits/bppk_faizah.png"
+  },
+  {
+    "id": "bppk_hasliza",
+    "name": "Hasliza binti Abd Majid",
+    "role": "PEMBANTU PUSTAKAWAN",
+    "grade": "GRED S26 / S3",
+    "department": "Unit Pendokumentasian Dan Teknikal",
+    "image_filename": "bppk_hasliza.png",
+    "image_rel_path": "enhanced_portraits/bppk_hasliza.png"
+  },
+  {
+    "id": "bppk_parmeswaran",
+    "name": "Parmeswaran A/L Balasubramaniam",
+    "role": "PEMBANTU PUSTAKAWAN",
+    "grade": "GRED S19 / S1",
+    "department": "Unit Pendokumentasian Dan Teknikal",
+    "image_filename": "bppk_parmeswaran.png",
+    "image_rel_path": "enhanced_portraits/bppk_parmeswaran.png"
+  },
+  {
+    "id": "bpp_azizah",
+    "name": "Azizah binti Zainon",
+    "role": "KETUA BAHAGIAN / PUSTAKAWAN",
+    "grade": "GRED S44 / S10",
+    "department": "Bahagian Perancangan Dan Pembangunan",
+    "image_filename": "bpp_azizah.png",
+    "image_rel_path": "enhanced_portraits/bpp_azizah.png"
+  },
+  {
+    "id": "bpp_zarimi",
+    "name": "Zarimi bin Kamis",
+    "role": "PEMBANTU PUSTAKAWAN",
+    "grade": "GRED S22 / S2",
+    "department": "Bahagian Perancangan Dan Pembangunan",
+    "image_filename": "bpp_zarimi.png",
+    "image_rel_path": "enhanced_portraits/bpp_zarimi.png"
+  },
+  {
+    "id": "bpp_norashikin",
+    "name": "Norashikin binti Ahmad Soid",
+    "role": "PEMBANTU PUSTAKAWAN",
+    "grade": "GRED S19 / S1",
+    "department": "Bahagian Perancangan Dan Pembangunan",
+    "image_filename": "bpp_norashikin.png",
+    "image_rel_path": "enhanced_portraits/bpp_norashikin.png"
+  },
+  {
+    "id": "btm_asmah",
+    "name": "Asmah binti Ahmad",
+    "role": "KETUA BAHAGIAN / PEN. PEGAWAI TM",
+    "grade": "GRED FA32 / FA6",
+    "department": "Bahagian Teknologi Maklumat",
+    "image_filename": "btm_asmah.png",
+    "image_rel_path": "enhanced_portraits/btm_asmah.png"
+  },
+  {
+    "id": "btm_hairul",
+    "name": "Hairul Fikri bin Omar",
+    "role": "PENOLONG PEGAWAI TM",
+    "grade": "GRED FA29 / FA5",
+    "department": "Bahagian Teknologi Maklumat",
+    "image_filename": "btm_hairul.png",
+    "image_rel_path": "enhanced_portraits/btm_hairul.png"
+  },
+  {
+    "id": "btm_johari",
+    "name": "Johari bin Salleh",
+    "role": "PENOLONG PEGAWAI TM",
+    "grade": "GRED FA29 / FA5",
+    "department": "Bahagian Teknologi Maklumat",
+    "image_filename": "btm_johari.png",
+    "image_rel_path": "enhanced_portraits/btm_johari.png"
+  },
+  {
+    "id": "btm_fadly",
+    "name": "Mohd Fadly bin Mohd Ismail",
+    "role": "JURUTEKNIK KOMPUTER",
+    "grade": "GRED FT22 / FT2",
+    "department": "Bahagian Teknologi Maklumat",
+    "image_filename": "btm_fadly.png",
+    "image_rel_path": "enhanced_portraits/btm_fadly.png"
+  },
+  {
+    "id": "btm_iftarsani",
+    "name": "Zairul Iftarsani bin Zulkifle",
+    "role": "JURUTEKNIK KOMPUTER",
+    "grade": "GRED FT19 / FT1",
+    "department": "Bahagian Teknologi Maklumat",
+    "image_filename": "btm_iftarsani.png",
+    "image_rel_path": "enhanced_portraits/btm_iftarsani.png"
+  },
+  {
+    "id": "btm_irwani",
+    "name": "Irwani binti Ismail",
+    "role": "PEMBANTU PUSTAKAWAN",
+    "grade": "GRED S19 / S1",
+    "department": "Bahagian Teknologi Maklumat",
+    "image_filename": "btm_irwani.png",
+    "image_rel_path": "enhanced_portraits/btm_irwani.png"
+  },
+  {
+    "id": "bppm_azariah",
+    "name": "Azariah binti Ahmad",
+    "role": "KETUA BAHAGIAN / PEN. PUSTAKAWAN",
+    "grade": "GRED S29 / S6",
+    "department": "Bahagian Perkhidmatan Dan Perpustakaan Maklumat",
+    "image_filename": "bppm_azariah.png",
+    "image_rel_path": "enhanced_portraits/bppm_azariah.png"
+  },
+  {
+    "id": "bppm_ummil",
+    "name": "Ummil Khairiah binti Azhar",
+    "role": "PENOLONG PUSTAKAWAN",
+    "grade": "GRED S29 / S6",
+    "department": "Bahagian Perkhidmatan Dan Perpustakaan Maklumat",
+    "image_filename": "bppm_ummil.png",
+    "image_rel_path": "enhanced_portraits/bppm_ummil.png"
+  },
+  {
+    "id": "bppm_badrol",
+    "name": "Badrol Hisham bin Bonyaamin",
+    "role": "PEMBANTU PUSTAKAWAN",
+    "grade": "GRED S22 / S2",
+    "department": "Unit Sirkulasi",
+    "image_filename": "bppm_badrol.png",
+    "image_rel_path": "enhanced_portraits/bppm_badrol.png"
+  },
+  {
+    "id": "bppm_rizzad",
+    "name": "Raja Izzad Izzuddin bin Raja Asahar Nazar Shah",
+    "role": "PEMBANTU PUSTAKAWAN",
+    "grade": "GRED S26 / S3",
+    "department": "Unit Sirkulasi",
+    "image_filename": "bppm_rizzad.png",
+    "image_rel_path": "enhanced_portraits/bppm_rizzad.png"
+  },
+  {
+    "id": "bppm_mirwazi",
+    "name": "Mohd Mirwazi Assuad bin Kamaruddin",
+    "role": "PEMBANTU PUSTAKAWAN",
+    "grade": "GRED S22 / S2",
+    "department": "Unit Sirkulasi",
+    "image_filename": "bppm_mirwazi.png",
+    "image_rel_path": "enhanced_portraits/bppm_mirwazi.png"
+  },
+  {
+    "id": "bppm_sabariah",
+    "name": "Sabariah binti Ayub",
+    "role": "PEMBANTU PUSTAKAWAN",
+    "grade": "GRED S26 / S3",
+    "department": "Unit Rujukan",
+    "image_filename": "bppm_sabariah.png",
+    "image_rel_path": "enhanced_portraits/bppm_sabariah.png"
+  },
+  {
+    "id": "bppm_manja",
+    "name": "Manja binti Awang",
+    "role": "PEMBANTU PUSTAKAWAN",
+    "grade": "GRED S22 / S2",
+    "department": "Unit Gerakan Literasi",
+    "image_filename": "bppm_manja.png",
+    "image_rel_path": "enhanced_portraits/bppm_manja.png"
+  },
+  {
+    "id": "bppm_syarifah",
+    "name": "Syarifah binti Yussof",
+    "role": "PEMBANTU PUSTAKAWAN",
+    "grade": "GRED S22 / S2",
+    "department": "Unit Gerakan Literasi",
+    "image_filename": "bppm_syarifah.png",
+    "image_rel_path": "enhanced_portraits/bppm_syarifah.png"
+  },
+  {
+    "id": "brp_zaini",
+    "name": "Ahmad Zaini Effandy bin Mat Yusop",
+    "role": "KETUA BAHAGIAN / PEN. PUSTAKAWAN",
+    "grade": "GRED S29 / S6",
+    "department": "Bahagian Rangkaian Perpustakaan",
+    "image_filename": "brp_zaini.png",
+    "image_rel_path": "enhanced_portraits/brp_zaini.png"
+  },
+  {
+    "id": "brp_amirul",
+    "name": "Amirul bin Ahmad",
+    "role": "PEMBANTU PUSTAKAWAN",
+    "grade": "GRED S22 / S2",
+    "department": "Bahagian Rangkaian Perpustakaan",
+    "image_filename": "brp_amirul.png",
+    "image_rel_path": "enhanced_portraits/brp_amirul.png"
+  },
+  {
+    "id": "brp_rossilawati",
+    "name": "Rossilawati binti Abd. Rahim",
+    "role": "PEMBANTU PUSTAKAWAN",
+    "grade": "GRED S22 / S2",
+    "department": "Bahagian Rangkaian Perpustakaan",
+    "image_filename": "brp_rossilawati.png",
+    "image_rel_path": "enhanced_portraits/brp_rossilawati.png"
+  },
+  {
+    "id": "brp_rufida",
+    "name": "Rufida binti Mahmud",
+    "role": "PEMBANTU PUSTAKAWAN",
+    "grade": "GRED S19 / S1",
+    "department": "Bahagian Rangkaian Perpustakaan",
+    "image_filename": "brp_rufida.png",
+    "image_rel_path": "enhanced_portraits/brp_rufida.png"
+  },
+  {
+    "id": "brp_sohaime",
+    "name": "Sohaime bin Abu Hassan",
+    "role": "PEMBANTU PUSTAKAWAN",
+    "grade": "GRED S26 / S3",
+    "department": "PPAPP @ Daerah Timur Laut",
+    "image_filename": "brp_sohaime.png",
+    "image_rel_path": "enhanced_portraits/brp_sohaime.png"
+  }
+]
