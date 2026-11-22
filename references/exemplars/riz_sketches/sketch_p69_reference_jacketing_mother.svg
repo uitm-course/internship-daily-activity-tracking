@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 680" width="100%" height="100%">
+  <defs>
+    <style>
+      .title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 20px; font-weight: bold; fill: #1e293b; }
+      .subtitle { font-family: 'Segoe UI', Arial, sans-serif; font-size: 15px; font-weight: 600; fill: #334155; }
+      .label { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; fill: #0f172a; }
+      .desc { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13px; fill: #475569; }
+      .box { fill: #f8fafc; stroke: #334155; stroke-width: 2; rx: 6px; }
+      .table-header { fill: #f1f5f9; font-weight: bold; font-size: 13px; fill: #1e293b; }
+    </style>
+  </defs>
+
+  <rect width="100%" height="100%" fill="#ffffff" rx="8" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="30" y="40" class="title">Logbook Appendix Page 69 — Technical Processing Specifications</text>
+
+  <!-- Left: Jacketing & Reference Books -->
+  <g transform="translate(40, 75)">
+    <rect x="0" y="0" width="340" height="560" fill="#f8fafc" rx="8" stroke="#e2e8f0"/>
+    
+    <!-- Section C: Book Jacketing -->
+    <g transform="translate(20, 25)">
+      <text x="0" y="0" class="subtitle">(C) Book Jacketing</text>
+      <rect x="0" y="15" width="300" height="40" fill="#eff6ff" stroke="#3b82f6" rx="4"/>
+      <text x="12" y="40" class="label" font-weight="600" fill="#1d4ed8">→ For books priced RM100 and above.</text>
+    </g>
+
+    <!-- Separator -->
+    <line x1="20" y1="100" x2="320" y2="100" stroke="#cbd5e1" stroke-width="1"/>
+
+    <!-- Section D: Reference Books -->
+    <g transform="translate(20, 125)">
+      <text x="0" y="0" class="subtitle">(D)* Reference Books</text>
+      
+      <!-- Spine Label Diagram -->
+      <g transform="translate(30, 20)">
+        <rect x="0" y="0" width="80" height="100" fill="#ffffff" stroke="#0f172a" stroke-width="2" rx="4"/>
+        <line x1="0" y1="33" x2="80" y2="33" stroke="#cbd5e1"/>
+        <line x1="0" y1="66" x2="80" y2="66" stroke="#cbd5e1"/>
+        <text x="35" y="24" class="label" font-weight="bold">R</text>
+        <text x="14" y="54" class="label" font-weight="bold">633.73</text>
+        <text x="25" y="88" class="label" font-weight="bold">FAI</text>
+        
+        <!-- Annotations -->
+        <line x1="85" y1="22" x2="115" y2="22" stroke="#64748b" stroke-width="1.5"/>
+        <text x="120" y="26" class="desc">→ Reference indicator</text>
+
+        <line x1="85" y1="52" x2="115" y2="52" stroke="#64748b" stroke-width="1.5"/>
+        <text x="120" y="56" class="desc">→ DDC Call Number</text>
+
+        <line x1="85" y1="85" x2="115" y2="85" stroke="#64748b" stroke-width="1.5"/>
+        <text x="120" y="89" class="desc">→ Author Cutter / Code</text>
+      </g>
+
+      <!-- Chop mark requirement -->
+      <g transform="translate(10, 150)">
+        <text x="0" y="0" class="label" font-weight="600">Two chop marks made on:</text>
+        <text x="15" y="22" class="desc">• Title page</text>
+        <text x="15" y="42" class="desc">• Final page</text>
+
+        <!-- Rubber Stamp Facsimile -->
+        <g transform="translate(10, 65)">
+          <rect x="0" y="0" width="240" height="55" fill="#fdf2f8" stroke="#be185d" stroke-width="2.5" rx="4"/>
+          <rect x="4" y="4" width="232" height="47" fill="none" stroke="#be185d" stroke-width="1"/>
+          <text x="32" y="26" class="label" font-weight="bold" fill="#be185d" font-size="13px">UNTUK RUJUKAN SAHAJA</text>
+          <text x="44" y="44" class="label" font-weight="bold" fill="#be185d" font-size="13px">FOR REFERENCE ONLY</text>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- Right: IBU / MOTHER Chief Copy -->
+  <g transform="translate(420, 75)">
+    <rect x="0" y="0" width="340" height="560" fill="#f8fafc" rx="8" stroke="#e2e8f0"/>
+    <text x="20" y="30" class="subtitle">(E) IBU / MOTHER (Master Copy)</text>
+    <text x="20" y="55" class="desc">Each book has the chief copy.</text>
+    <text x="20" y="75" class="desc">Usually placed at PUSAT @ Seberang Jaya.</text>
+    <text x="20" y="95" class="desc">Below is the routing tracking stamp used to</text>
+    <text x="20" y="115" class="desc">signify processing status:</text>
+
+    <!-- Table Form Facsimile -->
+    <g transform="translate(20, 140)">
+      <rect x="0" y="0" width="300" height="150" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+      
+      <!-- Columns: PROSES (150px) | NAMA (80px) | TARIKH (70px) -->
+      <line x1="150" y1="0" x2="150" y2="150" stroke="#334155" stroke-width="1.5"/>
+      <line x1="230" y1="0" x2="230" y2="150" stroke="#334155" stroke-width="1.5"/>
+      
+      <!-- Header -->
+      <rect x="0" y="0" width="300" height="35" fill="#f1f5f9"/>
+      <line x1="0" y1="35" x2="300" y2="35" stroke="#334155" stroke-width="2"/>
+      <text x="45" y="23" class="table-header">PROSES</text>
+      <text x="170" y="23" class="table-header">NAMA</text>
+      <text x="242" y="23" class="table-header">TARIKH</text>
+
+      <!-- Row 1: Penerimaan -->
+      <line x1="0" y1="73" x2="300" y2="73" stroke="#cbd5e1" stroke-width="1"/>
+      <text x="15" y="58" class="label" font-size="13px">Penerimaan</text>
+
+      <!-- Row 2: Katalog / Add Item -->
+      <line x1="0" y1="112" x2="300" y2="112" stroke="#cbd5e1" stroke-width="1"/>
+      <text x="15" y="97" class="label" font-size="13px">Katalog / Add Item</text>
+
+      <!-- Row 3: Pemeriksaan / Proses -->
+      <text x="15" y="136" class="label" font-size="13px">Pemeriksaan / Proses</text>
+    </g>
+
+    <!-- Stamp Facsimile in right section -->
+    <g transform="translate(45, 340)">
+      <rect x="0" y="0" width="250" height="60" fill="#fdf2f8" stroke="#be185d" stroke-width="2.5" rx="4"/>
+      <rect x="4" y="4" width="242" height="52" fill="none" stroke="#be185d" stroke-width="1"/>
+      <text x="35" y="28" class="label" font-weight="bold" fill="#be185d" font-size="13px">UNTUK RUJUKAN SAHAJA</text>
+      <text x="47" y="48" class="label" font-weight="bold" fill="#be185d" font-size="13px">FOR REFERENCE ONLY</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 680" width="100%" height="100%">
+  <defs>
+    <style>
+      .title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 20px; font-weight: bold; fill: #1e293b; }
+      .subtitle { font-family: 'Segoe UI', Arial, sans-serif; font-size: 15px; font-weight: 600; fill: #334155; }
+      .label { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; fill: #0f172a; }
+      .wire-text { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13px; font-weight: 600; }
+      .box { fill: #f8fafc; stroke: #334155; stroke-width: 2; rx: 6px; }
+      .arrow { stroke: #64748b; stroke-width: 2; fill: none; marker-end: url(#arrow68); }
+    </style>
+    <marker id="arrow68" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#64748b" />
+    </marker>
+  </defs>
+
+  <rect width="100%" height="100%" fill="#ffffff" rx="8" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="30" y="40" class="title">Logbook Appendix Page 68 — RJ45 Cable &amp; Library Hierarchy</text>
+
+  <!-- Left: RJ45 Cable -->
+  <g transform="translate(40, 75)">
+    <rect x="0" y="0" width="340" height="560" fill="#f8fafc" rx="8" stroke="#e2e8f0"/>
+    <text x="20" y="30" class="subtitle">(F) RJ45 Cable Pinout (T568B)</text>
+
+    <!-- 8 Wires -->
+    <!-- 1: White-Orange -->
+    <rect x="30" y="55" width="110" height="18" fill="#ffedd5" stroke="#ea580c" stroke-dasharray="6 4" stroke-width="2" rx="3"/>
+    <text x="155" y="70" class="wire-text" fill="#c2410c">1. orange lines (W-O)</text>
+
+    <!-- 2: Orange -->
+    <rect x="30" y="85" width="110" height="18" fill="#ea580c" rx="3"/>
+    <text x="155" y="100" class="wire-text" fill="#c2410c">2. orange full</text>
+
+    <!-- 3: White-Green -->
+    <rect x="30" y="115" width="110" height="18" fill="#dcfce7" stroke="#16a34a" stroke-dasharray="6 4" stroke-width="2" rx="3"/>
+    <text x="155" y="130" class="wire-text" fill="#15803d">3. green lines (W-G)</text>
+
+    <!-- 4: Blue -->
+    <rect x="30" y="145" width="110" height="18" fill="#2563eb" rx="3"/>
+    <text x="155" y="160" class="wire-text" fill="#1d4ed8">4. blue</text>
+
+    <!-- 5: White-Blue -->
+    <rect x="30" y="175" width="110" height="18" fill="#dbeafe" stroke="#2563eb" stroke-dasharray="6 4" stroke-width="2" rx="3"/>
+    <text x="155" y="190" class="wire-text" fill="#1d4ed8">5. blue lines (W-B)</text>
+
+    <!-- 6: Green -->
+    <rect x="30" y="205" width="110" height="18" fill="#16a34a" rx="3"/>
+    <text x="155" y="220" class="wire-text" fill="#15803d">6. green</text>
+
+    <!-- 7: White-Brown -->
+    <rect x="30" y="235" width="110" height="18" fill="#fef3c7" stroke="#78350f" stroke-dasharray="6 4" stroke-width="2" rx="3"/>
+    <text x="155" y="250" class="wire-text" fill="#78350f">7. brown lines (W-Br)</text>
+
+    <!-- 8: Brown -->
+    <rect x="30" y="265" width="110" height="18" fill="#78350f" rx="3"/>
+    <text x="155" y="280" class="wire-text" fill="#78350f">8. brown</text>
+
+    <!-- Modular Jack Plug & Crimper Diagram -->
+    <g transform="translate(60, 315)">
+      <text x="0" y="0" class="subtitle" font-size="13px">Connector Insertion &amp; Crimper</text>
+      <!-- Cable -->
+      <rect x="10" y="25" width="60" height="20" fill="#94a3b8" rx="2"/>
+      <line x1="70" y1="35" x2="95" y2="35" stroke="#0f172a" stroke-width="2"/>
+      <!-- RJ45 Plug -->
+      <path d="M 95,15 L 145,15 L 145,55 L 95,55 L 95,45 L 85,45 L 85,25 L 95,25 Z" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+      <!-- Locking Tab -->
+      <path d="M 120,55 L 135,75 L 145,75" fill="none" stroke="#334155" stroke-width="2"/>
+      <!-- Insertion Arrow -->
+      <line x1="40" y1="80" x2="130" y2="80" class="arrow" stroke="#dc2626"/>
+      <text x="35" y="105" class="label" font-size="12px" fill="#dc2626">Push cable fully into jack pins</text>
+      <text x="35" y="125" class="label" font-size="12px" fill="#334155">Clamp with RJ45 crimper tool</text>
+    </g>
+  </g>
+
+  <!-- Right: Library Hierarchy -->
+  <g transform="translate(420, 75)">
+    <rect x="0" y="0" width="340" height="560" fill="#f8fafc" rx="8" stroke="#e2e8f0"/>
+    <text x="20" y="30" class="subtitle">(G) LIBRARY HIERARCHY</text>
+
+    <!-- Node 1: PUSAT (HQ) -->
+    <g transform="translate(30, 50)">
+      <rect x="0" y="0" width="130" height="50" class="box" fill="#eff6ff" stroke="#2563eb"/>
+      <text x="18" y="30" class="label" font-weight="bold" fill="#1e40af">PUSAT</text>
+      <!-- Icon HQ Building -->
+      <g transform="translate(160, 5)">
+        <rect x="0" y="0" width="40" height="40" fill="#cbd5e1" stroke="#334155" stroke-width="1.5"/>
+        <line x1="0" y1="10" x2="40" y2="10" stroke="#334155"/>
+        <line x1="0" y1="20" x2="40" y2="20" stroke="#334155"/>
+        <line x1="0" y1="30" x2="40" y2="30" stroke="#334155"/>
+        <text x="48" y="25" class="wire-text">HQ (Seberang Jaya)</text>
+      </g>
+    </g>
+
+    <line x1="95" y1="150" x2="95" y2="175" class="arrow"/>
+
+    <!-- Node 2: CAWANGAN -->
+    <g transform="translate(30, 150)">
+      <rect x="0" y="0" width="130" height="50" class="box" fill="#eff6ff" stroke="#2563eb"/>
+      <text x="10" y="30" class="label" font-weight="bold" fill="#1e40af">CAWANGAN</text>
+      <!-- Icon Branch -->
+      <g transform="translate(160, 5)">
+        <path d="M 0,15 L 20,0 L 40,15 L 40,40 L 0,40 Z" fill="#e2e8f0" stroke="#334155" stroke-width="1.5"/>
+        <text x="48" y="25" class="wire-text">Branch (e.g. Bertam)</text>
+      </g>
+    </g>
+
+    <line x1="95" y1="250" x2="95" y2="275" class="arrow"/>
+
+    <!-- Node 3: PEKAN -->
+    <g transform="translate(30, 250)">
+      <rect x="0" y="0" width="130" height="50" class="box" fill="#eff6ff" stroke="#2563eb"/>
+      <text x="18" y="30" class="label" font-weight="bold" fill="#1e40af">PEKAN</text>
+      <!-- Icon Town -->
+      <g transform="translate(160, 5)">
+        <rect x="0" y="10" width="40" height="30" fill="#e2e8f0" stroke="#334155" stroke-width="1.5"/>
+        <polygon points="-5,10 20,-2 45,10" fill="#cbd5e1" stroke="#334155" stroke-width="1.5"/>
+        <text x="48" y="25" class="wire-text">Town (e.g. Bagan Ajam)</text>
+      </g>
+    </g>
+
+    <line x1="95" y1="350" x2="95" y2="375" class="arrow"/>
+
+    <!-- Node 4: PUSAT BELI-BELAH -->
+    <g transform="translate(30, 350)">
+      <rect x="0" y="0" width="130" height="50" class="box" fill="#eff6ff" stroke="#2563eb"/>
+      <text x="5" y="22" class="label" font-weight="bold" font-size="12px" fill="#1e40af">PUSAT</text>
+      <text x="5" y="38" class="label" font-weight="bold" font-size="12px" fill="#1e40af">BELI-BELAH</text>
+      <!-- Icon Mall -->
+      <g transform="translate(160, 5)">
+        <rect x="0" y="5" width="45" height="35" fill="#f1f5f9" stroke="#334155" stroke-width="1.5"/>
+        <path d="M 0,5 L 22,-5 L 45,5 Z" fill="#e2e8f0" stroke="#334155"/>
+        <rect x="15" y="20" width="15" height="20" fill="#3b82f6" opacity="0.4"/>
+        <text x="52" y="25" class="wire-text">Mall (e.g. AEON Alma, Komtar)</text>
+      </g>
+    </g>
+
+    <line x1="95" y1="450" x2="95" y2="475" class="arrow"/>
+
+    <!-- Node 5: DESA -->
+    <g transform="translate(30, 450)">
+      <rect x="0" y="0" width="130" height="50" class="box" fill="#eff6ff" stroke="#2563eb"/>
+      <text x="24" y="30" class="label" font-weight="bold" fill="#1e40af">DESA</text>
+      <!-- Icon Village Hut -->
+      <g transform="translate(160, 5)">
+        <polygon points="5,15 20,2 35,15" fill="#fed7aa" stroke="#78350f" stroke-width="1.5"/>
+        <rect x="10" y="15" width="20" height="15" fill="#ffedd5" stroke="#78350f" stroke-width="1.5"/>
+        <line x1="8" y1="30" x2="8" y2="38" stroke="#78350f" stroke-width="2"/>
+        <line x1="32" y1="30" x2="32" y2="38" stroke="#78350f" stroke-width="2"/>
+        <text x="48" y="25" class="wire-text">Village / Rural (e.g. Penanti)</text>
+      </g>
+    </g>
+  </g>
+</svg>

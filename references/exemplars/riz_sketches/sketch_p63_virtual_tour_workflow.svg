@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 680" width="100%" height="100%">
+  <defs>
+    <style>
+      .title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 20px; font-weight: bold; fill: #1e293b; }
+      .subtitle { font-family: 'Segoe UI', Arial, sans-serif; font-size: 15px; font-weight: 600; fill: #334155; }
+      .label { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; fill: #0f172a; }
+      .box { fill: #f8fafc; stroke: #3b82f6; stroke-width: 2; rx: 8px; }
+      .decision { fill: #fef3c7; stroke: #f59e0b; stroke-width: 2; }
+      .action-pass { fill: #dcfce7; stroke: #16a34a; stroke-width: 2; rx: 6px; }
+      .action-fail { fill: #fee2e2; stroke: #dc2626; stroke-width: 2; rx: 6px; }
+      .num { font-weight: bold; fill: #1d4ed8; font-size: 15px; }
+      .arrow { stroke: #64748b; stroke-width: 2; fill: none; marker-end: url(#arrowhead); }
+    </style>
+    <marker id="arrowhead" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#64748b" />
+    </marker>
+  </defs>
+
+  <rect width="100%" height="100%" fill="#ffffff" rx="8" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="30" y="40" class="title">Projek Khas II — Protocol / Workflow</text>
+  <text x="30" y="65" class="subtitle">Logbook Appendix Page 63 (Facsimile Diagram)</text>
+
+  <!-- Workflow Steps Column -->
+  <g transform="translate(60, 95)">
+    <!-- Step 1 -->
+    <rect x="0" y="0" width="300" height="42" class="box"/>
+    <text x="15" y="26" class="num">①</text>
+    <text x="40" y="26" class="label" font-weight="600">Identify shoot points</text>
+
+    <line x1="150" y1="42" x2="150" y2="58" class="arrow"/>
+
+    <!-- Step 2 -->
+    <rect x="0" y="60" width="300" height="42" class="box"/>
+    <text x="15" y="86" class="num">②</text>
+    <text x="40" y="86" class="label" font-weight="600">Mark shoot points</text>
+
+    <line x1="150" y1="102" x2="150" y2="118" class="arrow"/>
+
+    <!-- Step 3 -->
+    <rect x="0" y="120" width="300" height="42" class="box"/>
+    <text x="15" y="146" class="num">③</text>
+    <text x="40" y="146" class="label" font-weight="600">Shoot the pictures</text>
+
+    <line x1="150" y1="162" x2="150" y2="178" class="arrow"/>
+
+    <!-- Step 4 -->
+    <rect x="0" y="180" width="300" height="42" class="box"/>
+    <text x="15" y="206" class="num">④</text>
+    <text x="40" y="206" class="label" font-weight="600">Rename files</text>
+
+    <line x1="150" y1="222" x2="150" y2="238" class="arrow"/>
+
+    <!-- Step 5 -->
+    <rect x="0" y="240" width="300" height="42" class="box"/>
+    <text x="15" y="266" class="num">⑤</text>
+    <text x="40" y="266" class="label" font-weight="600">Classify and Catalogue</text>
+
+    <line x1="150" y1="282" x2="150" y2="298" class="arrow"/>
+
+    <!-- Step 6 -->
+    <rect x="0" y="300" width="300" height="42" class="box"/>
+    <text x="15" y="326" class="num">⑥</text>
+    <text x="40" y="326" class="label" font-weight="600">Program</text>
+
+    <line x1="150" y1="342" x2="150" y2="358" class="arrow"/>
+
+    <!-- Step 7 -->
+    <rect x="0" y="360" width="300" height="42" class="box"/>
+    <text x="15" y="386" class="num">⑦</text>
+    <text x="40" y="386" class="label" font-weight="600">Publish</text>
+
+    <line x1="150" y1="402" x2="150" y2="418" class="arrow"/>
+
+    <!-- Step 8: Audit -->
+    <rect x="0" y="420" width="300" height="42" class="box" stroke="#d97706"/>
+    <text x="15" y="446" class="num" fill="#b45309">⑧</text>
+    <text x="40" y="446" class="label" font-weight="bold" fill="#b45309">Audit</text>
+  </g>
+
+  <!-- Right: Audit Branches -->
+  <g transform="translate(420, 480)">
+    <!-- Pass branch -->
+    <path d="M -60,35 L 40,0" class="arrow" stroke="#16a34a"/>
+    <rect x="50" y="-20" width="240" height="42" class="action-pass"/>
+    <text x="65" y="6" class="label" font-weight="bold" fill="#15803d">If pass → PUSH</text>
+
+    <!-- Fail branch -->
+    <path d="M -60,40 L 40,70" class="arrow" stroke="#dc2626"/>
+    <rect x="50" y="50" width="240" height="42" class="action-fail"/>
+    <text x="65" y="76" class="label" font-weight="bold" fill="#b91c1c">If not → Fix it and audit again</text>
+    
+    <!-- Loopback arrow from fail to Audit -->
+    <path d="M 290,70 Q 320,70 320,40 Q 320,10 180,10" fill="none" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4 3"/>
+  </g>
+
+  <!-- Repository Badge at Bottom -->
+  <g transform="translate(60, 600)">
+    <rect x="0" y="0" width="680" height="45" fill="#f1f5f9" rx="8" stroke="#cbd5e1" stroke-width="1"/>
+    <text x="20" y="28" class="label" font-weight="bold" fill="#334155">Repository:</text>
+    <text x="120" y="28" class="label" fill="#2563eb" text-decoration="underline">github.com/aplikasi-perpustakaan</text>
+  </g>
+</svg>
