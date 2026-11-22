@@ -1001,3 +1001,366 @@ def build_chapter_3(doc):
 
 
 print("Chapter 3 builder appended.")
+
+# ---------------------------------------------------------------------------
+# Chapter 4: Learning Outcomes and Achievements
+# ---------------------------------------------------------------------------
+
+def build_chapter_4(doc):
+    """Builds Chapter 4: Learning Outcomes and Achievements matching senior exemplar."""
+    print("Building Chapter 4: Learning Outcomes and Achievements...")
+    
+    add_heading_1(doc, "CHAPTER 4: LEARNING OUTCOMES AND ACHIEVEMENTS")
+    
+    # Introductory overview paragraph (Senior report signature feature)
+    add_body_p(doc, "This chapter discusses what was learnt, personal growth experienced, and the professional accomplishments achieved during the eight-week industrial training at Perbadanan Perpustakaan Awam Pulau Pinang (PPAPP). The discussion connects the activities, tasks, and responsibilities detailed in Chapter 3 with the theoretical knowledge, practical skills, and professional values gained throughout the placement. It demonstrates how engagement in technical cataloguing, ICT maintenance, frontline circulation, reference inquiries, community outreach, and the virtual tour project contributed to comprehensive professional development. In addition, this chapter provides an analytical comparative matrix between academic and public library paradigms, highlights major accomplishments, and evaluates operational challenges overcome.")
+    
+    add_heading_2(doc, "4.1 Reflection on Learning Outcomes")
+    add_body_p(doc, "The industrial training program is structured to fulfill the Course Learning Outcomes (CLOs) of IML310, linking psychomotor execution (CLO1), cognitive process explanation (CLO2), problem-solving proposals (CLO3), and affective workplace interaction (CLO4). Table 4.1 synthesizes the operational activities executed across departments with their direct learning outcomes.")
+    
+    # Table 4.1 Learning Outcomes by Department (Senior Table 3 style)
+    add_table_title(doc, 5, "Summary of Learning Outcomes by Department – PPAPP Industrial Training")
+    t_lo_data = [
+        ("Week / Department", "Key Tasks and Activities", "Main Learning Outcomes (Knowledge, Skills, Attitude)"),
+        ("Week 1:\nUnit Pendokumentasian dan Teknikal", "Creating and editing MARC21/RDA bibliographic records in Koha ILS; assigning DDC 23rd edition class numbers; Sears subject indexing; ownership stamping, 2.5 cm labeling, RFID theft strip insertion, and polypropylene jacketing.", "Deepened mastery of bibliographic metadata standards; recognized the necessity of zero-error data input for OPAC discoverability; acquired manual dexterity and speed in physical preservation; cultivated high attention to detail."),
+        ("Week 2:\nBahagian Teknologi Maklumat (BTM)", "Performing workstation dust blow-out, 8GB DDR4 RAM and PSU upgrades; deploying disk images using Acronis via Ventoy UEFI USB; fabricating TIA/EIA-568B Cat6 RJ45 cables; monitoring Koha server access logs.", "Gained practical troubleshooting capability in PC hardware diagnostics; mastered rapid automated OS deployment; developed precision in network cable crimping and continuity testing; appreciated the foundational role of ICT in modern libraries."),
+        ("Week 3:\nUnit Sirkulasi (Circulation)", "Managing loan, return, and renewal transactions within 3-minute KPI; clearing 24-hour drive-through drop boxes; collecting overdue fines; assisting patrons on touchscreen WebOPAC kiosks; arranging new book displays.", "Honed frontline customer service and de-escalation skills; increased confidence when communicating with diverse patrons; developed speed in barcode/RFID scanning; understood the critical interdependence between circulation and cataloguing."),
+        ("Week 4:\nBahagian Rangkaian Perpustakaan", "Deploying to regional community branches (Penanti, Bertam, Bagan Ajam); analyzing localized collection profiles matching the 45:35:10:10 language quota; processing branch transit crates.", "Gained insights into community-specific information needs; observed how regional branches reduce economic barriers for rural families; appreciated supply chain logistics in multi-branch public library networks."),
+        ("Weeks 3-4:\nProgram Galakan Membaca (Outreach)", "Conducting puppet storytelling at SK Permatang Pasir; organizing encyclopedia treasure hunt games and registering 50+ new student memberships at SK Macang Bubok reading carnival.", "Developed public speaking and group facilitation abilities; learned creative approaches to engage young children; recognized the social responsibility of public libraries in fostering early literacy."),
+        ("Week 5:\nBahagian Perkhidmatan Perpustakaan (HQ)", "Staffing the Level 2 Reference Desk; retrieving rare historical materials from the closed Malaysiana archive; enforcing Copyright Act 1987 compliance during copying; systematic stack shelf-reading.", "Mastered reference interview techniques for academic and historical inquiries; developed respect for archival handling and cultural preservation; understood legal copyright boundaries; acquired discipline in shelf-reading."),
+        ("Week 6:\nProgram Galakan Membaca (Merdeka)", "Curating the National Day historical exhibition in the lobby; displaying independence hero biographies; coordinating children’s colouring contests and secondary school Merdeka history quizzes.", "Enhanced event management, exhibition curation, and community engagement skills; strengthened teamwork under holiday crowd pressures; demonstrated pride in national historical heritage."),
+        ("Weeks 7-8:\nUnit Projek Khas & ICT", "Planning, capturing, and producing the 360-degree virtual tour of the PPAPP branch network; dual-fisheye panoramic photography on levelling tripod; equirectangular stitching; hotspot linking; QR portal production.", "Mastered immersive digital media capture and web authoring; demonstrated project management, initiative, and technical creativity; produced a lasting institutional asset promoting public library accessibility.")
+    ]
+    t_lo = doc.add_table(rows=len(t_lo_data), cols=3)
+    style_table(t_lo, col_widths=[1.5, 2.5, 2.7], header_bg="F2F2F2")
+    for r_idx, r_data in enumerate(t_lo_data):
+        t_lo.rows[r_idx].cells[0].paragraphs[0].text = r_data[0]
+        t_lo.rows[r_idx].cells[1].paragraphs[0].text = r_data[1]
+        t_lo.rows[r_idx].cells[2].paragraphs[0].text = r_data[2]
+    style_table(t_lo, col_widths=[1.5, 2.5, 2.7], header_bg="F2F2F2")
+    
+    add_heading_2(doc, "4.2 Personal Growth, Skills Enhancement and Professional Development")
+    add_body_p(doc, "The eight-week attachment facilitated profound personal, technical, and professional growth, enabling the trainee to evolve from a routine operator into an analytical, adaptable information professional.")
+    
+    add_heading_3(doc, "4.2.1 Personal Growth")
+    add_body_p(doc, "Working across dynamic public library environments expanded the trainee’s adaptability, emotional intelligence, and resilience. Interacting daily with public patrons of varying ages and backgrounds developed heightened empathy and cultural sensitivity. The experience instilled greater confidence in presenting ideas to executive management and handling unexpected operational pressures with composure.")
+    
+    add_heading_3(doc, "4.2.2 Skills Enhancement")
+    add_body_p(doc, "Technical proficiencies in Koha ILS, MARC21 tagging, DDC classification, hardware diagnostics, and network termination were significantly sharpened. Simultaneously, soft skills including public speaking, team coordination, conflict resolution, and instructional guidance were systematically honed during outreach carnivals and frontline service shifts.")
+    
+    add_heading_3(doc, "4.2.3 Professional Development")
+    add_body_p(doc, "The most impactful dimension of professional development was the opportunity to compare academic library systems with state public library administration. Having served for eighteen years at UiTM PTAR, the trainee possessed deep institutional familiarity with university library operations. Operating within PPAPP highlighted striking systemic divergences across user demographics, classification paradigms, collection policies, and community engagement models, as systematically analyzed in Table 4.2.")
+    
+    # Table 4.2 Comparative Matrix
+    add_table_title(doc, 6, "Comparative Operational Matrix: Academic Library (UiTM PTAR) vs. State Public Library (PPAPP)")
+    t_comp_data = [
+        ("Operational Dimension", "Academic Library (UiTM PTAR)", "State Public Library (PPAPP)"),
+        ("Primary User Demographics", "Homogeneous scholarly community consisting of undergraduate and postgraduate students, faculty lecturers, academic researchers, and university staff.", "Highly heterogeneous general public spanning infants, primary/secondary school pupils, college students, working adults, homemakers, and retirees."),
+        ("Classification Scheme", "Library of Congress Classification (LCC): Alphanumeric notation providing highly granular subject differentiation suited for specialized academic research.", "Dewey Decimal Classification (DDC): Decimal numeric notation optimized for intuitive public self-service, open browsing, and broad disciplinary grouping."),
+        ("Collection Development Mandate", "Curriculum-aligned academic monographs, peer-reviewed journals, reference treatises, course reserves, and subscribed electronic scholarly databases.", "Popular multilingual reading materials governed by strict state language quotas (45% Malay, 35% English, 10% Chinese, 10% Tamil), lifelong learning guides, and local history."),
+        ("Circulation & Access Policy", "Restricted institutional borrowing based on university identification; structured loan quotas aligned with academic standing (undergraduate, postgrad, faculty).", "Open public borrowing for all registered citizens upon presentation of MyKad; standard loan quota of 10 books for 21 days with 24/7 drive-through drop-box access."),
+        ("Information Literacy & Outreach", "Specialized academic information literacy classes, EndNote citation workshops, research consultation, and faculty liaison services.", "Community literacy carnivals, school puppet storytelling, mobile library bus deployments, school holiday competitions, and national day cultural exhibitions."),
+        ("Special Archival Focus", "University institutional repository, faculty publications, theses, dissertations, and historical institutional archives.", "Preservation of local state heritage in the Malaysiana archive, state government gazettes, historical colonial newspapers, and community oral histories.")
+    ]
+    t_comp = doc.add_table(rows=len(t_comp_data), cols=3)
+    style_table(t_comp, col_widths=[1.5, 2.6, 2.6], header_bg="F2F2F2")
+    for r_idx, r_data in enumerate(t_comp_data):
+        t_comp.rows[r_idx].cells[0].paragraphs[0].text = r_data[0]
+        t_comp.rows[r_idx].cells[1].paragraphs[0].text = r_data[1]
+        t_comp.rows[r_idx].cells[2].paragraphs[0].text = r_data[2]
+    style_table(t_comp, col_widths=[1.5, 2.6, 2.6], header_bg="F2F2F2")
+    
+    add_heading_2(doc, "4.3 Successful Projects, Accomplishments and Challenges Overcome")
+    add_body_p(doc, "During the eight-week tenure, the trainee successfully delivered special projects, completed substantial operational quotas, and navigated real-world workplace challenges.")
+    
+    add_heading_3(doc, "4.3.1 Successful Projects")
+    add_body_p(doc, "The crowning achievement of the attachment was the production and deployment of the 360-Degree Virtual Tour of the PPAPP Branch Network. This initiative directly addressed the need for modern digital promotional media, offering prospective patrons an immersive digital walkthrough of library facilities. The project received formal commendation from Director Puan Norlina and the BTM unit for its technical execution and practical utility.")
+    
+    add_heading_3(doc, "4.3.2 Accomplishments")
+    add_body_p(doc, "Beyond routine duties, the trainee achieved several measurable accomplishments that enhanced departmental efficiency and patron satisfaction, as detailed in Table 4.3.")
+    
+    # Table 4.3 Examples of Accomplishments (Senior Table 4 style)
+    add_table_title(doc, 7, "Examples of Accomplishments and Related Competencies Developed")
+    t_acc_data = [
+        ("Accomplishment", "Related Competencies Developed"),
+        ("Processed 5 new book titles comprising 76 physical copies into Koha ILS with zero MARC21 cataloguing errors.", "Cataloguing accuracy, adherence to RDA/MARC21 metadata standards, DDC classification proficiency, and physical processing efficiency."),
+        ("Executed rapid preventative maintenance and Acronis disk imaging on 8 administrative workstations.", "Hardware diagnostics, modular component replacement, UEFI Ventoy deployment, and systems recovery management."),
+        ("Fabricated and verified 5 Cat6 TIA/EIA-568B network cable drops for the Level 2 office with 100% pinout continuity.", "Network cabling termination, physical layer troubleshooting, ratcheting crimper operation, and cable tester verification."),
+        ("Successfully registered 50+ new student memberships during the SK Macang Bubok reading carnival on-site.", "Public engagement, rapid Koha membership data entry, community mobilization, and promotion of children's literacy."),
+        ("Maintained 100% compliance with PPAPP's 3-minute circulation counter transaction KPI during busy weekend shifts.", "Fast barcode and RFID reader scanning, customer service poise, transaction accuracy, and time management."),
+        ("Designed and launched the interactive 360-degree virtual tour prototype and promotional QR access portal.", "Panoramic dual-fisheye photography, equirectangular stitching, interactive hotspot authoring, and project presentation.")
+    ]
+    t_acc = doc.add_table(rows=len(t_acc_data), cols=2)
+    style_table(t_acc, col_widths=[3.2, 3.5], header_bg="F2F2F2")
+    for r_idx, r_data in enumerate(t_acc_data):
+        t_acc.rows[r_idx].cells[0].paragraphs[0].text = r_data[0]
+        t_acc.rows[r_idx].cells[1].paragraphs[0].text = r_data[1]
+    style_table(t_acc, col_widths=[3.2, 3.5], header_bg="F2F2F2")
+    
+    add_heading_3(doc, "4.3.3 Challenges Overcome")
+    add_body_p(doc, "Encountering operational challenges is an inevitable facet of professional practice. Table 4.4 details four major challenges faced during the internship, their operational impact, and the coping strategies utilized to resolve them successfully.")
+    
+    # Table 4.4 Major Challenges & Coping Strategies (Senior Table 5 style)
+    add_table_title(doc, 8, "Major Challenges and Coping Strategies")
+    t_chal_data = [
+        ("Challenge", "Impact", "Strategy Used to Overcome"),
+        ("Cognitive transition from Library of Congress Classification (LCC) to Dewey Decimal Classification (DDC).", "Initial deceleration in assigning call numbers due to 18 years of prior habituation to academic LCC alphanumeric schedules.", "Consulted official DDC 23rd edition schedules and Relative Index alongside mentor Puan Hasliza; created a quick-reference desk cheat-sheet for common public library disciplines; verified numbers against Koha shelf-lists."),
+        ("High-volume physical end-processing of 76 books with multiple physical processing requirements.", "Risk of processing bottlenecks, uneven label alignment, or transit dispatch delays.", "Implemented a streamlined assembly-line workflow: completed all property stamping sequentially, followed by spine label pasting at 2.5 cm, RFID strip insertion, and clear jacketing in grouped batches by branch destination."),
+        ("Patron frustration regarding overdue fines during busy weekend circulation counter shifts.", "Potential escalation into interpersonal conflict, slowing counter transaction queues and violating the 3-minute Client Charter target.", "Maintained calm, empathetic communication; actively listened without interruption; clearly showed borrow/return transaction logs on the Koha screen; explained that 24/7 drive-through drop boxes prevent fines."),
+        ("Conducting 360-degree panoramic photography in busy public areas without capturing patron faces.", "Risk of infringing public privacy regulations or having tourists and patrons obstruct panoramic camera sightlines.", "Coordinated with BTM to conduct shooting during low-traffic morning hours (8:00 AM - 9:30 AM) prior to public opening; utilized physical stanchions to temporarily isolate shooting zones.")
+    ]
+    t_chal = doc.add_table(rows=len(t_chal_data), cols=3)
+    style_table(t_chal, col_widths=[1.8, 2.0, 2.9], header_bg="F2F2F2")
+    for r_idx, r_data in enumerate(t_chal_data):
+        t_chal.rows[r_idx].cells[0].paragraphs[0].text = r_data[0]
+        t_chal.rows[r_idx].cells[1].paragraphs[0].text = r_data[1]
+        t_chal.rows[r_idx].cells[2].paragraphs[0].text = r_data[2]
+    style_table(t_chal, col_widths=[1.8, 2.0, 2.9], header_bg="F2F2F2")
+    
+    add_page_break(doc)
+
+
+# ---------------------------------------------------------------------------
+# Chapter 5: Recommendations and Conclusion
+# ---------------------------------------------------------------------------
+
+def build_chapter_5(doc):
+    """Builds Chapter 5: Recommendations and Conclusion matching senior exemplar."""
+    print("Building Chapter 5: Recommendations and Conclusion...")
+    
+    add_heading_1(doc, "CHAPTER 5: RECOMMENDATIONS AND CONCLUSION")
+    
+    # Introductory overview paragraph (Senior report signature feature)
+    add_body_p(doc, "This chapter offers constructive recommendations aimed at improving the industrial training programme for future cohorts, while proposing actionable enhancements for the host organisation to strengthen its information management practices. The discussion synthesizes operational observations drawn from daily routines, specialised project deliverables, and inter-divisional collaboration. The chapter concludes with a summative reflection on the key findings, insights, and transformative value of the eight-week industrial training experience at Perbadanan Perpustakaan Awam Pulau Pinang (PPAPP).")
+    
+    add_heading_2(doc, "5.1 Suggestions for Improvements in the Industrial Training Programme")
+    add_body_p(doc, "Continuous enhancement of academic curricula depends upon periodic feedback from practical fieldwork attachments. To ensure that the Diploma in Library Informatics (CDIM144) programme maintains high alignment with industry demands, the following suggestions are presented for consideration by the Faculty of Information Management:")
+    
+    add_heading_3(doc, "5.1.1 Extended Training Period (8 to 10–12 Weeks)")
+    add_body_p(doc, "The current eight-week duration provides adequate initial orientation but proves constrained when trainees attempt to execute comprehensive, value-added digital projects alongside multi-departmental rotations. Extending the attachment period to ten or twelve weeks would enable students to complete full project lifecycles—from requirements analysis to live system deployment—while allocating dedicated time to master complex cataloguing standards and branch operations without scheduling friction.")
+    
+    add_heading_3(doc, "5.1.2 Strengthening University-Industry Communication (Pre-placement Koha ILS Lab Simulations)")
+    add_body_p(doc, "While students receive sound theoretical grounding in cataloguing principles, direct hands-on exposure to live Integrated Library Systems (ILS) remains limited prior to placement. Establishing simulated Koha ILS laboratory practicums during campus semesters—focusing on practical MARC21 data entry (tags 264, 336-338, 952), DDC classification, and patron circulation modules—would significantly reduce the on-site onboarding learning curve, enabling students to perform productive technical work immediately upon arrival.")
+    
+    add_heading_3(doc, "5.1.3 Financial Support and Student Welfare")
+    add_body_p(doc, "Industrial training imposes financial burdens on students, including transportation across regional branches, professional workplace attire, and daily subsistence. While statutory bodies may operate under fixed allowance caps, the university should collaborate with industry partners to advocate for standardized student stipends or travel subsidy schemes, ensuring equitable access and well-being for all trainees regardless of socio-economic status.")
+    
+    add_heading_3(doc, "5.1.4 Summary of Suggestions")
+    add_body_p(doc, "Table 5.1 summarizes the suggested improvements for the industrial training programme, detailing the specific areas of enhancement, concrete proposals, and anticipated benefits.")
+    
+    # Table 5.1 Summary of Suggested Improvements (Senior Table 6 style)
+    add_table_title(doc, 9, "Summary of Suggested Improvements to the Industrial Training Programme")
+    t_sug_data = [
+        ("No.", "Area of Improvement", "Main Suggestion", "Expected Benefits"),
+        ("1", "Training Duration", "Extend the industrial training attachment period from 8 weeks to 10–12 weeks.", "Compensates for initial onboarding time; enables trainees to master complex bibliographic cataloguing and execute end-to-end digital media projects without rushing rotational duties."),
+        ("2", "Pre-Placement Technical Preparation", "Introduce dedicated Koha ILS and MARC21/RDA hands-on laboratory simulation modules within campus coursework prior to semester 5.", "Bridges classroom theory with industry software; familiarizes students with Koha data entry tags and DDC tables; eliminates beginner cataloguing anxiety on day one."),
+        ("3", "University-Industry Communication", "Provide host organizations with a detailed student competency profile (technical proficiencies, completed courses, and career goals) prior to reporting date.", "Enables host supervisors to design customized rotational schedules tailored to student capabilities; optimizes project allocation matching institutional needs."),
+        ("4", "Student Welfare and Transport Support", "Establish formal transport subsidy frameworks or regional carpooling support for multi-branch public library deployments.", "Alleviates travel cost burdens when visiting distant rural branches; ensures student safety, punctuality, and morale throughout the fieldworks period.")
+    ]
+    t_sug = doc.add_table(rows=len(t_sug_data), cols=4)
+    style_table(t_sug, col_widths=[0.5, 1.8, 2.4, 2.0], header_bg="F2F2F2")
+    for r_idx, r_data in enumerate(t_sug_data):
+        t_sug.rows[r_idx].cells[0].paragraphs[0].text = r_data[0]
+        t_sug.rows[r_idx].cells[1].paragraphs[0].text = r_data[1]
+        t_sug.rows[r_idx].cells[2].paragraphs[0].text = r_data[2]
+        t_sug.rows[r_idx].cells[3].paragraphs[0].text = r_data[3]
+    style_table(t_sug, col_widths=[0.5, 1.8, 2.4, 2.0], header_bg="F2F2F2")
+    
+    add_heading_2(doc, "5.2 Recommendations for the Organisation to Enhance Information Management Practices")
+    add_body_p(doc, "Based on operational observations made during the eight-week attachment, the trainee respectfully submits three constructive recommendations to support PPAPP's ongoing pursuit of excellence in public information delivery:")
+    
+    add_heading_3(doc, "5.2.1 Strengthening Data Integrity and Utilisation of the Koha System")
+    add_body_p(doc, "While PPAPP’s Koha ILS operates reliably for physical monograph management, digital resources and electronic storybooks from the eLib platform are currently catalogued through separate workflows. Conducting specialized internal workshops on entering electronic resource records into Koha—utilizing MARC21 tag 856 for direct electronic hyperlinks and 336-338 for electronic carrier types—would unify discovery, enabling patrons to search physical and digital collections through a single WebOPAC interface.")
+    
+    add_heading_3(doc, "5.2.2 Improving Preservation and Access to Local Heritage (Koleksi Malaysiana Digitization)")
+    add_body_p(doc, "The Level 2 Malaysiana Collection houses invaluable historical documents, state government publications, and colonial newspapers. To safeguard fragile paper bindings from handling deterioration while widening public research access, PPAPP should establish a structured digital preservation project. High-resolution overhead scanning combined with Optical Character Recognition (OCR) would allow researchers to search historical texts full-text online while preserving original physical archives in climate-controlled storage.")
+    
+    add_heading_3(doc, "5.2.3 Modernising Event Management and Public ICT Workstations")
+    add_body_p(doc, "In Week 2, the trainee observed that several older public desktop computers in the multimedia corner exhibited sluggish boot times and browser latency during peak hours. Progressively replacing legacy mechanical hard disk drives with fast 512 GB Solid-State Drives (SSDs) and upgrading memory to 8 GB DDR4 would dramatically accelerate system responsiveness, enhancing user satisfaction for students and job-seekers conducting online research.")
+    
+    add_heading_3(doc, "5.2.4 Summary of Organizational Recommendations")
+    add_body_p(doc, "Table 5.2 summarizes the proposed organizational enhancements for PPAPP across technological, preservation, and service domains.")
+    
+    # Table 5.2 Summary of Organizational Recommendations
+    add_table_title(doc, 10, "Summary of Recommendations for PPAPP Operational Enhancement")
+    t_rec_data = [
+        ("No.", "Operational Domain", "Concrete Strategic Proposal", "Anticipated Organizational Impact"),
+        ("1", "Digital Metadata & ILS", "Integrate eLib digital monographs into the central Koha database using MARC21 856 electronic location tags.", "Creates a unified single-search discovery platform across physical books and digital e-books in WebOPAC."),
+        ("2", "Archival Preservation", "Initiate a systematic digital preservation project for rare Malaysiana historical materials and colonial gazettes.", "Protects delicate paper heritage from physical handling while expanding remote scholarly research access."),
+        ("3", "Public ICT Infrastructure", "Upgrade legacy mechanical HDDs to high-speed Solid-State Drives (SSDs) across all public browsing terminals.", "Eliminates boot-up delays, accelerates web page loading, and modernizes the digital experience for library visitors."),
+        ("4", "Intern Onboarding Protocol", "Provide incoming industrial trainees with a standardized Day-One Orientation Kit (staff directory, floor plans, quality KPIs).", "Accelerates trainee acclimatization, clarifies institutional expectations, and boosts initial task productivity.")
+    ]
+    t_rec = doc.add_table(rows=len(t_rec_data), cols=4)
+    style_table(t_rec, col_widths=[0.5, 1.8, 2.4, 2.0], header_bg="F2F2F2")
+    for r_idx, r_data in enumerate(t_rec_data):
+        t_rec.rows[r_idx].cells[0].paragraphs[0].text = r_data[0]
+        t_rec.rows[r_idx].cells[1].paragraphs[0].text = r_data[1]
+        t_rec.rows[r_idx].cells[2].paragraphs[0].text = r_data[2]
+        t_rec.rows[r_idx].cells[3].paragraphs[0].text = r_data[3]
+    style_table(t_rec, col_widths=[0.5, 1.8, 2.4, 2.0], header_bg="F2F2F2")
+    
+    add_heading_2(doc, "5.3 Summary of Key Findings and Insights from the Industrial Training Experience")
+    add_body_p(doc, "In conclusion, the eight-week industrial training attachment at Perbadanan Perpustakaan Awam Pulau Pinang (PPAPP) from 27 July to 18 September 2026 has been a deeply enriching, transformative milestone in the trainee’s educational and professional trajectory. The experience successfully bridged theoretical concepts taught within UiTM’s Diploma in Library Informatics curriculum with the operational complexities of a state statutory public library corporation.")
+    
+    add_body_p(doc, "Operating across diverse divisions demonstrated that modern public librarianship extends far beyond traditional book custodial functions. It encompasses sophisticated database administration, robust network infrastructure, strategic community literacy outreach, and proactive digital media curation. The unique opportunity to synthesize eighteen years of prior academic library practice at UiTM PTAR with public library paradigms cultivated a versatile, well-rounded perspective on information management.")
+    
+    add_body_p(doc, "The recommendations formulated in this report are submitted with profound respect and constructive intent, aiming to support the ongoing development of the IML310 training curriculum and PPAPP's continued leadership in public information provision. The trainee expresses sincere gratitude to the faculty lecturers of UiTM Cawangan Kedah and the management and staff of PPAPP for their patient mentorship, unwavering support, and professional camaraderie, which ensured the triumphant completion of this industrial training journey.")
+    
+    add_page_break(doc)
+
+
+# ---------------------------------------------------------------------------
+# References & Appendices
+# ---------------------------------------------------------------------------
+
+def build_references_and_appendices(doc, sectPr_2):
+    """Builds References and Appendices sections matching senior exemplar."""
+    print("Building References and Appendices...")
+    
+    # --- REFERENCES ---
+    add_heading_1(doc, "REFERENCES")
+    
+    ref_entries = [
+        "American Psychological Association. (2020). Publication manual of the American Psychological Association (7th ed.). https://doi.org/10.1037/0000165-000",
+        "Dewey, M. (2011). Dewey decimal classification and relative index (23rd ed.). OCLC Online Computer Library Center.",
+        "Koha Community. (2025). Koha 24.11 manual: Cataloging and circulation documentation. Koha Community. https://koha-community.org/manual/",
+        "Library of Congress. (2024). MARC 21 format for bibliographic data. Library of Congress Network Development and MARC Standards Office. https://www.loc.gov/marc/bibliographic/",
+        "Malaysian Qualifications Agency. (2013). Programme standards: Information science. Malaysian Qualifications Agency. https://www2.mqa.gov.my/qad/garispanduan/2013/2013%2012%2017%20PS_Info%20Sci_BI.pdf",
+        "Perbadanan Perpustakaan Awam Pulau Pinang. (1973). Penang Public Library Corporation Enactment 1973 (Enactment No. 4 of 1973). Penang State Government.",
+        "Perbadanan Perpustakaan Awam Pulau Pinang. (2023, January 30). Dasar Kualiti dan Piagam Pelanggan Perbadanan Perpustakaan Awam Pulau Pinang [Quality Policy and Client Charter]. PPAPP Corporate Portal. https://www.penanglib.gov.my",
+        "Perbadanan Perpustakaan Awam Pulau Pinang. (2025). Laporan tahunan 2024: Transformasi perkhidmatan perpustakaan ke arah Penang2030. Jabatan Penerbitan Korporat PPAPP.",
+        "Sinnasamy, J., & Edzan, N. N. (2015). Bridging the gap between theory and practice: Industrial training in library and information science education in Malaysia. Malaysian Journal of Library & Information Science, 20(2), 45-58.",
+        "Universiti Teknologi MARA. (2025). Student guide: IML310 library fieldworks (Version 1). College of Computing, Informatics and Mathematics, Universiti Teknologi MARA."
+    ]
+    
+    for ref in ref_entries:
+        p_ref = doc.add_paragraph(style='Normal')
+        set_para_format(p_ref, align=WD_ALIGN_PARAGRAPH.JUSTIFY, space_before_pt=3, space_after_pt=6, line_spacing=1.3)
+        # Hanging indent: 0.5 inches
+        p_ref.paragraph_format.left_indent = Inches(0.5)
+        p_ref.paragraph_format.first_line_indent = Inches(-0.5)
+        r = p_ref.add_run(ref)
+        set_run_font(r, font_name="Arial", size_pt=10.5, bold=False)
+        
+    add_page_break(doc)
+    
+    # --- APPENDICES ---
+    add_heading_1(doc, "APPENDICES")
+    
+    add_body_p(doc, "This section compiles official administrative correspondence, sample technical records, photographic documentation, and portfolio deliverables supporting the industrial training report:")
+    
+    app_items = [
+        ("APPENDIX A", "Official Placement and Acceptance Letters", "Contains official correspondence between Universiti Teknologi MARA (UiTM) Cawangan Kedah and Perbadanan Perpustakaan Awam Pulau Pinang (PPAPP), including the formal placement application letter, student letter of undertaking, and institutional acceptance confirmation."),
+        ("APPENDIX B", "Weekly Industrial Training Logbook Records", "Presents the compiled eight-week summary logs reflecting forty working days of daily tasks, divisional rotations, supervisor sign-offs, and attendance sheets verified throughout the internship."),
+        ("APPENDIX C", "Sample MARC21 Bibliographic and Holdings Records in Koha ILS", "Documents sample MARC21 cataloguing records created by the trainee in the Koha ILS, illustrating specific tagging structures across fields 020, 100, 245, 264, 336-338, 650, 942, and 952."),
+        ("APPENDIX D", "Photographic Documentation of Technical and Community Activities", "Compiles comprehensive photographic records capturing daily tasks across technical book processing, PC hardware maintenance, T568B network cabling, circulation counter services, and school reading carnivals."),
+        ("APPENDIX E", "Project Portfolio: PPAPP Branch Network 360-Degree Virtual Tour", "Presents the architectural storyboard, panoramic capture nodes, equirectangular stitching workflow, and promotional portal QR code for the completed 360-degree virtual tour prototype.")
+    ]
+    
+    for app_code, app_title, app_desc in app_items:
+        add_heading_2(doc, f"{app_code}: {app_title}")
+        add_body_p(doc, app_desc)
+        
+        # In Appendix E, embed the QR Code Card
+        if app_code == "APPENDIX E":
+            fig_qr = REPO_ROOT / "media" / "report-figures" / "ppapp_virtual_tour_card.png"
+            if fig_qr.exists():
+                add_centered_image(doc, fig_qr, width_inches=3.8)
+                p_cap = doc.add_paragraph(style='Normal')
+                set_para_format(p_cap, align=WD_ALIGN_PARAGRAPH.CENTER, space_before_pt=4, space_after_pt=12, line_spacing=1.15)
+                r_cap = p_cap.add_run("Promotional Virtual Tour Access Portal (Scan with Mobile Camera to Launch Prototype)")
+                set_run_font(r_cap, font_name="Arial", size_pt=10, bold=True)
+                
+    # Finalize Section 2 by attaching sectPr_2 to the body
+    doc._body._element.append(sectPr_2)
+
+
+# ---------------------------------------------------------------------------
+# Master Build Orchestrator
+# ---------------------------------------------------------------------------
+
+def main():
+    print("=" * 70)
+    print(" REBUILDING IML310 FINAL REPORT USING SENIOR EXEMPLAR FORMAT")
+    print("=" * 70)
+    
+    # 1. Backup existing master report
+    if OUTPUT_PATH.exists():
+        shutil.copy2(OUTPUT_PATH, BACKUP_PATH)
+        print(f"Backed up existing master report to: {BACKUP_PATH.name}")
+        
+    # 2. Load Senior Exemplar as base template
+    print(f"Loading template: {TEMPLATE_PATH.name}...")
+    doc = docx.Document(TEMPLATE_PATH)
+    
+    body = doc._body._element
+    sectPrs = [copy.deepcopy(s) for s in body.xpath('.//w:sectPr')]
+    print(f"Extracted {len(sectPrs)} sectPr elements from template.")
+    
+    # 3. Clear body children while preserving sectPrs
+    for child in list(body):
+        body.remove(child)
+    print("Cleared template body.")
+    
+    # 4. Build Document Structure
+    build_section_0(doc, sectPrs[0])
+    build_section_1(doc, sectPrs[1])
+    build_chapter_1(doc)
+    build_chapter_2(doc)
+    build_chapter_3(doc)
+    build_chapter_4(doc)
+    build_chapter_5(doc)
+    build_references_and_appendices(doc, sectPrs[2])
+    
+    # 5. Save reconstructed document
+    print(f"\nSaving rebuilt report to: {OUTPUT_PATH}...")
+    doc.save(str(OUTPUT_PATH))
+    print(f"Report saved successfully ({OUTPUT_PATH.stat().st_size:,} bytes).")
+    
+    # 6. Refresh Word COM fields
+    print("\nLaunching Word COM to update TOC, TOF, LOT, and Page Numbers...")
+    subprocess.run(["taskkill", "/F", "/IM", "WINWORD.EXE"], capture_output=True)
+    
+    import win32com.client
+    word = win32com.client.DispatchEx("Word.Application")
+    word.Visible = False
+    word.DisplayAlerts = 0
+    
+    try:
+        wdoc = word.Documents.Open(str(OUTPUT_PATH.resolve()))
+        print("  Updating Fields...")
+        wdoc.Fields.Update()
+        
+        print("  Updating Tables of Contents...")
+        for i in range(1, wdoc.TablesOfContents.Count + 1):
+            wdoc.TablesOfContents(i).Update()
+            
+        print("  Updating Tables of Figures...")
+        for i in range(1, wdoc.TablesOfFigures.Count + 1):
+            wdoc.TablesOfFigures(i).Update()
+            
+        wdoc.Fields.Update()
+        wdoc.Save()
+        
+        pages = wdoc.ComputeStatistics(2) # wdStatisticPages
+        words = wdoc.ComputeStatistics(0) # wdStatisticWords
+        paras = wdoc.ComputeStatistics(4) # wdStatisticParagraphs
+        print(f"\nDocument Statistics:")
+        print(f"  Pages: {pages}")
+        print(f"  Words: {words}")
+        print(f"  Paragraphs: {paras}")
+        print(f"  Tables: {wdoc.Tables.Count}")
+        print(f"  TOC count: {wdoc.TablesOfContents.Count}")
+        print(f"  TOF count: {wdoc.TablesOfFigures.Count}")
+        
+        wdoc.Close(False)
+    finally:
+        word.Quit()
+        
+    print("\n" + "=" * 70)
+    print(" IML310 REPORT REDO COMPLETED SUCCESSFULLY!")
+    print(f" Master File: {OUTPUT_PATH}")
+    print("=" * 70)
+
+if __name__ == "__main__":
+    main()
