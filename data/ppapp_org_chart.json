@@ -1,0 +1,390 @@
+{
+  "meta": {
+    "title": "CARTA ORGANISASI",
+    "organization": "PERBADANAN PERPUSTAKAAN AWAM PULAU PINANG",
+    "subtitle": "Carta Struktur Pentadbiran & Pengurusan Perpustakaan Negeri Pulau Pinang (Papan Paparan Rasmi Ibu Pejabat)",
+    "vision": "Peneraju Dalam Membina Masyarakat Berilmu Menjelang Tahun 2030",
+    "academic_context": "IML310 Library Fieldworks Industrial Training Report — Chapter 2 Organizational Structure",
+    "source_reference": "PPAPP Headquarters Official Wall Display Board (Photographed 27 July 2026, Day 1)"
+  },
+  "top_management": {
+    "chairman": {
+      "id": "dir_chow",
+      "name": "YAB Tuan Chow Kon Yeow",
+      "title": "Pengerusi Lembaga Pengarah PPAPP",
+      "grade": "Ketua Menteri Pulau Pinang",
+      "department": "Lembaga Pengarah",
+      "image": "extracted_staff_pictures/YAB CHOW KON YEOW.jpg"
+    },
+    "deputy_chairman": {
+      "id": "dir_heng",
+      "name": "YB Puan Heng Lee Lee",
+      "title": "Timbalan Pengerusi Lembaga Pengarah",
+      "grade": "Ahli Lembaga Pengarah",
+      "department": "Lembaga Pengarah",
+      "image": "extracted_staff_pictures/YB HENG LEE LEE.jpg"
+    },
+    "director": {
+      "id": "dir_norlina",
+      "name": "Puan Norlina binti Hj. Ahmad",
+      "title": "Pengarah Perpustakaan",
+      "grade": "Gred S54 / S12",
+      "department": "Pengurusan Tertinggi",
+      "image": "extracted_staff_pictures/PUAN NORLINA BINTI AHMAD.jpg"
+    }
+  },
+  "divisions": [
+    {
+      "id": "div_kp",
+      "name": "BAHAGIAN KHIDMAT PENGURUSAN",
+      "short_name": "Khidmat Pengurusan",
+      "theme_color": "#1E3A8A",
+      "head": {
+        "id": "kp_norma",
+        "name": "Puan Norma binti Abdullah @ Omar",
+        "title": "Ketua Bahagian / Pen. Pustakawan Kanan",
+        "grade": "Gred S48 / S9",
+        "image": "extracted_staff_pictures/NORMA BINTI ABDULLAH @ OMAR.jpg"
+      },
+      "units": [
+        {
+          "name": "Unit Pentadbiran & Sumber Manusia",
+          "members": [
+            {
+              "id": "kp_murniwati",
+              "name": "Puan Murniwati binti Roslani",
+              "title": "Penolong Pegawai Tadbir",
+              "grade": "Gred N29",
+              "image": "extracted_staff_pictures/MURNIWATI BINTI ROSLANI.jpg"
+            },
+            {
+              "id": "kp_norahanin",
+              "name": "Puan Norahanin binti Hussain",
+              "title": "Pembantu Tadbir (P/O) Kanan",
+              "grade": "Gred N22 / N2",
+              "image": "extracted_staff_pictures/NORAHANIN BINTI HUSSAIN.jpg"
+            },
+            {
+              "id": "kp_syazwany",
+              "name": "Puan Nur Syazwany binti Mahayaddin",
+              "title": "Pembantu Tadbir (P/O)",
+              "grade": "Gred N22 / N2",
+              "image": "extracted_staff_pictures/NUR SYAZWANY BINTI MAHAYADDIN.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Unit Kewangan",
+          "members": [
+            {
+              "id": "kp_najihah",
+              "name": "Puan Noor Najihah binti Harun",
+              "title": "Penolong Akauntan",
+              "grade": "Gred W32 / W6",
+              "image": "extracted_staff_pictures/NOOR NAJIHAH BINTI HARUN.jpg"
+            },
+            {
+              "id": "kp_hidayah",
+              "name": "Puan Nurul Hidayah binti Yusof",
+              "title": "Penolong Akauntan",
+              "grade": "Gred W29 / W5",
+              "image": "extracted_staff_pictures/NURUL HIDAYAH BINTI YUSOF.jpg"
+            },
+            {
+              "id": "kp_maizol",
+              "name": "Puan Maizol binti Abdullah",
+              "title": "Pembantu Akauntan",
+              "grade": "Gred W19 / W2",
+              "image": "extracted_staff_pictures/MAIZOL BINTI ABDULLAH.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "div_bppk",
+      "name": "BAHAGIAN PENGURUSAN & PEMBANGUNAN KOLEKSI",
+      "short_name": "Pengurusan Koleksi",
+      "theme_color": "#047857",
+      "head": {
+        "id": "bppk_syariful",
+        "name": "Encik Syariful Nahar bin Mat Saad",
+        "title": "Ketua Bahagian / Pustakawan Kanan",
+        "grade": "Gred S44 / S10",
+        "image": "extracted_staff_pictures/SYARIFUL NAHAR BIN MAT SAAD.jpg"
+      },
+      "deputy": {
+        "id": "bppk_hayati",
+        "name": "Puan Nor Hayati binti Yusof",
+        "title": "Penolong Pustakawan Kanan",
+        "grade": "Gred S29 / S6",
+        "image": "extracted_staff_pictures/NOR HAYATI BINTI YUSOF.jpg"
+      },
+      "units": [
+        {
+          "name": "Unit Perolehan Koleksi",
+          "members": [
+            {
+              "id": "bppk_hazrawaty",
+              "name": "Puan Hazrawaty binti Mustapha",
+              "title": "Penolong Pustakawan Kanan",
+              "grade": "Gred S29 / S6",
+              "image": "extracted_staff_pictures/HAZRAWATY BINTI MUSTAPHA.jpg"
+            },
+            {
+              "id": "bppk_zira",
+              "name": "Puan Zira Mazlinna binti Zahari",
+              "title": "Pembantu Pustakawan",
+              "grade": "Gred S22 / S2",
+              "image": "extracted_staff_pictures/ZIRA MAZLINNA BINTI ZAHARI.jpg"
+            },
+            {
+              "id": "bppk_faizah",
+              "name": "Puan Faizah binti Che Don",
+              "title": "Pembantu Pustakawan",
+              "grade": "Gred S22 / S2",
+              "image": "extracted_staff_pictures/FAIZAH BINTI CHE DON.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Unit Pendokumentasian & Teknikal",
+          "members": [
+            {
+              "id": "bppk_hasliza",
+              "name": "Puan Hasliza binti Abd Majid",
+              "title": "Pembantu Pustakawan Kanan",
+              "grade": "Gred S26 / S3",
+              "image": "extracted_staff_pictures/HASLIZA BINTI ABD MAJID.jpg"
+            },
+            {
+              "id": "bppk_parmeswaran",
+              "name": "Encik Parmeswaran A/L Balasubramaniam",
+              "title": "Pembantu Pustakawan",
+              "grade": "Gred S19 / S1",
+              "image": "extracted_staff_pictures/PARMESWARAN A_L BALASUBRAMANIAM.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "div_bpp",
+      "name": "BAHAGIAN PERANCANGAN & PEMBANGUNAN",
+      "short_name": "Perancangan & Pembangunan",
+      "theme_color": "#B45309",
+      "head": {
+        "id": "bpp_azizah",
+        "name": "Puan Azizah binti Zainon",
+        "title": "Ketua Bahagian / Pustakawan Kanan",
+        "grade": "Gred S44 / S10",
+        "image": "extracted_staff_pictures/AZIZAH BINTI ZAINON.jpg"
+      },
+      "deputy": {
+        "id": "bpp_akmal",
+        "name": "Encik Akmal bin Jaffri",
+        "title": "Penolong Pustakawan",
+        "grade": "Gred S29",
+        "image": "extracted_staff_pictures/AKMAL BIN JAFFRI.jpg"
+      },
+      "units": [
+        {
+          "name": "Unit Penyelidikan & Perancangan Strategik",
+          "members": [
+            {
+              "id": "bpp_zarimi",
+              "name": "Encik Zarimi bin Kamis",
+              "title": "Pembantu Pustakawan",
+              "grade": "Gred S22 / S2",
+              "image": "extracted_staff_pictures/ZARIMI BIN KAMIS.jpg"
+            },
+            {
+              "id": "bpp_norashikin",
+              "name": "Puan Norashikin binti Ahmad Soid",
+              "title": "Pembantu Pustakawan",
+              "grade": "Gred S19 / S1",
+              "image": "extracted_staff_pictures/NORASHIKIN BINTI AHMAD SOID.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "div_btm",
+      "name": "BAHAGIAN TEKNOLOGI MAKLUMAT",
+      "short_name": "Teknologi Maklumat (BTM)",
+      "theme_color": "#0284C7",
+      "head": {
+        "id": "btm_asmah",
+        "name": "Puan Asmah binti Ahmad",
+        "title": "Ketua Bahagian / Pen. Pegawai TM",
+        "grade": "Gred FA32 / FA6",
+        "image": "extracted_staff_pictures/ASMAH BINTI AHMAD.jpg"
+      },
+      "deputy": {
+        "id": "btm_johari",
+        "name": "Encik Johari bin Salleh",
+        "title": "Penolong Pegawai TM",
+        "grade": "Gred FA29 / FA5",
+        "image": "extracted_staff_pictures/JOHARI BIN SALLEH.jpg"
+      },
+      "units": [
+        {
+          "name": "Unit Sistem & Aplikasi (Koha ILS)",
+          "members": [
+            {
+              "id": "btm_hairul",
+              "name": "Encik Hairul Fikri bin Omar",
+              "title": "Penolong Pegawai TM",
+              "grade": "Gred FA29 / FA5",
+              "image": "extracted_staff_pictures/HAIRUL FIKRI BIN OMAR.jpg"
+            },
+            {
+              "id": "btm_fadly",
+              "name": "Encik Mohd Fadly bin Mohd Ismail",
+              "title": "Juruteknik Komputer",
+              "grade": "Gred FT22 / FT2",
+              "image": "extracted_staff_pictures/MOHD FADLY BIN MOHD ISMAIL.jpg"
+            },
+            {
+              "id": "btm_iftarsani",
+              "name": "Encik Zairul Iftarsani bin Zulkifle",
+              "title": "Juruteknik Komputer",
+              "grade": "Gred FT19 / FT1",
+              "image": "extracted_staff_pictures/ZAIRUL IFTARSANI BIN ZULKIFLE.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "div_bppm",
+      "name": "BAHAGIAN PERKHIDMATAN & PERPUSTAKAAN MAKLUMAT",
+      "short_name": "Perkhidmatan Perpustakaan",
+      "theme_color": "#7C3AED",
+      "head": {
+        "id": "bppm_azariah",
+        "name": "Puan Azariah binti Ahmad",
+        "title": "Ketua Bahagian / Pen. Pustakawan Kanan",
+        "grade": "Gred S29 / S6",
+        "image": "extracted_staff_pictures/AZARIAH BINTI AHMAD.jpg"
+      },
+      "deputy": {
+        "id": "bppm_ummil",
+        "name": "Puan Ummil Khairiah binti Azhar",
+        "title": "Penolong Pustakawan Kanan",
+        "grade": "Gred S29 / S6",
+        "image": "extracted_staff_pictures/UMMIL KHAIRIAH BINTI AZHAR.jpg"
+      },
+      "units": [
+        {
+          "name": "Unit Sirkulasi & Rujukan",
+          "members": [
+            {
+              "id": "bppm_fatin",
+              "name": "Cik Nur Fatin Insyirah binti Zulkefly",
+              "title": "Penolong Pustakawan",
+              "grade": "Gred S29",
+              "image": "extracted_staff_pictures/NUR FATIN INSYIRAH BINTI ZULKEFLY.jpg"
+            },
+            {
+              "id": "bppm_sabariah",
+              "name": "Puan Sabariah binti Ayub",
+              "title": "Pembantu Pustakawan (Rujukan)",
+              "grade": "Gred S26 / S3",
+              "image": "extracted_staff_pictures/SABARIAH BINTI AYUB.jpg"
+            },
+            {
+              "id": "bppm_badrol",
+              "name": "Encik Badrol Hisham bin Bonyaamin",
+              "title": "Pembantu Pustakawan (Sirkulasi)",
+              "grade": "Gred S22 / S2",
+              "image": "extracted_staff_pictures/BADROL HISHAM BIN BONYAAMIN.jpg"
+            },
+            {
+              "id": "bppm_rizzad",
+              "name": "Encik Raja Izzad Izzuddin",
+              "title": "Pembantu Pustakawan (Sirkulasi)",
+              "grade": "Gred S26 / S3",
+              "image": "extracted_staff_pictures/RAJA IZZAD IZZUDDIN BIN RAJA ASAHAR NAZAR SHAH.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Unit Gerakan Literasi",
+          "members": [
+            {
+              "id": "bppm_manja",
+              "name": "Puan Manja binti Awang",
+              "title": "Pembantu Pustakawan Kanan",
+              "grade": "Gred S22 / S2",
+              "image": "extracted_staff_pictures/MANJA BINTI AWANG.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "div_brp",
+      "name": "BAHAGIAN RANGKAIAN PERPUSTAKAAN",
+      "short_name": "Rangkaian Perpustakaan",
+      "theme_color": "#C026D3",
+      "head": {
+        "id": "brp_zaini",
+        "name": "Encik Ahmad Zaini Effandy bin Mat Yusop",
+        "title": "Ketua Bahagian / Pen. Pustakawan Kanan",
+        "grade": "Gred S29 / S6",
+        "image": "extracted_staff_pictures/AHMAD ZAINI EFFANDY BIN MAT YUSOP.jpg"
+      },
+      "deputy": {
+        "id": "brp_aisyah",
+        "name": "Puan Nuraisyah Hajjar binti Ismail",
+        "title": "Penolong Pustakawan",
+        "grade": "Gred S29 / S5",
+        "image": "extracted_staff_pictures/NURAISYAH HAJJAR BINTI ISMAIL.jpg"
+      },
+      "units": [
+        {
+          "name": "Penyelarasan Cawangan Daerah",
+          "members": [
+            {
+              "id": "brp_sabrina",
+              "name": "Puan Sabrina binti Abdul Rashid",
+              "title": "Pen. Pustakawan (Timur Laut)",
+              "grade": "Gred S29 / S6",
+              "image": "extracted_staff_pictures/SABRINA BINTI ABDUL RASHID.jpg"
+            },
+            {
+              "id": "brp_kalaivehni",
+              "name": "Cik Kalaivehni A/P Mogan",
+              "title": "Pen. Pustakawan (SPS)",
+              "grade": "Gred S29 / S5",
+              "image": "extracted_staff_pictures/KALAIVEHNI A_P MOGAN.jpg"
+            },
+            {
+              "id": "brp_syahril",
+              "name": "Encik Mohd Syahril bin Alaidin",
+              "title": "Pen. Pustakawan (Barat Daya)",
+              "grade": "Gred S29 / S1",
+              "image": "extracted_staff_pictures/MOHD SYAHRIL BIN ALAIDIN.jpg"
+            },
+            {
+              "id": "brp_amirul",
+              "name": "Encik Amirul bin Ahmad",
+              "title": "Pembantu Pustakawan",
+              "grade": "Gred S22 / S2",
+              "image": "extracted_staff_pictures/AMIRUL BIN AHMAD.jpg"
+            },
+            {
+              "id": "brp_sohaime",
+              "name": "Encik Sohaime bin Abu Hassan",
+              "title": "Pembantu Pustakawan (Timur Laut)",
+              "grade": "Gred S26 / S3",
+              "image": "extracted_staff_pictures/SOHAIME BIN ABU HASSAN.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

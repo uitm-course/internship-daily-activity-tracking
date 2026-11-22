@@ -1,0 +1,25 @@
+{
+	"folders": [
+		{
+			"name": "IML310 (Fieldworks)",
+			"path": "."
+		},
+		{
+			"name": "DOCX Processor",
+			"path": "../DOCX-PROCESSOR"
+		},
+		{
+			"name": "HTML Content Processor",
+			"path": "../html-content-processor"
+		},
+		{
+			"name": "Humanizer (Style Guide)",
+			"path": "../humanizer"
+		},
+		{
+			"name": "PPAPP Internship Hub",
+			"path": "../uitm-ppapp-internship-hub"
+		}
+	],
+	"settings": {}
+}

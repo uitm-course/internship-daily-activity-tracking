@@ -1,0 +1,982 @@
+{
+  "student": {
+    "name": "Muhamad Nasrul Bin Hussain",
+    "student_id": "2024620964",
+    "class_group": "KCDIM1445E",
+    "programme_name": "Diploma in Library Informatics (IM144)",
+    "faculty_campus": "UiTM Cawangan Kedah, Kampus Sungai Petani"
+  },
+  "assignment": {
+    "course_code": "IML310",
+    "subject_name": "Library Fieldworks",
+    "lecturer_name": "Dr. Noryana binti Ahmad Khusaini",
+    "assignment_title": "Industrial Training Final Report\nPERBADANAN PERPUSTAKAAN AWAM PULAU PINANG (PPAPP)",
+    "submission_date": "2026-11-26"
+  },
+  "acknowledgement": "In the name of Allah, the Most Gracious, the Most Merciful. All praise is due to Allah SWT for providing me with the strength, health and perseverance to successfully complete my eight-week industrial training attachment (IML310) at Perbadanan Perpustakaan Awam Pulau Pinang (PPAPP) from 27 July 2026 to 18 September 2026.\n\nFirst and foremost, I wish to express my deepest gratitude to my academic supervisor and Faculty Coordinator, Dr. Noryana binti Ahmad Khusaini, for her invaluable guidance, constructive critique and continuous encouragement throughout this academic journey.\n\nI extend my sincere appreciation to the management of Perbadanan Perpustakaan Awam Pulau Pinang, particularly Puan Norlina binti Ahmad, Director of PPAPP, for granting me the privilege to undergo my industrial training at this esteemed statutory institution. Special thanks go to my dedicated host supervisor, Puan Norma binti Abdullah @ Omar, for orchestrating a well-rounded rotational schedule across all operational divisions.\n\nI also wish to record my heartfelt thanks to the divisional mentors who generously shared their professional expertise: Puan Hasliza and Encik Parmeswaran in Technical Processing, Puan Asmah in Circulation, Encik Mohd Hafiz in Information Technology and Puan Siti Hajar in Library Networks. Finally, I thank my beloved family and colleagues at Perpustakaan Tun Abdul Razak (PTAR), UiTM Pulau Pinang, for their unwavering moral support.",
+  "references": [
+    "American Psychological Association. (2020). Publication manual of the American Psychological Association (7th ed.). https://doi.org/10.1037/0000165-000",
+    "Malaysian Qualifications Agency. (2013). Programme standards: Information science. Malaysian Qualifications Agency. https://www2.mqa.gov.my/qad/garispanduan/2013/2013%2012%2017%20PS_Info%20Sci_BI.pdf",
+    "Perbadanan Perpustakaan Awam Pulau Pinang. (2023, January 30). Dasar Kualiti dan Piagam Pelanggan Perbadanan Perpustakaan Awam Pulau Pinang [Quality Policy and Client Charter]. PPAPP Corporate Portal. https://www.penanglib.gov.my",
+    "Sinnasamy, J., & Edzan, N. N. (2015). Bridging the gap between theory and practice: Industrial training in library and information science education in Malaysia. Malaysian Journal of Library & Information Science, 20(2), 45-58.",
+    "Universiti Teknologi MARA. (2025). Student guide: IML310 library fieldworks (Version 1). College of Computing, Informatics and Mathematics, Universiti Teknologi MARA."
+  ],
+  "sections": [
+    {
+      "level": 1,
+      "number": "Chapter 1",
+      "title": "Introduction",
+      "paragraphs": [],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "level": 2,
+      "number": "1.1",
+      "title": "Background of the Industrial Training Programme",
+      "paragraphs": [
+        "Industrial training is a compulsory practical class where students leave school to work in a real library so they can learn actual working skills for eight weeks. All college students must do it. Under the course code IML310 called Library Fieldworks, this subject carries four credit hours based on national guidelines from the Malaysian Qualifications Agency (MQA, 2013) and the official faculty student guide (Universiti Teknologi MARA (UiTM), 2025) where each single credit requires two full weeks of real work.",
+        "I did my eight weeks of library training from 27 July 2026 until 18 September 2026 at the big main building of Penang Public Library Corporation (PPAPP) in Seberang Jaya. The library building is huge. Even though I have worked for 18 years as a senior library helper at UiTM college library, going to this public library helped me see how ordinary people, small children and grandparents borrow storybooks every single day."
+      ],
+      "figures": [
+        {
+          "caption": "Figure 1.1: Official Placement and Reporting for Duty at PPAPP Headquarters",
+          "image_path": "D:\\GitHub\\uitm-course\\IML310\\report\\assets\\reporting-for-duty.jpg",
+          "width_inches": 5.5
+        }
+      ],
+      "tables": []
+    },
+    {
+      "level": 2,
+      "number": "1.2",
+      "title": "Purpose and Objectives of the Report",
+      "paragraphs": [
+        "This report tells the full story of everything I did and learned while working at Penang Public Library for eight full weeks under the kind guidance of senior staff. Writing daily notes was very helpful. Data for this report came from daily logbooks, supervisor talks and practical marks given by department leaders across every unit.",
+        "We had five main learning goals during this eight-week training to see how a big public library works and serves its community of readers every single day. Every single goal was important. Trainees practiced every task under the watchful eyes of experienced library officers and friendly technical helpers.",
+        "Apply Cataloguing and Classification Standards. First, learning how to put new books into the Koha library computer system with MARC21 details, Sears subject words and Dewey Decimal numbers. We practiced this every day. This careful work makes sure that every storybook and textbook gets its own correct place on the shelf so nobody gets confused.",
+        "Execute Library ICT and Infrastructure Maintenance. Second, learning how to fix broken computers, clean dust from inside PC boxes, make internet cables and check library websites in the computer room. Fixing computers was fun. Fast computers help visitors and workers find book titles on the screen without waiting for a long time.",
+        "Manage Frontline Circulation and Reference Services. Third, helping people at the front borrowing desk, showing visitors how to search for books on screen and finding old history papers in the Malaysiana room. Helping visitors was very busy. Being polite and smiling made visitors feel happy and comfortable when asking for help.",
+        "Support Regional Branch Operations and Outreach. Fourth, visiting small neighborhood library branches, helping at school reading events and joining big reading carnivals across Penang mainland towns. Many young children joined us. These fun school visits teach young pupils that reading storybooks at home is just as exciting as playing video games.",
+        "Deliver a Value-Added ICT Project. Fifth, making a 360-degree round photo tour of library branches so visitors can look inside the rooms on their computers or mobile phones from home. This computer project finished nicely. Anyone can now explore library spaces and colorful book sections on the internet before visiting in person."
+      ],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "level": 2,
+      "number": "1.3",
+      "title": "Significance of Industrial Training for IM144 Students",
+      "paragraphs": [
+        "Doing this practical library training helps college students see what real library work looks like outside the quiet classroom walls by letting them touch books and meet real people. Working every day was exciting. Practical training teaches us things that textbooks and classroom slides cannot show."
+      ],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "level": 3,
+      "number": "1.3.1",
+      "title": "Bridging the Gap Between Theory and Practice",
+      "paragraphs": [
+        "Reading about library rules in lecture notes is very different from holding dirty, torn books that need quick fixing on the table (Sinnasamy & Edzan, 2015). Real work needs practical thinking. During my eight-week attachment, senior library helpers showed me that call numbers on books must be simple so that small children and grandmothers can find books on the shelves without getting lost."
+      ],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "level": 3,
+      "number": "1.3.2",
+      "title": "Acquisition of Technical and Practical Skills",
+      "paragraphs": [
+        "Working inside the technical room and the computer room taught me useful hands-on skills that I will never forget as I continue my studies in library informatics. Learning was easy with good teachers. I typed book records into Koha, stuck security stickers on book spines, fixed broken computer parts and crimped blue internet cables using special metal tools."
+      ],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "level": 3,
+      "number": "1.3.3",
+      "title": "Development of Professional Work Ethics",
+      "paragraphs": [
+        "Working inside a government library taught me to wake up early, dress neatly in proper work clothes and always be polite to every visitor walking through the front glass doors. Good manners matter every day. When long lines of people waited to borrow books or asked about late fines, staying calm and smiling helped solve every problem peacefully."
+      ],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "level": 3,
+      "number": "1.3.4",
+      "title": "Enhancing Academic Understanding and Comparative Insight",
+      "paragraphs": [
+        "Because I already worked for 18 years at UiTM university library, seeing how this state public library operates was an eye-opening adventure that showed me different ways to help readers. Public libraries welcome everyone. I learned how free public funding and books in four different languages help all people in Penang learn new things throughout their lives."
+      ],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "level": 2,
+      "number": "1.4",
+      "title": "Organization of the Report",
+      "paragraphs": [
+        "This report has five neat chapters that follow the rules of UiTM Faculty of Information Management and the official APA 7th edition writing guide from the first page to the end. Every chapter talks about different activities. Together they explain my whole practical training from the first day to the last week.",
+        "Chapter 1 explains what library industrial training is, why college students must do it, what goals we wanted to achieve and how this book is arranged from start to finish. The beginning is easy to follow. It sets up everything clearly for the next chapters.",
+        "Chapter 2 tells the history of Penang Public Library Corporation, its vision, its strict quality rules, its leaders and its network of small town branches across both island and mainland areas. History started over two hundred years ago. Reading this background helps people understand how this big state library grew over time.",
+        "Chapter 3 lists all the weekly jobs I did, from typing book details in Koha to fixing desktop computers, working at the borrowing desk and making the 360-degree virtual tour. Every week brought new tasks. This is the biggest chapter in the whole report.",
+        "Chapter 4 shares what skills I gained, compares a university library with a public library and explains three real problems I solved during my work with help from senior staff. Solving problems made me wiser. It shows how college theories work in daily jobs.",
+        "Chapter 5 gives good ideas to make the library and the college courses even better, followed by a warm thank-you message to everyone who helped me complete this training. Good suggestions help future students. It brings the report to a happy close."
+      ],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "level": 1,
+      "number": "Chapter 2",
+      "title": "Organizational Information",
+      "paragraphs": [],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "level": 2,
+      "number": "2.1",
+      "title": "Overview of the Organization",
+      "paragraphs": [
+        "Penang Public Library Corporation, called PPAPP for short, is a government body that gives free books, free internet and fun reading activities to everyone living in Penang. State money pays for everything. The main office sits in Seberang Jaya on the mainland, welcoming thousands of children, parents and elderly visitors every week without charging any entrance fees.",
+        "This library has a very long history that started way back in 1816 when British officers opened the Prince of Wales Island Library along Farquhar Street in George Town. It is older than two centuries. Later in 1973, Penang state law turned it into a free public library for everyone, moving the big headquarters to Seberang Jaya so delivery vans can easily send books to all five districts."
+      ],
+      "figures": [],
+      "tables": [
+        {
+          "caption": "Table 2.1: PPAPP Corporate Information Summary",
+          "headers": [
+            "Corporate Attribute",
+            "Organizational Details"
+          ],
+          "rows": [
+            [
+              "Official Name",
+              "Perbadanan Perpustakaan Awam Pulau Pinang (Penang Public Library Corporation)"
+            ],
+            [
+              "Acronym",
+              "PPAPP"
+            ],
+            [
+              "Legal Status",
+              "State Statutory Body (Badan Berkanun Negeri)"
+            ],
+            [
+              "Headquarters Address",
+              "JKR 2118, Jalan Perpustakaan, Seberang Jaya, 13700 Perai, Pulau Pinang"
+            ],
+            [
+              "Public Operating Hours",
+              "Tuesday - Sunday: 9.45 AM - 6.00 PM (Closed on Mondays and Public Holidays)"
+            ],
+            [
+              "Official Portal",
+              "https://www.penanglib.gov.my"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "number": "2.2",
+      "title": "Vision, Mission and Quality Policy Standards",
+      "paragraphs": [
+        "PPAPP follows the state Penang2030 plan which wants Penang to be a clean, green, smart and happy home for all families living across the island and mainland towns. Big goals guide every worker. All staff members work together so children and adults can read more books and learn computer skills every single day.",
+        "Vision. To serve as the top leading guide that helps every child and adult in Penang read more books and use modern computers by the year 2030. The vision is bright and clear. Every library event works hard to make this goal come true across all five districts.",
+        "Mission. To buy good storybooks and study books in four languages, provide friendly counters, bring computers to kampung villages and teach people of all ages to love learning. Books are bought for everyone. Friendly workers help visitors find the answers they need every single day.",
+        "To make sure visitors get fast and polite service, PPAPP has strict rules called the Quality Policy approved on 30 January 2023, shown below in Table 2.2. Fast service makes visitors happy. These rules promise that making a new library card takes only 10 minutes and borrowing books takes only 3 minutes."
+      ],
+      "figures": [
+        {
+          "caption": "Figure 2.1: PPAPP Official Vision and Mission Charter (2030 Vision)",
+          "image_path": "D:\\GitHub\\uitm-course\\IML310\\report\\assets\\ppapp-visi-misi.jpg",
+          "width_inches": 4.8
+        },
+        {
+          "caption": "Figure 2.2: PPAPP Official Client Charter (Piagam Pelanggan)",
+          "image_path": "D:\\GitHub\\uitm-course\\IML310\\report\\assets\\ppapp-piagam-pelanggan.jpg",
+          "width_inches": 4.8
+        },
+        {
+          "caption": "Figure 2.3: PPAPP Quality Policy and Objectives (Dasar & Objektif Kualiti)",
+          "image_path": "D:\\GitHub\\uitm-course\\IML310\\report\\assets\\ppapp-dasar-objektif-kualiti.jpg",
+          "width_inches": 4.8
+        }
+      ],
+      "tables": [
+        {
+          "caption": "Table 2.2: PPAPP Official Quality Policy and Service Standards",
+          "headers": [
+            "Service Dimension",
+            "Official Quality Target / Benchmark"
+          ],
+          "rows": [
+            [
+              "New Member Registration",
+              "Completed within 10 minutes upon submission of complete documentation"
+            ],
+            [
+              "Book Circulation (Borrowing)",
+              "Processed within 3 minutes per patron"
+            ],
+            [
+              "Book Circulation (Returning)",
+              "Processed within 3 minutes per patron"
+            ],
+            [
+              "Simple Reference Inquiries",
+              "Answered within 15 minutes"
+            ],
+            [
+              "Complex Research Inquiries",
+              "Resolved within 1 working day"
+            ],
+            [
+              "New Acquisition Processing",
+              "Fully catalogued, processed and shelved within 14 working days"
+            ],
+            [
+              "Collection Language Ratio",
+              "45% Malay, 35% English, 10% Chinese and 10% Tamil"
+            ],
+            [
+              "Reading Promotion Attendance",
+              "Minimum of 30 participants per scheduled outreach or literacy session"
+            ],
+            [
+              "Public Complaint Resolution",
+              "Investigated and resolved within 7 working days"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "number": "2.3",
+      "title": "Organizational Structure",
+      "paragraphs": [
+        "The big boss of PPAPP is the Director, Puan Norlina binti Ahmad, who leads the whole library team under the Penang state government to make sure all services run smoothly. Good leaders help everyone work well. The headquarters has three main working divisions that take care of offices, books and visiting people every single day."
+      ],
+      "figures": [
+        {
+          "caption": "Figure 2.4: Official Organizational Chart of PPAPP (Reconstructed High-Resolution Chart)",
+          "image_path": "D:\\GitHub\\uitm-course\\IML310\\report\\assets\\ppapp-org-chart.png",
+          "width_inches": 6.0
+        }
+      ],
+      "tables": []
+    },
+    {
+      "level": 3,
+      "number": "2.3.1",
+      "title": "Bahagian Khidmat Pengurusan (Management Services Division)",
+      "paragraphs": [
+        "This division takes care of money, hiring workers, repairing buildings, buying supplies and running the computer unit called Bahagian Teknologi Maklumat for all library branches across the state. Office work keeps the building running. The IT team takes care of office networks, server computers, the Koha system and desktop PCs across all branches in Penang."
+      ],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "level": 3,
+      "number": "2.3.2",
+      "title": "Bahagian Pembangunan Sumber Maklumat (Information Resource Development Division)",
+      "paragraphs": [
+        "This division buys new books, types their details into Koha, sticks barcode labels on their covers and packs them into delivery crates for branch libraries in every district. Buying books is a careful job. Staff choose books using the 45 percent Malay, 35 percent English, 10 percent Chinese and 10 percent Tamil language quota."
+      ],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "level": 3,
+      "number": "2.3.3",
+      "title": "Bahagian Perkhidmatan Perpustakaan dan Rangkaian (Library Services and Network Division)",
+      "paragraphs": [
+        "This division runs the front borrowing desks at headquarters, looks after the old Malaysiana history room, drives the mobile library bus and helps small town branches across Penang. Counter staff greet people with smiles. They plan holiday storytelling sessions, school reading visits and reading carnivals for children all year long."
+      ],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "level": 2,
+      "number": "2.4",
+      "title": "Library Branch Network and Mobile Services",
+      "paragraphs": [
+        "To help people who live far away from Seberang Jaya, PPAPP built smaller library branches across all five districts of Penang, as listed in Table 2.3. Delivery vans visit every week. Transport vans carry fresh boxes of books from headquarters to small branches so readers always find new stories on the shelves.",
+        "Besides fixed branch buildings like Penanti, Bertam and Pekan Bagan Ajam, PPAPP also drives two big reading vehicles into kampung areas and schools so children can borrow books easily. Moving libraries travel to remote villages. These are the big Mobile Library Bus and the cute MOBBY Van filled with fun storybooks, toys and games for small kids."
+      ],
+      "figures": [],
+      "tables": [
+        {
+          "caption": "Table 2.3: PPAPP Branch Library Network",
+          "headers": [
+            "Facility / Branch Name",
+            "Location Address",
+            "Administrative District"
+          ],
+          "rows": [
+            [
+              "Ibu Pejabat / HQ (Perpustakaan Negeri)",
+              "JKR 2118, Jalan Perpustakaan, Seberang Jaya, 13700 Perai",
+              "Seberang Perai Tengah"
+            ],
+            [
+              "Cawangan George Town",
+              "11, Scotland Road, 10450 George Town",
+              "Timur Laut (Island)"
+            ],
+            [
+              "Perpustakaan Kanak-Kanak",
+              "11, Scotland Road, 10450 George Town",
+              "Timur Laut (Island)"
+            ],
+            [
+              "Cawangan Bukit Mertajam",
+              "29, Jalan Pegawai, 14000 Bukit Mertajam",
+              "Seberang Perai Tengah"
+            ],
+            [
+              "Cawangan Balik Pulau",
+              "Lot 162, Mukim G, Jalan Balik Pulau, 11000 Balik Pulau",
+              "Barat Daya (Island)"
+            ],
+            [
+              "Cawangan Jawi",
+              "14200 Sungai Jawi",
+              "Seberang Perai Selatan"
+            ],
+            [
+              "Cawangan Bertam",
+              "JKR (P) 2687, Jalan Bertam 2, 13200 Kepala Batas",
+              "Seberang Perai Utara"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "number": "2.5",
+      "title": "Core Services Provided",
+      "paragraphs": [
+        "PPAPP offers three main kinds of services so that children, students and grown-ups can read books, use computers and join fun activities without paying any money. Everything is free of charge. Library workers make sure all reading rooms are clean, cool and quiet for studying.",
+        "Core Physical Library Services. Any Malaysian living in Penang can sign up for a free library card by showing their MyKad, letting them take home up to 10 books for 21 days. Borrowing books is very easy. The building has air-conditioned study rooms, a colorful children library and daily newspapers printed in Malay, English, Chinese and Tamil.",
+        "Digital and Electronic Services. Readers can search for books online through Koha WebOPAC, borrow digital books on the eLib phone app and read national e-books on u-Pustaka from their own bedrooms. Reading on phones is popular. People can even pay late book fines online through the eBayar website without driving all the way to the library.",
+        "Community Outreach and Literacy Programmes. The library organizes weekend puppet storytelling, school holiday art contests, basic computer lessons for school pupils and patriotic Merdeka reading games. Many families come to join. These fun activities teach children that reading storybooks is just as fun as playing video games on screens."
+      ],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "level": 2,
+      "number": "2.6",
+      "title": "Student’s Assigned Departments and Rotational Schedule",
+      "paragraphs": [
+        "My host supervisor made an eight-week timetable so that I could move from one department to another between 27 July and 18 September 2026 to learn different library jobs. Rotating departments was exciting every week. This schedule let me practice typing book records, fixing computers, helping counter visitors, visiting branch libraries and building a 360-degree virtual tour."
+      ],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "level": 2,
+      "number": "2.7",
+      "title": "Key Personnel and Supervisory Team",
+      "paragraphs": [
+        "Experienced librarians, computer officers and senior library assistants guided my daily work and gave me kind advice whenever I had questions, as shown in Table 2.4. Kind teachers helped me learn fast. Their patient guidance made sure that all my cataloguing, computer cabling, counter duties and school visits were done properly."
+      ],
+      "figures": [],
+      "tables": [
+        {
+          "caption": "Table 2.4: Key PPAPP Supervisory and Mentoring Personnel",
+          "headers": [
+            "Name",
+            "Designation",
+            "Supervisory Role"
+          ],
+          "rows": [
+            [
+              "Puan Norlina binti Ahmad",
+              "Pengarah (Director)",
+              "Head of Host Organization (PPAPP)"
+            ],
+            [
+              "Puan Norma binti Abdullah @ Omar",
+              "Pustakawan, Bahagian Khidmat Pengurusan",
+              "Overall Host Supervisor and UiTM Liaison"
+            ],
+            [
+              "Puan Hasliza binti Abd Majid",
+              "Pembantu Pustakawan (S3), Unit Teknikal",
+              "Mentor for Koha Cataloguing, MARC21 and DDC"
+            ],
+            [
+              "Encik Parmeswaran A/L Balasubramaniam",
+              "Pembantu Pustakawan (S1), Unit Teknikal",
+              "Supervisor for Physical Processing, Stamping and RFID"
+            ],
+            [
+              "Encik Zambri",
+              "Pembantu Operasi, Unit Teknikal",
+              "Briefing Officer for RFID Transit and Branch Logistics"
+            ],
+            [
+              "Puan Asmah binti Ahmad",
+              "Penolong Pegawai Teknologi Maklumat (FA6), BTM",
+              "Supervisor for Hardware Maintenance, Cabling and Servers"
+            ],
+            [
+              "Encik Mohd Hafiz",
+              "Pegawai, Unit Sirkulasi",
+              "Supervisor for Circulation Counter and Fine Management"
+            ],
+            [
+              "Puan Siti Hajar",
+              "Pegawai, Unit Sirkulasi",
+              "Supervisor for Member Registration and Patron Advisory"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "number": "Chapter 3",
+      "title": "Industrial Training Activities",
+      "paragraphs": [],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "level": 2,
+      "number": "3.1",
+      "title": "Overview of Training Schedule and Department Rotations",
+      "paragraphs": [
+        "I worked from 8.00 in the morning until 5.00 in the evening from Monday to Friday, writing my daily arrival time in the office logbook. Arriving on time was important. Table 3.1 shows the eight-week rotation plan that took me through every major department in the library."
+      ],
+      "figures": [
+        {
+          "caption": "Figure 3.1: Approved Eight-Week Departmental Rotational Schedule",
+          "image_path": "D:\\GitHub\\uitm-course\\IML310\\report\\assets\\training-schedule.jpeg",
+          "width_inches": 5.5
+        }
+      ],
+      "tables": [
+        {
+          "caption": "Table 3.1: Eight-Week Industrial Training Rotational Schedule",
+          "headers": [
+            "Week",
+            "Date Range",
+            "Assigned Division / Unit",
+            "Primary Operational Focus"
+          ],
+          "rows": [
+            [
+              "Week 1",
+              "27 July - 31 July 2026",
+              "Unit Pendokumentasian & Teknikal",
+              "Koha cataloguing (MARC21/RDA), DDC, physical processing and transit"
+            ],
+            [
+              "Week 2",
+              "3 Aug - 7 Aug 2026",
+              "Bahagian Teknologi Maklumat (BTM)",
+              "PC diagnostics, RAM/PSU upgrades, T568B cabling and server logs"
+            ],
+            [
+              "Week 3",
+              "10 Aug - 14 Aug 2026",
+              "Unit Sirkulasi",
+              "Loan/return processing, fine collection, registration and WebOPAC help"
+            ],
+            [
+              "Week 4",
+              "18 Aug - 22 Aug 2026",
+              "Bahagian Rangkaian Perpustakaan",
+              "District branch deployments (Penanti, Bertam, etc.) and school outreach"
+            ],
+            [
+              "Week 5",
+              "24 Aug - 28 Aug 2026",
+              "Bahagian Perkhidmatan Perpustakaan",
+              "Level 2 Reference Desk, Malaysiana archive and stack shelf-reading"
+            ],
+            [
+              "Week 6",
+              "1 Sept - 4 Sept 2026",
+              "Program Galakan Membaca",
+              "Merdeka historical exhibition setup and children's literacy contests"
+            ],
+            [
+              "Weeks 7-8",
+              "7 Sept - 18 Sept 2026",
+              "Unit Projek Khas & ICT",
+              "360-degree branch virtual tour photography, stitching and handover"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "number": "3.2",
+      "title": "Unit Pendokumentasian dan Teknikal (Week 1)",
+      "paragraphs": [
+        "In Week 1, I worked in the Technical Room under the Information Resource Development Division to prepare new books before they went onto the public shelves. My first week was busy. Senior cataloguing staff showed me how new books are checked, stamped, labelled and placed into the computer system."
+      ],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "level": 3,
+      "number": "3.2.1",
+      "title": "Bibliographic Record Creation in Koha ILS",
+      "paragraphs": [
+        "Supervised by Puan Hasliza binti Abd Majid, I typed computer records in the Koha library system for five brand new book titles with 76 physical copies. Typing book details required careful eyes. We followed standard MARC21 and RDA rules so that every detail about the book was saved correctly.",
+        "Identifiers and Access Points. I typed the 13-digit ISBN number in tag 020, the main author name in tag 100 and other helper authors or editors in tag 700. Author names were checked carefully. Saving author names correctly helps readers search for their favorite writers in the online catalogue.",
+        "Title and Publication Statement. I typed the exact book title and writer credit in tag 245, followed by publisher name, town and printing year in tag 264. Book titles were typed without spelling mistakes. This updated tag 264 replaced the older AACR2 tag 260 that libraries used in the past.",
+        "RDA Content, Media and Carrier Types. We typed code 336 for text content, code 337 for unmediated paper media and code 338 for book carrier format so the computer knows it is a paper book. Format codes were saved properly. These codes help library search screens show whether an item is a paper book, a computer file or a video disc."
+      ],
+      "figures": [
+        {
+          "caption": "Figure 3.2: Koha ILS Bibliographic Cataloguing Interface (MARC21 Record Entry)",
+          "image_path": "D:\\GitHub\\uitm-course\\IML310\\report\\assets\\koha-cataloguing-interface.png",
+          "width_inches": 5.5
+        }
+      ],
+      "tables": []
+    },
+    {
+      "level": 3,
+      "number": "3.2.2",
+      "title": "Subject Indexing and Classification",
+      "paragraphs": [
+        "We picked subject words from the Sears List of Subject Headings and saved them into MARC21 tag 650 so people can search by topic like science or history. Subject words matched book stories well. Then I used Dewey Decimal Classification number tables to give each book a call number sticker, checking Koha shelves so two different books never got the exact same number."
+      ],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "level": 3,
+      "number": "3.2.3",
+      "title": "Holdings Creation and Barcode Generation",
+      "paragraphs": [
+        "After typing the book information, I made 76 copy records in Koha using code 942 for book type and code 952 for barcode numbers, shelf locations and home branch names. Every book got its own barcode sticker. I also took sharp digital photos of the front covers and uploaded them into Koha so children can see pictures of the book covers on the search screen."
+      ],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "level": 3,
+      "number": "3.2.4",
+      "title": "Physical End-Processing",
+      "paragraphs": [
+        "Under the kind guidance of Encik Parmeswaran A/L Balasubramaniam, I prepared all 76 physical books by hand so they would stay strong and safe from thieves. Hand processing required patient work. Each step was done carefully to protect the pages from tearing when hundreds of readers borrow them over several years.",
+        "Ownership Stamping. We stamped the official PPAPP ink stamp onto the title page and on a secret page inside the book to prove the book belongs to Penang Public Library. Stamping required steady hands. Putting ink stamps in secret spots stops dishonest people from stealing books or tearing out pages.",
+        "Labeling and Security Tagging. We pasted call number stickers on the book spines and stuck barcode labels exactly 2.5 cm from the bottom edge of the back cover, hiding thin RFID security strips inside the spine gap. Barcode scanners read the numbers instantly. If someone tries to walk out of the door without borrowing the book, the security gates ring loudly.",
+        "Preservation Jacketing. Expensive books that cost more than RM100.00 were wrapped with clear plastic covers using scissors and tape to keep them safe from dirty fingers. Clear plastic covers looked very tidy. Wrapping keeps the cover pictures bright and stops rain or spilled juice from ruining expensive library books."
+      ],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "level": 3,
+      "number": "3.2.5",
+      "title": "Branch Transit and Distribution",
+      "paragraphs": [
+        "When all 76 books were ready, I sorted them into wooden boxes for different town branches, scanned them in Koha to show they were travelling and packed them into heavy crates. Carrying heavy boxes took teamwork. Encik Zambri explained how delivery vans drive along fixed roads every week to drop off new books at library branches across Penang."
+      ],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "level": 2,
+      "number": "3.3",
+      "title": "Bahagian Teknologi Maklumat (Week 2)",
+      "paragraphs": [
+        "In Week 2, I worked in the computer room with Assistant IT Officer Puan Asmah binti Ahmad to learn how library computers, wires and websites are kept running smoothly. Fixing computers was very interesting. I learned what to do when desktop PCs become slow, screen displays freeze or internet cables stop working."
+      ],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "level": 3,
+      "number": "3.3.1",
+      "title": "PC Hardware Maintenance and Diagnostics",
+      "paragraphs": [
+        "I cleaned dusty desktop computers used by library staff and visitors, blowing out thick gray dust from inside metal cases using an electric air blower and soft brush. Cleaning dust kept PCs cool. I also put in bigger 8 GB memory sticks and replaced broken power supply boxes so the computers turned on quickly without shutting down."
+      ],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "level": 3,
+      "number": "3.3.2",
+      "title": "System Image Backup and Recovery",
+      "paragraphs": [
+        "To fix broken computers fast without reinstalling Windows for hours, I copied complete backup files onto an external SSD drive using Acronis True Image software booted from a Ventoy USB stick. Backup software worked like magic. Copying the ready-made backup file fixed a broken computer in just ten minutes instead of wasting half a day installing software by hand."
+      ],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "level": 3,
+      "number": "3.3.3",
+      "title": "Network Infrastructure: RJ45 Cabling and Testing",
+      "paragraphs": [
+        "I made five brand new blue internet cables for second-floor staff desks because the old wires had broken plastic clips. Making cables took good concentration. I untwisted the eight colorful tiny wires, put them in the T568B color order, squeezed them into clear RJ45 plugs with metal crimper pliers and tested them on a cable tester with blinking green lights."
+      ],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "level": 3,
+      "number": "3.3.4",
+      "title": "Koha ILS Server Administration and Digital Services",
+      "paragraphs": [
+        "Using a student practice account, I checked computer server logs and tested the WebOPAC website, eLib phone app and u-Pustaka reading portal on desktop screens and smartphones. Websites opened fast without errors. Testing confirmed that library members can log in easily and read electronic storybooks from home without facing any technical glitches."
+      ],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "level": 2,
+      "number": "3.4",
+      "title": "Unit Sirkulasi (Week 3)",
+      "paragraphs": [
+        "Week 3 was spent at the front borrowing desk on the ground floor of Seberang Jaya library under the guidance of Encik Mohd Hafiz and Puan Siti Hajar. Counter work kept us busy. Working at the front counter gave me the chance to talk to real visitors, stamp due dates and help people borrow books."
+      ],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "level": 3,
+      "number": "3.4.1",
+      "title": "Public Counter Operations",
+      "paragraphs": [
+        "I scanned library cards and book barcodes using laser barcode guns and flat RFID sensor pads to borrow, return and renew books within the three-minute quality rule. Scanning books was very fast. I also checked identity cards, printed new plastic library cards for school children and reminded parents that they could borrow 10 books for 21 days."
+      ],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "level": 3,
+      "number": "3.4.2",
+      "title": "Overdue and Fine Management",
+      "paragraphs": [
+        "Every morning before the main doors opened at 9.45 AM, I emptied books dropped into the outside drive-through return box and scanned them into Koha. Sorting returned books took good speed. When visitors returned overdue books, I counted their small late fines, collected cash, printed official receipts and stacked books neatly onto rolling trolleys."
+      ],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "level": 3,
+      "number": "3.4.3",
+      "title": "OPAC Assistance and User Advisory",
+      "paragraphs": [
+        "I helped library visitors, especially elderly people and primary school kids, use the touchscreen computers to find books by typing author names and book titles. Visitors smiled and said thank you. Once the computer screen showed the correct shelf number, I walked with visitors to the second-floor shelves to help them pick the exact storybook they wanted."
+      ],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "level": 3,
+      "number": "3.4.4",
+      "title": "New Book Intake and Display Preparation",
+      "paragraphs": [
+        "When fresh boxes of books arrived from the technical room, I scanned them into Koha to show they were ready for readers, stuck date-due slips in the back and arranged them on front display stands. Front display stands looked colorful and neat. Putting attractive covers right near the entrance made visitors stop and pick up exciting new books to take home."
+      ],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "level": 2,
+      "number": "3.5",
+      "title": "Bahagian Rangkaian Perpustakaan (Week 4)",
+      "paragraphs": [
+        "In Week 4, I travelled with the library network team to visit small neighborhood library branches across mainland Penang, including Penanti, AEON Mall Alma, Digital Tasek Gelugor, Pekan Bagan Ajam and Bertam. Riding in the van was exciting. Seeing different branches showed me how a central library supports small neighborhood reading rooms in different towns."
+      ],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "level": 3,
+      "number": "3.5.1",
+      "title": "Branch Library Deployments",
+      "paragraphs": [
+        "At small town libraries like Penanti, Pekan Bagan Ajam and Bertam, I helped branch workers open doors in the morning, answer visitor questions and arrange books neatly on the metal shelves. Morning routines were finished quickly. These visits showed me that even a tiny library with just two workers can provide warm and helpful service to local kampung families."
+      ],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "level": 3,
+      "number": "3.5.2",
+      "title": "Community Branch Service Models",
+      "paragraphs": [
+        "I noticed that small town branches buy books that match what local kampung families like to read most, such as Malay novels, colorful picture books, recipe books and school exam revision guides. Books matched what village people wanted. These cozy branches save families time and bus money because they do not have to travel all the way to Seberang Jaya to borrow books."
+      ],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "level": 2,
+      "number": "3.6",
+      "title": "Library Outreach and Community Programmes (Weeks 3-4)",
+      "paragraphs": [
+        "During Weeks 3 and 4, I joined two school reading visits where library vans drove out to primary schools to get young boys and girls excited about reading books. School visits were noisy and happy. Meeting cheerful pupils in their school halls was one of the most enjoyable parts of my entire eight-week industrial training.",
+        "School Outreach at SK Permatang Pasir. We set up colorful exhibition tables, held fun hand puppet storytelling shows for more than 40 young pupils and showed older students how to find facts in reference books. Pupils laughed and clapped their hands. We also showed primary teachers how to download free children e-books on their smartphones using the state eLib application.",
+        "Interactive Exhibition at SK Macang Bubok. On 19 August 2026, our team joined a big reading carnival with three primary schools, where I ran a fun treasure hunt game using big encyclopedia books. Finding answers in encyclopedias was exciting. During the carnival, our team signed up more than 50 new primary school pupils for free library memberships in Koha."
+      ],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "level": 2,
+      "number": "3.7",
+      "title": "Bahagian Perkhidmatan Perpustakaan - Headquarters Operations (Week 5)",
+      "paragraphs": [
+        "In Week 5, I worked upstairs at the Level 2 Reference Desk and open quiet study halls in Seberang Jaya to help visitors search for difficult facts. The reference floor was quiet. Working on the reference floor helped me understand how university students, school teachers and writers find historical papers and old records."
+      ],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "level": 3,
+      "number": "3.7.1",
+      "title": "Reference Desk Inquiries and Research Help",
+      "paragraphs": [
+        "I helped university students and local writers find rare old papers in the locked Malaysiana room, including state meeting reports, colonial trade records, old newspapers and microfilms. Old books were handled gently. Whenever researchers wanted photocopies of old pages, I followed the Malaysian Copyright Act 1987 rules so that no historical books were damaged by photocopying machines."
+      ],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "level": 3,
+      "number": "3.7.2",
+      "title": "Stack Maintenance and Shelf-Reading",
+      "paragraphs": [
+        "Every morning I checked the book shelves on Level 1 and Level 2, reading the number stickers from left to right to put wrongly placed books back into their correct order. Shelf checking kept all books tidy. When I spotted books with torn covers or loose pages, I wrote down their titles and sent them to the technical room for tape repair."
+      ],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "level": 2,
+      "number": "3.8",
+      "title": "Library Outreach and National Day Programme (Week 6)",
+      "paragraphs": [
+        "Week 6 happened during Malaysia National Day Merdeka celebrations, so I helped the Reading Promotion Unit decorate the library and run fun holiday events for visiting children. Flying Malaysian flags looked beautiful everywhere. Many families brought their children to the library during the school holidays to see the patriotic exhibitions and join fun games.",
+        "Merdeka Historical Exhibition. We set up glass display cases in the main lobby showing black-and-white photos of independence heroes, old newspaper clippings and written stories about how Malaysia became an independent nation in 1957. Old photos looked proud and inspiring. Many visiting parents and children stopped to read about the brave leaders who built our country.",
+        "Community Patriotic Competitions. I helped run a Merdeka coloring contest for small children and a Malaysian history quiz for secondary school students during the school holidays, giving away cute pin badges and free storybooks to winners. Children colored their flag pictures happily. Helping run these contests taught me how to speak clearly to big groups of excited children."
+      ],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "level": 2,
+      "number": "3.9",
+      "title": "Special Project: 360-Degree Virtual Tour of PPAPP Branch Network (Weeks 7-8)",
+      "paragraphs": [
+        "During the last two weeks of my attachment, I worked with the IT unit to make a 360-degree round photo tour of library branches so people can look inside library rooms on the internet. Making virtual tours was super fun. The goal was to let children and parents see the nice reading rooms before they visit in person."
+      ],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "level": 3,
+      "number": "3.9.1",
+      "title": "Planning and Panoramic Photography",
+      "paragraphs": [
+        "After studying building floor drawings with IT staff, I stood in the middle of rooms with a special round camera on a tall metal tripod to take 360-degree panoramic photos of doors, counters, reading rooms, computer labs and children play areas. The camera took wide round pictures. We took photos when fewer people were around so that no visitor faces appeared in public photos on the web."
+      ],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "level": 3,
+      "number": "3.9.2",
+      "title": "Tour Assembly and Presentation",
+      "paragraphs": [
+        "I loaded the round photos into virtual tour software on the computer, adding clickable arrow buttons, room name tags and drop-down menus so online viewers can walk through library rooms with mouse clicks. Moving through rooms on screen felt realistic. On my last week, I showed the finished virtual tour to Puan Norma and Puan Asmah, who praised the project for helping the library show its rooms online."
+      ],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "level": 2,
+      "number": "3.10",
+      "title": "Summary of Competencies Applied",
+      "paragraphs": [
+        "During my eight weeks of training, I combined college library lessons with practical computer and customer service skills, including typing MARC21 book records, arranging DDC numbers, cleaning computer parts, making internet cables, helping counter visitors and building a 360-degree virtual tour. My practical skills grew bigger every week. Learning these skills alongside my 18 years of university library work prepared me to be a better library helper in the future."
+      ],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "level": 1,
+      "number": "Chapter 4",
+      "title": "Learning Outcomes and Achievements",
+      "paragraphs": [],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "level": 2,
+      "number": "4.1",
+      "title": "Application of Theoretical Knowledge",
+      "paragraphs": [
+        "Working in a real public library showed me that lessons taught in college classrooms are very useful when dealing with thousands of real books and real visitors every day. College lessons made sense in practice. Typing MARC21 records and DDC numbers in Koha showed how correct details help people find books, while watching the 3-minute borrowing rule proved that good management rules keep visitor queues moving fast."
+      ],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "level": 2,
+      "number": "4.2",
+      "title": "Technical and Soft Skills Acquired",
+      "paragraphs": [
+        "During my eight weeks at PPAPP, I learned how to type book records on computers, repair desktop hardware, make internet cables and speak politely to all kinds of library visitors. Practical practice taught me useful tricks. Table 4.1 shows all the technical and friendly customer service skills I learned and practiced during my industrial training."
+      ],
+      "figures": [],
+      "tables": [
+        {
+          "caption": "Table 3.2: Technical and Professional Competencies Acquired",
+          "headers": [
+            "Competency Domain",
+            "Specific Skills and Tools Mastered",
+            "Operational Impact"
+          ],
+          "rows": [
+            [
+              "Bibliographic Control",
+              "Koha ILS cataloguing (020, 100, 245, 264, 336-338, 650, 942, 952), DDC classification, WebOPAC cover uploads",
+              "Processed 76 physical items accurately for multi-branch distribution"
+            ],
+            [
+              "Physical Preservation",
+              "Property stamping, spine labeling (2.5 cm standard), RFID tag integration, polypropylene jacketing",
+              "Enhanced shelf durability and anti-theft security for high-value stock"
+            ],
+            [
+              "ICT & Networking",
+              "PC RAM/PSU replacement, POST/BIOS verification, Acronis/Ventoy UEFI disk imaging, TIA/EIA-568B RJ45 crimping",
+              "Reduced administrative workstation downtime and stabilized LAN connectivity"
+            ],
+            [
+              "Digital Content Creation",
+              "Eye-level 360° panoramic photography, equirectangular stitching, interactive hotspot authoring",
+              "Delivered a functional virtual tour prototype for PPAPP branch promotion"
+            ],
+            [
+              "Public Relations & Ethics",
+              "Conflict de-escalation at circulation desks, multilingual patron advisory, inter-departmental teamwork",
+              "Maintained calm, compliant service delivery during peak holiday queues"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "number": "4.3",
+      "title": "Comparative Analysis: Academic vs. Public Library Operations",
+      "paragraphs": [
+        "Because I have worked for 18 years at UiTM university library, doing this training gave me a wonderful chance to see how a state public library differs from a college library, as shown in Table 4.2. Comparing both libraries was very interesting. Knowing these differences helps library workers understand that university students need deep research textbooks, while public libraries must welcome toddlers, parents and grandparents with friendly storybooks."
+      ],
+      "figures": [],
+      "tables": [
+        {
+          "caption": "Table 4.1: Comparative Operational Matrix: Academic vs. Public Library",
+          "headers": [
+            "Operational Dimension",
+            "Academic Library (UiTM PTAR)",
+            "State Public Library (PPAPP)"
+          ],
+          "rows": [
+            [
+              "Primary User Demographics",
+              "Homogeneous academic community (undergraduate/postgraduate students, lecturers, researchers)",
+              "Heterogeneous general public (toddlers, primary/secondary pupils, families, working adults, retirees)"
+            ],
+            [
+              "Classification System",
+              "Library of Congress Classification (LCC) - granular alphanumeric notation suited for specialized disciplinary research",
+              "Dewey Decimal Classification (DDC) - intuitive decimal hierarchy optimized for general browsing and public self-service"
+            ],
+            [
+              "Collection Development Focus",
+              "Curriculum-aligned textbooks, peer-reviewed scholarly journals, theses and academic databases",
+              "Popular multilingual fiction (45.35:10.10 quota), children's literature, lifelong learning guides and local Malaysiana"
+            ],
+            [
+              "Outreach & Service Model",
+              "Academic information literacy classes, citation workshops and faculty liaison services",
+              "Mobile libraries (Bus/MOBBY), school reading carnivals, storytelling and community holiday programmes"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "number": "4.4",
+      "title": "Operational Challenges and Problem Solving",
+      "paragraphs": [
+        "I faced three real problems while working at the library, but by staying calm, thinking carefully and asking kind supervisors for help, I solved every single one of them successfully. Facing challenges helped me grow. Solving problems properly ensured that books were ready on time and visitors left the borrowing counters with big smiles.",
+        "Switching from University LCC to Public Library DDC Numbers. At UiTM college library I always used Library of Congress letters, so learning Dewey Decimal numbers with small decimal points and simpler author marks was a bit slow in my first few days. Daily practice helped me improve. I opened official Dewey books with Puan Hasliza, checked existing Koha records on screen and made a small cheat-sheet card on my desk showing common numbers for quick checking.",
+        "Avoiding Delays When Preparing 76 Books at Once. Stamping ink, sticking barcodes, hiding security strips and wrapping plastic covers on 76 new books all by myself was a big pile of work that could take too long. Teamwork and order saved time. I grouped all books into lines by size and branch town, doing all the stamping first, then all the stickers and then all the plastic wrapping, which finished the whole batch very quickly.",
+        "Calming Down Visitors Who Were Unhappy About Overdue Fines. During busy weekend shifts, a few borrowers were unhappy when told they had to pay small late fines for books kept past their due dates. Speaking softly prevented loud arguments. I smiled, spoke politely, showed them the borrowed dates on the computer screen and explained that the outside return box is open 24 hours every day so they can drop books off anytime without paying fines."
+      ],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "level": 1,
+      "number": "Chapter 5",
+      "title": "Recommendations and Conclusions",
+      "paragraphs": [],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "level": 2,
+      "number": "5.1",
+      "title": "Recommendations for the Host Organization (PPAPP)",
+      "paragraphs": [
+        "After working eight weeks at the main building and visiting several town branches, I have three simple ideas that can help Penang Public Library Corporation run its daily work even better. Simple ideas can help a lot. Doing these things will make work easier for library staff and make visits even more enjoyable for children and parents.",
+        "Giving New Students a Welcome Starter Pack on Day One. Giving every incoming trainee a simple printed folder on their first morning with a staff map, building chart, quality rules and an eight-week timetable would help new students start working much faster. Early guidance helps new students feel welcome. Knowing what to do from the first morning helps trainees understand where to go and who to ask for help without feeling shy.",
+        "Putting Faster SSD Drives and Extra Memory into Public Computers. In Week 2, I noticed that some older desktop computers in the public internet corner opened web pages slowly when visitors watched educational videos or opened big websites. Faster computers make visitors happy. Putting in fast Solid-State Drives and 8 GB memory sticks would make public computers boot up quickly and stop library visitors from waiting too long.",
+        "Teaching Trainees How to Catalog Digital Books on Computers. Giving college trainees a short workshop on how to enter records for electronic storybooks, internet magazines and eLib phone downloads would be a wonderful addition to normal paper book processing. Digital storybooks are becoming very popular. Learning how to manage electronic books will help library students become ready for future computer-based libraries."
+      ],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "level": 2,
+      "number": "5.2",
+      "title": "Recommendations for the Faculty (UiTM Fakulti Sains Maklumat)",
+      "paragraphs": [
+        "To help future Diploma in Library Informatics students prepare for real library jobs, I would like to offer two friendly ideas to our UiTM faculty teachers. Friendly ideas help our college grow. Updating classroom lessons with practical computer exercises will help students feel confident when they walk into real library workplaces.",
+        "Teaching Students to Use Real Koha Library Software in Class Labs. Setting up hands-on Koha practice labs during college semesters so students can type real MARC21 book tags like 264 and 952 before they start their industrial training would be extremely helpful. Practice in class builds great confidence. When students already know how to use Koha in college labs, they can start helping real libraries on their very first day without feeling nervous.",
+        "Giving Students Ten Weeks Instead of Eight Weeks for Training. Adding two more weeks to the fieldworks course would give students enough time to visit all library branches and complete big creative computer projects like virtual tours without rushing their counter duties. Longer training gives more time to learn. With ten weeks, students could finish exciting digital media projects that bring real benefits to their host libraries."
+      ],
+      "figures": [],
+      "tables": []
+    },
+    {
+      "level": 2,
+      "number": "5.3",
+      "title": "Conclusion",
+      "paragraphs": [
+        "My eight weeks of industrial training at Penang Public Library Corporation from 27 July until 18 September 2026 was a happy, exciting and wonderful learning experience. Real library work taught me great lessons. Moving between cataloguing desks, computer workshops, borrowing counters, town branches, reference rooms and school reading visits helped me see how a real public library brings knowledge to all people. Comparing public library Dewey Decimal systems with my 18 years of university library work made me a more capable and helpful library worker. I want to say a big thank you to my host supervisor Puan Norma, my kind mentors Puan Hasliza, Encik Parmeswaran, Puan Asmah, Encik Mohd Hafiz and Puan Siti Hajar as well as my faculty supervisor Dr. Noryana binti Ahmad Khusaini for helping me complete my industrial training successfully."
+      ],
+      "figures": [],
+      "tables": []
+    }
+  ]
+}

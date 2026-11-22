@@ -1,0 +1,19 @@
+# Daily Log: 12 August 2026 (Wednesday)
+
+**Week:** Week 3 of 8
+**Department:** Unit Sirkulasi (Bahagian Perkhidmatan Perpustakaan)
+**Supervisor / Key Personnel:** Pustakawan / Pegawai Unit Sirkulasi (Encik Mohd Hafiz / Puan Siti Hajar)
+
+---
+
+| DATE | EXACT NATURE OF WORK DONE | SUPERVISORS REMARKS |
+| --- | --- | --- |
+| 12/08/2026 | Reported for duty at Unit Sirkulasi (Circulation Unit), PPAPP Headquarters at 08:24 AM (Clocked-In via TimeTec HR) for Day 13 of industrial training. Participated in an external library outreach and promotion program at Sekolah Kebangsaan Permatang Pasir (SK Permatang Pasir) during the morning session, followed by afternoon front-desk circulation operations at PPAPP Headquarters:1. **Library Outreach & Promotion Program at SK Permatang Pasir (8:00 AM – 1:00 PM):** Assigned to the official PPAPP outreach and promotion team at Sekolah Kebangsaan Permatang Pasir (SK Permatang Pasir). Assisted in setting up the mobile library exhibition booth, promotional banners, membership registration counters, and interactive reading/game stations. Facilitated student engagement activities, promoted PPAPP membership categories (Keahlian Kanak-Kanak & Keluarga) and digital library e-Services (eLib e-books), registered new primary school student memberships using mobile registration forms, and conducted storytelling and information literacy awareness sessions for SK Permatang Pasir students and teaching staff.2. **Public Counter & Member Services (Afternoon Session):** Returned to PPAPP Headquarters at 1:15 PM. Stationed at the Main Circulation Desk (Kaunter Utama Sirkulasi) for afternoon public operating hours. Handled user registration, membership card issuance, and book loans (pinjaman) and returns (pemulangan) via Koha ILS using barcode scanners and RFID terminals.3. **OPAC Assistance & User Advisory:** Provided directional and reference assistance at the counter, guiding patrons on querying the Koha Online Public Access Catalog (OPAC) to locate call numbers (DDC) and verify real-time shelf status.4. **Book Return Chute & Fine Management:** Processed intake and sorting of returned books from the exterior Book Drop / Return Chute (*Peti Pemulangan Buku*). Inspected physical condition, cleared overdue tags in the Koha circulation module, processed fine payments (*denda lewat*), and sorted returned titles onto mobile book trolleys in DDC numerical sequence for reshelving.5. **New Book Intake & Physical End-Processing:** Received newly cataloged titles from the Cataloging Unit. Executed system check-in within the Koha circulation module and performed physical end-processing by affixing due date slips (*slip tarikh pemulangan*) on the inside cover of each book.**Reflection:** Gained valuable hands-on experience in public library outreach logistics, user engagement, and community promotion at SK Permatang Pasir, as well as core public circulation workflows at PPAPP Headquarters. Participating in the school promotion program directly applied theoretical principles from IM144 coursework, specifically **IML301** (*Library Outreach*), **IML257** (*Libraries and Customers*), and **IML152** (*Introduction to Library Operations*). Gained a practical understanding of how public libraries extend services beyond physical walls to foster reading literacy and community connections. | Person |
+
+# Media & Document Evidence Mapping
+
+- **Attendance Record:** TimeTec HR Attendance Screenshot (12/08/2026) (Clock-In: 08:24 AM)
+- **Library Outreach & Promotion Program:** SK Permatang Pasir Promotion Booth & Student Registration (08:00 AM – 01:00 PM)
+- **Circulation Counter Operations:** Public Check-In/Check-Out & Membership Processing (12/08/2026)
+- **Returned Material Sorting:** Book Return Chute Audit & DDC Trolley Sorting (12/08/2026)
+- **New Book Intake & End-Processing:** Inter-Unit Handover & Date-Due Slip Pasting (12/08/2026)

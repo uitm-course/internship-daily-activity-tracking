@@ -1,0 +1,101 @@
+{
+  "code": "IML310",
+  "title": "Library Fieldworks (Industrial Training)",
+  "faculty": "Faculty of Information Management",
+  "programme": "Diploma in Library Informatics (IM144 / CDIM144)",
+  "credits": 4,
+  "semester": "20264",
+  "campus": "UiTM Cawangan Kedah (Kampus Sungai Petani)",
+  "domain": "library_science",
+  "assessment_model": "Fieldwork_Report",
+  "assessments": [
+    {
+      "id": "A1",
+      "title": "Practical Training Daily & Weekly Logbook",
+      "type": "logbook",
+      "weight": 40,
+      "clos": ["CLO1", "CLO2"],
+      "due_week": 11,
+      "due_date": "2026-12-20",
+      "template_path": "progress/logbook-week1.md"
+    },
+    {
+      "id": "A2",
+      "title": "PPAPP Supervisor & Faculty Evaluation (Practical & Social Skills)",
+      "type": "evaluation",
+      "weight": 30,
+      "clos": ["CLO2", "CLO3"],
+      "due_week": 13,
+      "due_date": "2027-01-10",
+      "template_path": "documents/GUIDES IML310 - Version 1 (Updated November 2025).pdf"
+    },
+    {
+      "id": "A3",
+      "title": "Library Fieldwork Final Comprehensive Report",
+      "type": "final_report",
+      "weight": 30,
+      "clos": ["CLO3", "CLO4"],
+      "due_week": 14,
+      "due_date": "2027-01-17",
+      "template_path": "report/draft-report-simplified.md"
+    }
+  ],
+  "topics": [
+    "Orientation & Public Library Administration (PPAPP)",
+    "Acquisitions & Technical Services",
+    "Cataloging & Metadata (MARC21, RDA, DDC)",
+    "Reference Services & Information Delivery",
+    "Customer Care & Circulation Services",
+    "Digital Repositories & Local Content Digitization",
+    "Children & Community Outreach Programs",
+    "Final Report Compilation & Professional Reflection"
+  ],
+  "lecturer": {
+    "name": "Dr. Noryana binti Ahmad Khusaini",
+    "role": "Faculty Supervisor",
+    "coordinator": "Puan Anis Faradella binti Abdul Malik",
+    "organization": "Perbadanan Perpustakaan Awam Pulau Pinang (PPAPP)"
+  },
+  "student": {
+    "name": "Muhamad Nasrul Bin Hussain",
+    "id": "2024620964",
+    "ic": "820531075321",
+    "class_group": "KCDIM1445E",
+    "faculty_campus": "UiTM Cawangan Kedah (Kampus Sungai Petani)",
+    "cgpa": "3.64"
+  },
+  "timetable": {
+    "slots": [
+      {
+        "day": "Continuous",
+        "time": "08:30 AM – 04:30 PM",
+        "room": "PPAPP Seberang Jaya",
+        "mode": "Practical Placement"
+      }
+    ]
+  },
+  "sibling_tools": {
+    "humanizer": {
+      "path": "../humanizer",
+      "purpose": "Anti-AI detection rewriting to lower AI detection percentages on student assignment drafts"
+    },
+    "docx_processor": {
+      "path": "../DOCX-PROCESSOR",
+      "purpose": "Generates official UiTM submission reports in DOCX format"
+    },
+    "html_processor": {
+      "path": "../html-content-processor",
+      "purpose": "Generates official UiTM reports and previews in HTML format"
+    },
+    "course_manager": {
+      "path": "../course-manager",
+      "purpose": "Academic Cockpit & Semester Operations Manager integrating master deadlines and cohort data"
+    }
+  },
+  "external_systems": {
+    "academic_calendar": "D:\\RepoTools\\GitHub\\uitm-systems\\uitm-academic-calendar",
+    "timetable": "D:\\RepoTools\\GitHub\\uitm-systems\\uitm-timetable"
+  },
+  "created_by": "Course Builder Agent via Course Manager",
+  "archetype": "Archetype B (Fieldwork)"
+}

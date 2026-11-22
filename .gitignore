@@ -1,0 +1,12 @@
+.env*
+.gemini/
+__pycache__/
+*.pyc
+~$*
+
+# Exclude heavy raw media evidence
+media/evidence/
+
+# Exclude heavy references and exemplars
+references/exemplars/
+
