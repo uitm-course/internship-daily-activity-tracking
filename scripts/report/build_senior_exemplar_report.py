@@ -1271,8 +1271,8 @@ def build_references_and_appendices(doc, sectPr_2):
                 r_cap = p_cap.add_run("Promotional Virtual Tour Access Portal (Scan with Mobile Camera to Launch Prototype)")
                 set_run_font(r_cap, font_name="Arial", size_pt=10, bold=True)
                 
-    # Finalize Section 2 by attaching sectPr_2 to the body
-    doc._body._element.append(sectPr_2)
+    # Finalize Section 2: sectPr_2 is already attached to body from the start
+    pass
 
 
 # ---------------------------------------------------------------------------
@@ -1300,7 +1300,9 @@ def main():
     # 3. Clear body children while preserving sectPrs
     for child in list(body):
         body.remove(child)
-    print("Cleared template body.")
+    # Immediately re-attach sectPrs[2] to body so doc.sections is never empty for add_table!
+    body.append(sectPrs[2])
+    print("Cleared template body and preserved sectPrs[2] on body.")
     
     # 4. Build Document Structure
     build_section_0(doc, sectPrs[0])
