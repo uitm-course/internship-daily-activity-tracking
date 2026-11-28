@@ -47,7 +47,7 @@ First and foremost, all praise and deepest gratitude are expressed to Allah the 
 
 Sincerest appreciation and profound professional respect are extended to the leadership of **PPAPP**, particularly to Director **Puan Norlina binti Ahmad**, for granting institutional approval and welcoming me into the state library system. Special and heartfelt thanks are conveyed to my primary host supervisor, **Puan Norma binti Abdullah @ Omar**, for her tireless mentoring, operational wisdom, and unwavering encouragement across all eight rotational weeks.
 
-I also extend my warmest gratitude to my departmental mentors across **PPAPP**, including **Puan Hasliza binti Abd Majid** and **Encik Parmeswaran A/L Balasubramaniam** (**Unit Pendokumentasian dan Teknikal**), **Encik Hairul Fikri bin Omar** and **Puan Asmah binti Ahmad** (**Bahagian Teknologi Maklumat**), Puan Nor Azizah and Encik Zulkifli (**Unit Sirkulasi**), and **Puan Manja binti Awang** and **Encik Muhammad Hazwanuddin bin Abdul Halem** (**Bahagian Rangkaian Perpustakaan**). Their generous guidance and professional sharing enriched my practical learning experience immeasurably.
+I also extend my warmest gratitude to my departmental mentors across **PPAPP**, including **Puan Hasliza binti Abd Majid** and **Encik Parmeswaran A/L Balasubramaniam** (**Unit Pendokumentasian dan Teknikal**), **Encik Hairul Fikri bin Omar** and **Puan Asmah binti Ahmad** (**Bahagian Teknologi Maklumat**), **Cik Ummil Khairiah binti Azhar** and **Encik Yusri** (**Unit Sirkulasi**), and **Puan Manja binti Awang** and **Encik Muhammad Hazwanuddin bin Abdul Halem** (**Bahagian Rangkaian Perpustakaan**). Their generous guidance and professional sharing enriched my practical learning experience immeasurably.
 
 From **Universiti Teknologi MARA** Cawangan Kedah, I express my earnest appreciation to Faculty Supervisor **Dr. Noryana binti Ahmad Khusaini** and Faculty Coordinator **Puan Anis Faradella binti Abdul Malik** for their invaluable academic guidance, constructive reviews, and continuous support throughout this semester. Finally, my heartfelt love and gratitude go to my beloved family and colleagues at **Perpustakaan Tun Abdul Razak (PTAR)**, **UiTM Cawangan Pulau Pinang**, whose prayers and support have sustained my academic and professional journey.
 
@@ -419,7 +419,7 @@ Senior librarians, computer officers and senior library assistants were guiding 
 | Puan Nuraisyah Hajjar binti Ismail (Puan Aisyah) | Penolong Pustakawan, Gred S5, Unit Gerakan Literasi (BPPM) | Mentor for Special Education (PPKI), Literacy Outreach & AI Props Design (Week 5) |
 | Puan Noor Hidayah binti Yusoff | Pembantu Pustakawan, Unit Promosi | Mentor for Merdeka Outreach & UiTM Permatang Pauh Carnival (Week 5) |
 | Puan Nuraida binti Musa | Penolong Pustakawan, Cawangan KOMTAR | Mentor for Urban Branch Operations & Pickatale Digital Evaluation (Week 6) |
-| Puan Sabrina binti Abdul Rashid | Penolong Pustakawan, Cawangan Daerah Timur Laut (Georgetown) | Mentor for Heritage Branch Operations (Week 6) |
+| Puan Sabrina binti Abdul Rashid | Penolong Pustakawan, Cawangan Daerah Timur Laut (Georgetown) | Branch Supervisor for District Operations, PPAPP @ Daerah Timur Laut (Week 6) |
 
 This regular rotation across these specialized units allowed me to experience the complete lifecycle of library resources from initial acquisition and metadata entry to community dissemination and digital access. Through the patient guidance of experienced mentors, I was gaining deep appreciation for statutory library management and developing practical competencies that bridge academic theory with real public service.
 
@@ -765,9 +765,9 @@ This appendix presents the complete administrative verification records and digi
 
 | Week & Dates | Days & Hours | Assigned Division / Unit & Operational Tasks | Supervising Officer & Endorsement Status |
 | --- | --- | --- | --- |
-| Week 1<br>(27 – 31 July 2026) | 5 Days<br>(40.0 Hours) | Unit Pendokumentasian & Teknikal (BPSM) - Copy cataloguing in Koha ILS (MARC21/RDA), DDC 23rd edition classification, physical end-processing (stamping, 2.5 cm labeling, RFID strips), packing transit crates for regional branches. | Puan Hazrawaty Binti Mustapha & Puan Norma Binti Abdullah @ Omar<br>[Verified & Endorsed] |
+| Week 1<br>(27 – 31 July 2026) | 5 Days<br>(40.0 Hours) | Unit Pendokumentasian & Teknikal (BPPK) - Copy cataloguing in Koha ILS (MARC21/RDA), DDC 23rd edition classification, physical end-processing (stamping, 2.5 cm labeling, RFID strips), packing transit crates for regional branches. | Puan Hasliza binti Abd Majid & Puan Norma Binti Abdullah @ Omar<br>[Verified & Endorsed] |
 | Week 2<br>(3 – 7 Aug 2026) | 5 Days<br>(40.0 Hours) | Bahagian Teknologi Maklumat (BTM) - Workstation hardware diagnostics, 8GB DDR4 RAM and PSU upgrades, RJ45 network cabling, Acronis system backup. | Encik Hairul Fikri Bin Omar (Penolong Pegawai TM FA5)<br>[Verified & Endorsed] |
-| Week 3<br>(10 – 15 Aug 2026) | 6 Days<br>(48.0 Hours) | Unit Sirkulasi (BPPR) - Frontline counter loans/returns within 3-minute KPI, new member registration, drive-through drop box clearing, overdue fine receipting, WebOPAC assistance, weekend children literacy event. | Puan Nor Azizah & Puan Norma Binti Abdullah @ Omar<br>[Verified & Endorsed] |
+| Week 3<br>(10 – 15 Aug 2026) | 6 Days<br>(48.0 Hours) | Unit Sirkulasi (BPPM) - Frontline counter loans/returns within 3-minute KPI, new member registration, drive-through drop box clearing, overdue fine receipting, WebOPAC assistance, weekend children literacy event. | Cik Ummil Khairiah binti Azhar & Puan Norma Binti Abdullah @ Omar<br>[Verified & Endorsed] |
 | Week 4<br>(18 – 22 Aug 2026) | 5 Days<br>(40.0 Hours) | Bahagian Rangkaian Perpustakaan - Regional branch deployment (Penanti, AEON Alma, PDTG, Bagan Ajam, Bertam) & Outreach at SK Macang Bubok | Puan Norma Binti Abdullah @ Omar & Puan Manja binti Awang<br>[Verified & Endorsed] |
 | Week 5<br>(26 – 30 Aug 2026) | 5 Days<br>(40.0 Hours) | Bahagian Perkhidmatan Perpustakaan (HQ & Rujukan) - Multi-sensory room equipment support, mobile library loans, Level 2 Reference Desk inquiries, assisting academic researchers, copyright compliance, stack shelf-reading. | Puan Nuraisyah Hajjar binti Ismail & Puan Norma Binti Abdullah @ Omar<br>[Verified & Endorsed] |
 | Week 6<br>(31 Aug – 5 Sep 2026) | 5 Days<br>(40.0 Hours) | Program Galakan Membaca & Hari Kebangsaan - 69th Merdeka reading exhibition setup, children colouring contest, Merdeka history quizzes, SK Permatang Pasir storytelling, SK Macang Bubok reading carnival. | Puan Norma Binti Abdullah @ Omar (Ketua Bahagian)<br>[Verified & Endorsed] |
@@ -843,8 +843,8 @@ This appendix provides a structured photographic documentation of operational ta
 *Plate D.2: Bibliographic Metadata Entry and Holdings Generation in **Koha ILS***
 
 
-![Physical End-Processing](../media/report-figures/physical-end-processing-stamping.jpg)
-*Plate D.3: Physical End-Processing: Property Stamping, **RFID** Tagging and Jacketing*
+![Official PPAPP Cataloguing Manual](../media/report-figures/ppapp-panduan-mengkatalog-manual.jpg)
+*Plate D.3: Official **PPAPP** Cataloguing Manual - Panduan untuk Mengkatalog Bahan (Buku)*
 
 
 ![PC Diagnostics and Dust Cleaning](../media/report-figures/pc-hardware-maintenance-psu.jpg)

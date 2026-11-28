@@ -432,7 +432,7 @@ def build_senior_report():
     md.append(
         "I also extend my warmest gratitude to my departmental mentors across PPAPP, including Puan Hasliza binti Abd Majid and Encik Parmeswaran "
         "A/L Balasubramaniam (Unit Pendokumentasian dan Teknikal), Encik Hairul Fikri bin Omar and Puan Asmah binti Ahmad (Bahagian Teknologi Maklumat), "
-        "Puan Nor Azizah and Encik Zulkifli (Unit Sirkulasi), and Puan Manja binti Awang and Encik Muhammad Hazwanuddin bin Abdul Halem (Bahagian Rangkaian Perpustakaan). "
+        "Cik Ummil Khairiah binti Azhar and Encik Yusri (Unit Sirkulasi), and Puan Manja binti Awang and Encik Muhammad Hazwanuddin bin Abdul Halem (Bahagian Rangkaian Perpustakaan). "
         "Their generous guidance and professional sharing enriched my practical learning experience immeasurably.\n"
     )
     md.append(
@@ -953,7 +953,7 @@ def build_senior_report():
         ["Puan Nuraisyah Hajjar binti Ismail (Puan Aisyah)", "Penolong Pustakawan, Gred S5, Unit Gerakan Literasi (BPPM)", "Mentor for Special Education (PPKI), Literacy Outreach & AI Props Design (Week 5)"],
         ["Puan Noor Hidayah binti Yusoff", "Pembantu Pustakawan, Unit Promosi", "Mentor for Merdeka Outreach & UiTM Permatang Pauh Carnival (Week 5)"],
         ["Puan Nuraida binti Musa", "Penolong Pustakawan, Cawangan KOMTAR", "Mentor for Urban Branch Operations & Pickatale Digital Evaluation (Week 6)"],
-        ["Puan Sabrina binti Abdul Rashid", "Penolong Pustakawan, Cawangan Daerah Timur Laut (Georgetown)", "Mentor for Heritage Branch Operations (Week 6)"]
+        ["Puan Sabrina binti Abdul Rashid", "Penolong Pustakawan, Cawangan Daerah Timur Laut (Georgetown)", "Branch Supervisor for District Operations, PPAPP @ Daerah Timur Laut (Week 6)"]
     ]
     md.append("### Table 4: Key PPAPP Supervisory and Mentoring Personnel\n")
     md.append(make_md_table(t4_rows) + "\n")
@@ -1595,9 +1595,9 @@ def build_senior_report():
     )
     t_b1_rows = [
         ["Week & Dates", "Days & Hours", "Assigned Division / Unit & Operational Tasks", "Supervising Officer & Endorsement Status"],
-        ["Week 1<br>(27 – 31 July 2026)", "5 Days<br>(40.0 Hours)", "Unit Pendokumentasian & Teknikal (BPSM): Copy cataloguing in Koha ILS (MARC21/RDA), DDC 23rd edition classification, physical end-processing (stamping, 2.5 cm labeling, RFID strips), packing transit crates for regional branches.", "Puan Hazrawaty Binti Mustapha & Puan Norma Binti Abdullah @ Omar<br>[Verified & Endorsed]"],
+        ["Week 1<br>(27 – 31 July 2026)", "5 Days<br>(40.0 Hours)", "Unit Pendokumentasian & Teknikal (BPPK): Copy cataloguing in Koha ILS (MARC21/RDA), DDC 23rd edition classification, physical end-processing (stamping, 2.5 cm labeling, RFID strips), packing transit crates for regional branches.", "Puan Hasliza binti Abd Majid & Puan Norma Binti Abdullah @ Omar<br>[Verified & Endorsed]"],
         ["Week 2<br>(3 – 7 Aug 2026)", "5 Days<br>(40.0 Hours)", "Bahagian Teknologi Maklumat (BTM): Workstation hardware diagnostics, 8GB DDR4 RAM and PSU upgrades, RJ45 network cabling, Acronis system backup.", "Encik Hairul Fikri Bin Omar (Penolong Pegawai TM FA5)<br>[Verified & Endorsed]"],
-        ["Week 3<br>(10 – 15 Aug 2026)", "6 Days<br>(48.0 Hours)", "Unit Sirkulasi (BPPR): Frontline counter loans/returns within 3-minute KPI, new member registration, drive-through drop box clearing, overdue fine receipting, WebOPAC assistance, weekend children literacy event.", "Puan Nor Azizah & Puan Norma Binti Abdullah @ Omar<br>[Verified & Endorsed]"],
+        ["Week 3<br>(10 – 15 Aug 2026)", "6 Days<br>(48.0 Hours)", "Unit Sirkulasi (BPPM): Frontline counter loans/returns within 3-minute KPI, new member registration, drive-through drop box clearing, overdue fine receipting, WebOPAC assistance, weekend children literacy event.", "Cik Ummil Khairiah binti Azhar & Puan Norma Binti Abdullah @ Omar<br>[Verified & Endorsed]"],
         ["Week 4<br>(18 – 22 Aug 2026)", "5 Days<br>(40.0 Hours)", "Bahagian Rangkaian Perpustakaan: Regional branch deployment (Penanti, AEON Alma, PDTG, Bagan Ajam, Bertam) & Outreach at SK Macang Bubok", "Puan Norma Binti Abdullah @ Omar & Puan Manja binti Awang<br>[Verified & Endorsed]"],
         ["Week 5<br>(26 – 30 Aug 2026)", "5 Days<br>(40.0 Hours)", "Bahagian Perkhidmatan Perpustakaan (HQ & Rujukan): Multi-sensory room equipment support, mobile library loans, Level 2 Reference Desk inquiries, assisting academic researchers, copyright compliance, stack shelf-reading.", "Puan Nuraisyah Hajjar binti Ismail & Puan Norma Binti Abdullah @ Omar<br>[Verified & Endorsed]"],
         ["Week 6<br>(31 Aug – 5 Sep 2026)", "5 Days<br>(40.0 Hours)", "Program Galakan Membaca & Hari Kebangsaan: 69th Merdeka reading exhibition setup, children colouring contest, Merdeka history quizzes, SK Permatang Pasir storytelling, SK Macang Bubok reading carnival.", "Puan Norma Binti Abdullah @ Omar (Ketua Bahagian)<br>[Verified & Endorsed]"],
@@ -1669,7 +1669,7 @@ def build_senior_report():
     )
     md.append("![Reporting for Duty at PPAPP Headquarters](../media/report-figures/reporting-for-duty.jpg)\n*Plate D.1: Reporting for Duty at PPAPP Headquarters with Industrial Supervisor Puan Norma binti Abdullah @ Omar*\n\n")
     md.append("![Koha ILS Cataloguing Workspace](../media/report-figures/holdings-barcode-preparation.jpg)\n*Plate D.2: Bibliographic Metadata Entry and Holdings Generation in Koha ILS*\n\n")
-    md.append("![Physical End-Processing](../media/report-figures/physical-end-processing-stamping.jpg)\n*Plate D.3: Physical End-Processing: Property Stamping, RFID Tagging and Jacketing*\n\n")
+    md.append("![Official PPAPP Cataloguing Manual](../media/report-figures/ppapp-panduan-mengkatalog-manual.jpg)\n*Plate D.3: Official PPAPP Cataloguing Manual - Panduan untuk Mengkatalog Bahan (Buku)*\n\n")
     md.append("![PC Diagnostics and Dust Cleaning](../media/report-figures/pc-hardware-maintenance-psu.jpg)\n*Plate D.4: Internal PC Diagnostics, Dust Blow-Out and RAM Upgrades in the IT Room*\n\n")
     md.append("![Circulation Counter Workstation Audit](../media/report-figures/system-backup-counter-audit.jpg)\n*Plate D.5: System Image Deployment and Network Diagnostics at Front Counter Terminals*\n\n")
     md.append("![Frontline Borrowing Desk](../media/report-figures/koha-self-checkout-kiosk.jpg)\n*Plate D.6: Frontline Borrowing Counter and Self-Checkout Advisory at Seberang Jaya*\n\n")
