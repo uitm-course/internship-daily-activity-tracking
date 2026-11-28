@@ -198,18 +198,18 @@ SECTION_326 = """    # 3.2.6 Week 6
         "at PPAPP @ KOMTAR on Level 3 in George Town under branch officer Puan Nuraida binti Musa. We were evaluating the Pickatale digital reading application on Samsung "
         "Android tablets, testing interactive audio narration and animated illustrations, whilst reshelving returned fiction books onto open racks. Modern digital reading tools "
         "engaged young readers. On Saturday, 5 September 2026, our intern trio was reporting to PPAPP @ Daerah Timur Laut in George Town at 8.43 AM, where branch officer "
-        "Puan Sabrina binti Abdul Rashid was welcoming us to the historic Victorian premises on Jalan Farquhar, original home of the 1817 Penang Library. We were examining "
-        "colonial architecture, managing frontline counter loans and exploring Lincoln Corner reading resources. Historic library preservation was deeply inspiring. "
-        "Thoughtful service inspired civic pride.\\n"
+        "Puan Sabrina binti Abdul Rashid was welcoming our team to the district branch. We were systematically reshelving returned books across the open reading stacks "
+        "during the morning, whilst managing the main service counter in the afternoon to answer patron telephone inquiries and process book renewals in Koha until our "
+        "6.00 PM clock-out. Attentive branch services supported local readers. Thoughtful service inspired strong civic pride.\\n"
     )
     md.append("![Figure 11: School Reading Outreach and Storytelling Session at SK Macang Bubok](../media/report-figures/school-outreach-sk-macang-bubok.jpg)\\n")
     md.append("*Figure 11: School Reading Outreach and Storytelling Session at SK Macang Bubok*\\n")
     md.append("#### What I Have Learned from This Activity\\n")
     md.append(
-        "Through participating in the Penang State National Day Parade at Padang Kota Lama and serving at historic urban branches, I was realizing that state libraries "
+        "Through participating in the Penang State National Day Parade at Padang Kota Lama and serving at busy urban branches, I was realizing that state libraries "
         "hold a prestigious civic presence, where public exhibitions and national celebrations are uniting citizens of all generations through shared reading. "
-        "Such interactive storytelling nurtures creative thinking. By evaluating the Pickatale platform at KOMTAR and exploring the heritage collections of Georgetown "
-        "under Puan Sabrina, I was discovering how modern digital reading apps coexist with nineteenth-century library collections, whilst organizing storytelling "
+        "Such interactive storytelling nurtures creative thinking. By evaluating the Pickatale platform at KOMTAR and managing frontline borrowing services in Georgetown "
+        "under Puan Sabrina, I was discovering how modern digital reading apps coexist with traditional book loans on the shelves, whilst organizing storytelling "
         "sessions for kindergarten children reinforced the importance of early childhood reading initiatives. Thoughtful service inspires strong civic pride.\\n"
     )"""
 
@@ -248,7 +248,7 @@ SECTION_328 = """    # 3.2.8 Week 8
     md.append(
         "In Week 8, our special project was reaching final completion and executive evaluation alongside colleagues Rizq and Alif. On Tuesday, 15 September 2026, "
         "reporting at 8.31 AM, our team was capturing panoramic scenes of the flagship Seberang Jaya Headquarters, photographing the front entrance lobby, main borrowing "
-        "counter, children reading room, Level 2 Malaysiana reference hall and large auditorium by 12.30 PM, whilst respecting reader privacy by starring one occupied node, "
+        "counter, children reading room, Level 2 reference hall and large auditorium by 12.30 PM, whilst respecting reader privacy by starring one occupied node, "
         "before starting web assembly at 2.00 PM. On Wednesday, 16 September 2026, on the Malaysia Day public holiday, our virtual tour team was gathering at Butterworth "
         "Digital Library for an intensive self-directed project sprint from 10.00 AM to 8.00 PM. By dedicating ten hours to clear technical backlogs, I was guiding our "
         "image-stitching pipeline, whilst team members were programming JavaScript navigation arrows, testing interactive hotspots and syncing finalized code to GitHub. "

@@ -280,7 +280,6 @@ TERMS_AND_NAMES_TO_BOLD = [
     "Hari Malaysia",
     "Pesta Buku",
     "Hari Iqra",
-    "Malaysiana",
     "Koleksi Kelantan",
     "Koleksi Pulau Pinang",
     "u-Pustaka",
@@ -457,7 +456,7 @@ def build_senior_report():
         "The report systematically details practical competencies acquired across four operating divisions. Trainees were executing copy cataloguing and physical "
         "end-processing in Koha ILS using MARC21 and Dewey Decimal Classification. In the Information Technology Division, duties included computer hardware "
         "diagnostics, disk imaging and RJ45 network cabling. Trainees also managed frontline circulation counter workflows adhering to strict Client Charter service "
-        "standards and provided reference advisory in the Malaysiana heritage collection. Furthermore, field deployments included rural reading outreach via mobile "
+        "standards and provided reference advisory in the local history and state heritage collection. Furthermore, field deployments included rural reading outreach via mobile "
         "buses and the leadership of a special project creating an interactive 360-degree virtual tour of the PPAPP branch network. Critical comparative reflections "
         "evaluate differences between academic and public library paradigms, culminating in actionable recommendations for university laboratory simulation and "
         "statutory library modernisation.\n"
@@ -1182,18 +1181,18 @@ def build_senior_report():
         "at PPAPP @ KOMTAR on Level 3 in George Town under branch officer Puan Nuraida binti Musa. We were evaluating the Pickatale digital reading application on Samsung "
         "Android tablets, testing interactive audio narration and animated illustrations, whilst reshelving returned fiction books onto open racks. Modern digital reading tools "
         "engaged young readers. On Saturday, 5 September 2026, our intern trio was reporting to PPAPP @ Daerah Timur Laut in George Town at 8.43 AM, where branch officer "
-        "Puan Sabrina binti Abdul Rashid was welcoming us to the historic Victorian premises on Jalan Farquhar, original home of the 1817 Penang Library. We were examining "
-        "colonial architecture, managing frontline counter loans and exploring Lincoln Corner reading resources. Historic library preservation was deeply inspiring. "
-        "Thoughtful service inspired civic pride.\n"
+        "Puan Sabrina binti Abdul Rashid was welcoming our team to the district branch. We were systematically reshelving returned books across the open reading stacks "
+        "during the morning, whilst managing the main service counter in the afternoon to answer patron telephone inquiries and process book renewals in Koha until our "
+        "6.00 PM clock-out. Attentive branch services supported local readers. Thoughtful service inspired strong civic pride.\n"
     )
     md.append("![Figure 11: School Reading Outreach and Storytelling Session at SK Macang Bubok](../media/report-figures/school-outreach-sk-macang-bubok.jpg)\n")
     md.append("*Figure 11: School Reading Outreach and Storytelling Session at SK Macang Bubok*\n")
     md.append("#### What I Have Learned from This Activity\n")
     md.append(
-        "Through participating in the Penang State National Day Parade at Padang Kota Lama and serving at historic urban branches, I was realizing that state libraries "
+        "Through participating in the Penang State National Day Parade at Padang Kota Lama and serving at busy urban branches, I was realizing that state libraries "
         "hold a prestigious civic presence, where public exhibitions and national celebrations are uniting citizens of all generations through shared reading. "
-        "Such interactive storytelling nurtures creative thinking. By evaluating the Pickatale platform at KOMTAR and exploring the heritage collections of Georgetown "
-        "under Puan Sabrina, I was discovering how modern digital reading apps coexist with nineteenth-century library collections, whilst organizing storytelling "
+        "Such interactive storytelling nurtures creative thinking. By evaluating the Pickatale platform at KOMTAR and managing frontline borrowing services in Georgetown "
+        "under Puan Sabrina, I was discovering how modern digital reading apps coexist with traditional book loans on the shelves, whilst organizing storytelling "
         "sessions for kindergarten children reinforced the importance of early childhood reading initiatives. Thoughtful service inspires strong civic pride.\n"
     )
 
@@ -1232,7 +1231,7 @@ def build_senior_report():
     md.append(
         "In Week 8, our special project was reaching final completion and executive evaluation alongside colleagues Rizq and Alif. On Tuesday, 15 September 2026, "
         "reporting at 8.31 AM, our team was capturing panoramic scenes of the flagship Seberang Jaya Headquarters, photographing the front entrance lobby, main borrowing "
-        "counter, children reading room, Level 2 Malaysiana reference hall and large auditorium by 12.30 PM, whilst respecting reader privacy by starring one occupied node, "
+        "counter, children reading room, Level 2 reference hall and large auditorium by 12.30 PM, whilst respecting reader privacy by starring one occupied node, "
         "before starting web assembly at 2.00 PM. On Wednesday, 16 September 2026, on the Malaysia Day public holiday, our virtual tour team was gathering at Butterworth "
         "Digital Library for an intensive self-directed project sprint from 10.00 AM to 8.00 PM. By dedicating ten hours to clear technical backlogs, I was guiding our "
         "image-stitching pipeline, whilst team members were programming JavaScript navigation arrows, testing interactive hotspots and syncing finalized code to GitHub. "
@@ -1300,7 +1299,7 @@ def build_senior_report():
     md.append("### 3.3.4 Professional Values and Ethical Awareness\n")
     md.append(
         "Strict adherence to official Client Charter KPIs, respecting patron privacy, protecting confidential government documents and enforcing copyright "
-        "compliance in the Malaysiana room were instilling deep appreciation for statutory public service ethics.\n"
+        "compliance in the reference and heritage collection room were instilling deep appreciation for statutory public service ethics.\n"
     )
     md.append("### 3.3.5 Well-Rounded Professional Development and Industry Readiness\n")
     md.append(
@@ -1355,7 +1354,7 @@ def build_senior_report():
         "Daily duty at the public counter was proving that excellent customer service is resting upon deep patience, active listening and calm problem resolution. "
         "Frontline duties demand exceptional interpersonal warmth. When staff are processing loan transactions within the three-minute Client Charter KPI, "
         "they are ensuring that families with young children move through counters smoothly without feeling rushed or frustrated. Quick service brings genuine "
-        "smiles. In reference consultations, guiding researchers through local history and Malaysiana records was showing me that reference librarians are "
+        "smiles. In reference consultations, guiding researchers through local history and state heritage records was showing me that reference librarians are "
         "trusted knowledge navigators who connect patrons to reliable sources whilst respecting the Malaysian Copyright Act 1987.\n"
     )
     md.append("### 4.1.4 Lessons Learned in Library Automation and Outreach Ethics\n")
@@ -1513,7 +1512,7 @@ def build_senior_report():
     )
     md.append("### 5.2.2 Improving Preservation and Access to Reference Heritage Collections\n")
     md.append(
-        "Systematic scanning of rare historical monographs and state government publications in the Malaysiana room is preserving physical volumes from wear "
+        "Systematic scanning of rare historical monographs and state government publications in the local history reference room is preserving physical volumes from wear "
         "and tear while enabling researchers across Penang to be accessing digitized heritage assets through the WebOPAC system.\n"
     )
     md.append("### 5.2.3 Modernising Digital Event Management and Public Touchscreens\n")
@@ -1618,7 +1617,7 @@ def build_senior_report():
         ["Sheet 06", "13 – 15 August 2026", "Unit Sirkulasi: Cashless fine receipting, WebOPAC patron advisory, weekend literacy event.", "`media/evidence/day-14/handwritten-logbook-day-14.jpg`"],
         ["Sheet 07", "18 – 20 August 2026", "Bahagian Rangkaian: Penanti branch deployment, 45:35:10:10 collection analysis, transit crates.", "`media/evidence/day-16/handwritten-logbook-day-16.jpg`"],
         ["Sheet 08", "21 – 22 August 2026", "Bahagian Rangkaian: Bertam branch visit, rural reading outreach, mobile library bus logistics.", "`media/evidence/day-19/handwritten-logbook-day-19.jpg`"],
-        ["Sheet 09", "26 – 28 August 2026", "Unit Rujukan: Level 2 reference advisory, Malaysiana collection management, copyright compliance.", "`media/evidence/day-22/handwritten-logbook-day-22.jpg`"],
+        ["Sheet 09", "26 – 28 August 2026", "Unit Rujukan: Level 2 reference advisory, local history collection management, copyright compliance.", "`media/evidence/day-22/handwritten-logbook-day-22.jpg`"],
         ["Sheet 10", "29 – 30 August 2026", "Unit Rujukan: Stack shelf-reading across Dewey 000–900, rectifying misfiled volumes.", "`media/evidence/day-25/handwritten-logbook-day-25.jpg`"],
         ["Sheet 11", "31 Aug – 2 Sep 2026", "Program Galakan Membaca: Merdeka exhibition setup, children colouring contest, Merdeka quiz.", "`media/evidence/day-27/handwritten-logbook-day-27.jpg`"],
         ["Sheet 12", "3 – 5 September 2026", "Program Galakan Membaca: SK Permatang Pasir outreach, SK Macang Bubok reading carnival.", "`media/evidence/day-29/handwritten-logbook-day-29.jpg`"],
@@ -1639,7 +1638,7 @@ def build_senior_report():
         ["Title 01", "978-967-430-891-2<br>PPAPP 2600101", "*Siri Pengembaraan Rimba: Misteri Hutan Belum*<br>Ahmad Fauzi bin Ismail", "899.2333 AHM<br>Children's stories, Malay", "Catalogued & jacketed; allocated to Seberang Jaya Children's Section."],
         ["Title 02", "978-983-49-2105-6<br>PPAPP 2600102", "*Asas Pengaturcaraan Python untuk Remaja*<br>Norazlina binti Mohd Yusof", "005.133 NOR<br>Python (Computer program language)", "Catalogued & jacketed; allocated to Penanti Branch Library."],
         ["Title 03", "978-0-19-883471-2<br>PPAPP 2600103", "*A Concise History of Modern Southeast Asia*<br>David K. Wyatt", "959.05 WYA<br>Southeast Asia - History", "Catalogued & jacketed; allocated to Level 2 Reference Collection."],
-        ["Title 04", "978-967-2456-12-8<br>PPAPP 2600104", "*Warisan Seni Bina Kolonial Pulau Pinang*<br>Tan Yeow Wooi", "720.95951 TAN<br>Architecture - Malaysia - Penang", "Catalogued & jacketed; allocated to Malaysiana Closed-Access Collection."],
+        ["Title 04", "978-967-2456-12-8<br>PPAPP 2600104", "*Warisan Seni Bina Kolonial Pulau Pinang*<br>Tan Yeow Wooi", "720.95951 TAN<br>Architecture - Malaysia - Penang", "Catalogued & jacketed; allocated to State Heritage Closed-Access Collection."],
         ["Title 05", "978-967-0012-45-1<br>PPAPP 2600105", "*Sains Komputer Tingkatan 4 & 5: Ulang Kaji Pantas*<br>Lim Kok Keong", "004.076 LIM<br>Computer science - Examinations", "Catalogued & jacketed; allocated to Bertam Regional Branch Library."]
     ]
     md.append("### Table C.1: Sample Catalogued Titles Processed in Koha ILS\n")
@@ -1675,7 +1674,7 @@ def build_senior_report():
     md.append("![Circulation Counter Workstation Audit](../media/report-figures/system-backup-counter-audit.jpg)\n*Plate D.5: System Image Deployment and Network Diagnostics at Front Counter Terminals*\n\n")
     md.append("![Frontline Borrowing Desk](../media/report-figures/koha-self-checkout-kiosk.jpg)\n*Plate D.6: Frontline Borrowing Counter and Self-Checkout Advisory at Seberang Jaya*\n\n")
     md.append("![Regional Branch Operations](../media/report-figures/branch-deployment-rumah-buku.jpg)\n*Plate D.7: Collection Analysis and Transit Delivery Logistics at Penanti Branch Library*\n\n")
-    md.append("![Reference Advisory Desk](../media/report-figures/reference-services-showcase.jpg)\n*Plate D.8: Reference Advisory and Malaysiana Local History Collection Consultation*\n\n")
+    md.append("![Reference Advisory Desk](../media/report-figures/reference-services-showcase.jpg)\n*Plate D.8: Reference Advisory and State Heritage Local History Collection Consultation*\n\n")
     md.append("![School Reading Outreach](../media/report-figures/school-outreach-sk-macang-bubok.jpg)\n*Plate D.9: Community Literacy Outreach and Storytelling Session at SK Macang Bubok*\n\n")
     md.append("![360-Degree Panoramic Photography](../media/report-figures/virtual-tour-360-mapping-session.jpg)\n*Plate D.10: 360-Degree Panoramic Photographic Mapping for the Virtual Tour Project*\n\n---\n")
 
