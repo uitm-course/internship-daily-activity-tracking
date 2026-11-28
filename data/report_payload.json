@@ -56,7 +56,7 @@
         "We had five main learning goals during this eight-week training to see how a big public library works and serves its community of readers every single day. Every single goal was important. Trainees practiced every task under the watchful eyes of experienced library officers and friendly technical helpers.",
         "Apply Cataloguing and Classification Standards. First, learning how to put new books into the Koha library computer system with MARC21 details, Sears subject words and Dewey Decimal numbers. We practiced this every day. This careful work makes sure that every storybook and textbook gets its own correct place on the shelf so nobody gets confused.",
         "Execute Library ICT and Infrastructure Maintenance. Second, learning how to fix broken computers, clean dust from inside PC boxes, make internet cables and check library websites in the computer room. Fixing computers was fun. Fast computers help visitors and workers find book titles on the screen without waiting for a long time.",
-        "Manage Frontline Circulation and Reference Services. Third, helping people at the front borrowing desk, showing visitors how to search for books on screen and finding old history papers in the Malaysiana room. Helping visitors was very busy. Being polite and smiling made visitors feel happy and comfortable when asking for help.",
+        "Manage Frontline Circulation and Reference Services. Third, helping people at the front borrowing desk, showing visitors how to search for books on screen and finding reference materials at the reference desk. Helping visitors was very busy. Being polite and smiling made visitors feel happy and comfortable when asking for help.",
         "Support Regional Branch Operations and Outreach. Fourth, visiting small neighborhood library branches, helping at school reading events and joining big reading carnivals across Penang mainland towns. Many young children joined us. These fun school visits teach young pupils that reading storybooks at home is just as exciting as playing video games.",
         "Deliver a Value-Added ICT Project. Fifth, making a 360-degree round photo tour of library branches so visitors can look inside the rooms on their computers or mobile phones from home. This computer project finished nicely. Anyone can now explore library spaces and colorful book sections on the internet before visiting in person."
       ],
@@ -297,7 +297,7 @@
       "number": "2.3.3",
       "title": "Bahagian Perkhidmatan Perpustakaan dan Rangkaian (Library Services and Network Division)",
       "paragraphs": [
-        "This division runs the front borrowing desks at headquarters, looks after the old Malaysiana history room, drives the mobile library bus and helps small town branches across Penang. Counter staff greet people with smiles. They plan holiday storytelling sessions, school reading visits and reading carnivals for children all year long."
+        "This division runs the front borrowing desks at headquarters, looks after the reference collection, drives the mobile library bus and helps small town branches across Penang. Counter staff greet people with smiles. They plan holiday storytelling sessions, school reading visits and reading carnivals for children all year long."
       ],
       "figures": [],
       "tables": []
@@ -485,7 +485,7 @@
               "Week 2",
               "3 Aug - 7 Aug 2026",
               "Bahagian Teknologi Maklumat (BTM)",
-              "PC diagnostics, RAM/PSU upgrades, T568B cabling and server logs"
+              "PC diagnostics, RAM/PSU upgrades and T568B cabling"
             ],
             [
               "Week 3",
@@ -503,7 +503,7 @@
               "Week 5",
               "24 Aug - 28 Aug 2026",
               "Bahagian Perkhidmatan Perpustakaan",
-              "Level 2 Reference Desk, Malaysiana archive and stack shelf-reading"
+              "Level 2 Reference Desk, reference collection and stack shelf-reading"
             ],
             [
               "Week 6",
@@ -634,16 +634,6 @@
       "tables": []
     },
     {
-      "level": 3,
-      "number": "3.3.4",
-      "title": "Koha ILS Server Administration and Digital Services",
-      "paragraphs": [
-        "Using a student practice account, I checked computer server logs and tested the WebOPAC website, eLib phone app and u-Pustaka reading portal on desktop screens and smartphones. Websites opened fast without errors. Testing confirmed that library members can log in easily and read electronic storybooks from home without facing any technical glitches."
-      ],
-      "figures": [],
-      "tables": []
-    },
-    {
       "level": 2,
       "number": "3.4",
       "title": "Unit Sirkulasi (Week 3)",
@@ -750,7 +740,7 @@
       "number": "3.7.1",
       "title": "Reference Desk Inquiries and Research Help",
       "paragraphs": [
-        "I helped university students and local writers find rare old papers in the locked Malaysiana room, including state meeting reports, colonial trade records, old newspapers and microfilms. Old books were handled gently. Whenever researchers wanted photocopies of old pages, I followed the Malaysian Copyright Act 1987 rules so that no historical books were damaged by photocopying machines."
+        "I helped university students and local writers find rare old papers at the Level 2 Reference Desk, including state meeting reports, colonial trade records, old newspapers and microfilms. Old books were handled gently. Whenever researchers wanted photocopies of old pages, I followed the Malaysian Copyright Act 1987 rules so that no historical books were damaged by photocopying machines."
       ],
       "figures": [],
       "tables": []
@@ -911,7 +901,7 @@
             [
               "Collection Development Focus",
               "Curriculum-aligned textbooks, peer-reviewed scholarly journals, theses and academic databases",
-              "Popular multilingual fiction (45.35:10.10 quota), children's literature, lifelong learning guides and local Malaysiana"
+              "Popular multilingual fiction (45:35:10:10 quota), children's literature, lifelong learning guides and community reference collections"
             ],
             [
               "Outreach & Service Model",

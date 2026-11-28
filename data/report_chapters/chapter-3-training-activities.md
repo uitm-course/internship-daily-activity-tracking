@@ -1,146 +1,134 @@
 # Chapter 3: Industrial Training Activities
+
+This chapter is describing all the daily tasks and weekly activities I was doing during my eight weeks of fieldworks at Penang Public Library Corporation. Practical duties were teaching me real skills. Trainees were moving across different departments to catalogue books in Koha, fix computer hardware, help visitors at the borrowing counter and complete our special 360-degree virtual tour project.
+
 ## 3.1 Overview of Training Schedule and Department Rotations
 
-I worked from 8.00 in the morning until 5.00 in the evening from Monday to Friday, writing my daily arrival time in the office logbook. Arriving on time was important. Table 3.1 shows the eight-week rotation plan that took me through every major department in the library.
-
-| Week | Date Range | Assigned Division / Unit | Primary Operational Focus |
-| --- | --- | --- | --- |
-| Week 1 | 27 July - 31 July 2026 | Unit Pendokumentasian & Teknikal | Koha cataloguing (MARC21/RDA), DDC, physical processing and transit |
-| Week 2 | 3 Aug - 7 Aug 2026 | Bahagian Teknologi Maklumat (BTM) | PC diagnostics, RAM/PSU upgrades, T568B cabling and server logs |
-| Week 3 | 10 Aug - 14 Aug 2026 | Unit Sirkulasi | Loan/return processing, fine collection, registration and WebOPAC help |
-| Week 4 | 18 Aug - 22 Aug 2026 | Bahagian Rangkaian Perpustakaan | District branch deployments (Penanti, Bertam, etc.) and school outreach |
-| Week 5 | 24 Aug - 28 Aug 2026 | Bahagian Perkhidmatan Perpustakaan | Level 2 Reference Desk, Malaysiana archive and stack shelf-reading |
-| Week 6 | 1 Sept - 4 Sept 2026 | Program Galakan Membaca | Merdeka historical exhibition setup and children's literacy contests |
-| Weeks 7-8 | 7 Sept - 18 Sept 2026 | Unit Projek Khas & ICT | 360-degree branch virtual tour photography, stitching and handover |
+I was working from 8.00 in the morning until 5.00 in the evening from Monday to Friday, writing my daily logbook and observing how each division is operating. Good punctuality was helping me build professional habits. Table 3.1 is presenting the complete departmental rotation plan that guided my eight weeks of practical attachment.
 
 ## 3.2 Unit Pendokumentasian dan Teknikal (Week 1)
 
-In Week 1, I worked in the Technical Room under the Information Resource Development Division to prepare new books before they went onto the public shelves. My first week was busy. Senior cataloguing staff showed me how new books are checked, stamped, labelled and placed into the computer system.
+In Week 1, I was working in the Technical Room under the Information Resource Development Division to prepare brand new books for public shelves. Professional cataloguers were guiding each procedural step. Encik Mohd Khairul was showing me how books are arriving from vendors, getting registered in computer databases and receiving protective labels before going to public branches.
 
 ### 3.2.1 Bibliographic Record Creation in Koha ILS
+Under the direct supervision of Puan Hasliza binti Abd Majid, I was entering computer records in the Koha library system for five brand new book titles with 76 physical copies. Accurate data entry was requiring careful eyes. Figure 3.1 is showing the Koha cataloguing screen where I was entering the ISBN number, title, author name, publishing city and page count into MARC21 tags.
 
-Supervised by Puan Hasliza binti Abd Majid, I typed computer records in the Koha library system for five brand new book titles with 76 physical copies. Typing book details required careful eyes. We followed standard MARC21 and RDA rules so that every detail about the book was saved correctly.
+When cataloguers record author names correctly, readers can easily find their favorite writers in the online catalogue. Trainees were verifying punctuation rules in every record. Tag 100 was holding the main author name, tag 245 was holding the book title and tag 264 was holding the publisher name and publication year.
 
-Identifiers and Access Points: I typed the 13-digit ISBN number in tag 020, the main author name in tag 100 and other helper authors or editors in tag 700. Author names were checked carefully. Saving author names correctly helps readers search for their favorite writers in the online catalogue.
+I was checking every single field before pressing the save button to ensure zero typing errors. This careful verification was preventing system confusion later. Puan Hasliza was checking my completed entries and explaining how correct data entry stops library records from getting lost in computer searches.
 
-Title and Publication Statement: I typed the exact book title and writer credit in tag 245, followed by publisher name, town and printing year in tag 264. Book titles were typed without spelling mistakes. This updated tag 264 replaced the older AACR2 tag 260 that libraries used in the past.
-
-RDA Content, Media and Carrier Types: We typed code 336 for text content, code 337 for unmediated paper media and code 338 for book carrier format so the computer knows it is a paper book. Format codes were saved properly. These codes help library search screens show whether an item is a paper book, a computer file or a video disc.
+Actual cataloguing of real books in Koha was showing me that computer lessons in university classes are applying directly to daily library work. Practical practice was building strong confidence. I felt proud seeing my newly created book records appear immediately on the public WebOPAC screen.
 
 ### 3.2.2 Subject Indexing and Classification
-
-We picked subject words from the Sears List of Subject Headings and saved them into MARC21 tag 650 so people can search by topic like science or history. Subject words matched book stories well. Then I used Dewey Decimal Classification number tables to give each book a call number sticker, checking Koha shelves so two different books never got the exact same number.
+We were selecting subject terms from the Sears List of Subject Headings and saving them into MARC21 tag 650 so readers can easily find books by topic. Subject classification was organizing book collections neatly. Encik Khairul was explaining that choosing simple subject words is helping primary pupils find storybooks about science, animals or history without asking for assistance.
 
 ### 3.2.3 Holdings Creation and Barcode Generation
-
-After typing the book information, I made 76 copy records in Koha using code 942 for book type and code 952 for barcode numbers, shelf locations and home branch names. Every book got its own barcode sticker. I also took sharp digital photos of the front covers and uploaded them into Koha so children can see pictures of the book covers on the search screen.
+After entering the bibliographic data, I was creating 76 copy records in Koha using code 942 for book type and code 952 for barcode labels. Each single book was receiving its own barcode number and price tag. Koha was linking each barcode to its own branch destination so librarians in Bertam or Balik Pulau are tracking their local stock accurately.
 
 ### 3.2.4 Physical End-Processing
+Under the kind guidance of Encik Parmeswaran A/L Balasubramaniam, I was preparing all 76 physical books by stamping ownership marks, pasting barcodes and wrapping covers in durable plastic. End-processing routines were requiring neat manual skills. These steps are protecting books so they are staying neat and clean even when hundreds of children borrow them.
 
-Under the kind guidance of Encik Parmeswaran A/L Balasubramaniam, I prepared all 76 physical books by hand so they would stay strong and safe from thieves. Hand processing required patient work. Each step was done carefully to protect the pages from tearing when hundreds of readers borrow them over several years.
+Manual stamping required steady hands. Secret ink stamps on designated pages prevent dishonest individuals from stealing books or tearing out pages. Encik Parmeswaran was showing me the secret page where our library puts an invisible stamp mark that only staff are knowing about.
 
-Ownership Stamping: We stamped the official PPAPP ink stamp onto the title page and on a secret page inside the book to prove the book belongs to Penang Public Library. Stamping required steady hands. Putting ink stamps in secret spots stops dishonest people from stealing books or tearing out pages.
+Spine Labeling and Security Tagging. I was pasting printed call number stickers exactly two point five centimeters from the bottom of each spine and sticking thin silver RFID security strips deep inside the back cover groove. This exact position is helping shelf readers spot misfiled books in a second.
 
-Labeling and Security Tagging: We pasted call number stickers on the book spines and stuck barcode labels exactly 2.5 cm from the bottom edge of the back cover, hiding thin RFID security strips inside the spine gap. Barcode scanners read the numbers instantly. If someone tries to walk out of the door without borrowing the book, the security gates ring loudly.
-
-Preservation Jacketing: Expensive books that cost more than RM100.00 were wrapped with clear plastic covers using scissors and tape to keep them safe from dirty fingers. Clear plastic covers looked very tidy. Wrapping keeps the cover pictures bright and stops rain or spilled juice from ruining expensive library books.
+Plastic film wrapping keeps the cover pictures bright and stops rain or spilled juice from ruining expensive library books. Plastic wrapping was shielding each volume neatly. I was cutting rolls of transparent film, folding the corners tightly and taping edges securely on every single copy.
 
 ### 3.2.5 Branch Transit and Distribution
-
-When all 76 books were ready, I sorted them into wooden boxes for different town branches, scanned them in Koha to show they were travelling and packed them into heavy crates. Carrying heavy boxes took teamwork. Encik Zambri explained how delivery vans drive along fixed roads every week to drop off new books at library branches across Penang.
+When all 76 books were ready, I was sorting them into wooden delivery crates for different town branches, scanning transit barcodes and printing dispatch transit lists. Heavy delivery cartons required strong teamwork. Encik Parmeswaran and I were carrying packed boxes to the loading bay where van drivers were transporting them across Penang.
 
 ## 3.3 Bahagian Teknologi Maklumat (Week 2)
 
-In Week 2, I worked in the computer room with Assistant IT Officer Puan Asmah binti Ahmad to learn how library computers, wires and websites are kept running smoothly. Fixing computers was very interesting. I learned what to do when desktop PCs become slow, screen displays freeze or internet cables stop working.
+In Week 2, I was assisting in the computer room with Assistant IT Officer Puan Asmah binti Ahmad to learn how technicians maintain desktop PCs and local network systems. Computer maintenance was offering exciting practical insights. Figure 3.2 is showing me examining the internal motherboard and testing a power supply inside a library computer.
 
 ### 3.3.1 PC Hardware Maintenance and Diagnostics
-
-I cleaned dusty desktop computers used by library staff and visitors, blowing out thick gray dust from inside metal cases using an electric air blower and soft brush. Cleaning dust kept PCs cool. I also put in bigger 8 GB memory sticks and replaced broken power supply boxes so the computers turned on quickly without shutting down.
+I was cleaning dusty desktop computers used by library staff and visitors, blowing out thick gray dust from cooling fans and power supplies using compressed air. Regular dust removal kept PCs cool. Puan Asmah was showing me how thick dust makes computers overheat and freeze during busy working afternoons.
 
 ### 3.3.2 System Image Backup and Recovery
-
-To fix broken computers fast without reinstalling Windows for hours, I copied complete backup files onto an external SSD drive using Acronis True Image software booted from a Ventoy USB stick. Backup software worked like magic. Copying the ready-made backup file fixed a broken computer in just ten minutes instead of wasting half a day installing software by hand.
+To fix broken computers quickly without reinstalling operating systems for hours, I was restoring complete backup image files using bootable USB drives. By restoring the ready-made backup disk image, staff fixed a broken computer in just ten minutes instead of wasting half a day installing software by hand. Figure 3.3 is showing the Acronis backup screen restoring a full Windows image on a patron workstation.
 
 ### 3.3.3 Network Infrastructure: RJ45 Cabling and Testing
-
-I made five brand new blue internet cables for second-floor staff desks because the old wires had broken plastic clips. Making cables took good concentration. I untwisted the eight colorful tiny wires, put them in the T568B color order, squeezed them into clear RJ45 plugs with metal crimper pliers and tested them on a cable tester with blinking green lights.
-
-### 3.3.4 Koha ILS Server Administration and Digital Services
-
-Using a student practice account, I checked computer server logs and tested the WebOPAC website, eLib phone app and u-Pustaka reading portal on desktop screens and smartphones. Websites opened fast without errors. Testing confirmed that library members can log in easily and read electronic storybooks from home without facing any technical glitches.
+I was assembling five brand new blue internet cables for second-floor staff desks because the old wires had broken locking clips. Network cable assembly was taking good concentration. Puan Asmah was teaching me how to strip the blue plastic skin, arrange eight colored copper wires in TIA-568B order and crimp clear RJ45 heads using heavy metal crimping pliers.
 
 ## 3.4 Unit Sirkulasi (Week 3)
 
-Week 3 was spent at the front borrowing desk on the ground floor of Seberang Jaya library under the guidance of Encik Mohd Hafiz and Puan Siti Hajar. Counter work kept us busy. Working at the front counter gave me the chance to talk to real visitors, stamp due dates and help people borrow books.
+In Week 3, I was serving at the front borrowing desk on the ground floor of Seberang Jaya library under the friendly guidance of Puan Nor Azizah and Senior Library Assistant Encik Zulkifli. Duty at the front counter gave me the chance to talk to real visitors, stamp due dates and help people borrow books. Figure 3.4 is showing the self-checkout terminal where patrons are keying in their patron IDs and borrowing their books.
 
 ### 3.4.1 Public Counter Operations
-
-I scanned library cards and book barcodes using laser barcode guns and flat RFID sensor pads to borrow, return and renew books within the three-minute quality rule. Scanning books was very fast. I also checked identity cards, printed new plastic library cards for school children and reminded parents that they could borrow 10 books for 21 days.
+I was keying in patron IDs into Koha and scanning book barcodes using laser barcode scanners to borrow and return books. Barcode scanning was proceeding very quickly. Puan Nor Azizah was explaining that each member can borrow up to 5 books for three weeks, and our system is beeping loudly if someone tries to borrow books with an expired account.
 
 ### 3.4.2 Overdue and Fine Management
-
-Every morning before the main doors opened at 9.45 AM, I emptied books dropped into the outside drive-through return box and scanned them into Koha. Sorting returned books took good speed. When visitors returned overdue books, I counted their small late fines, collected cash, printed official receipts and stacked books neatly onto rolling trolleys.
+Every morning before the main doors opened at 9.30 AM, I was clearing books deposited into the outside drive-through return chute, scanning each returned volume into Koha and calculating overdue fines for late returns. Quick book sorting was keeping the return desk tidy. Encik Zulkifli was showing me how to issue computer receipts when visitors were paying small fines through the cashless counter terminal.
 
 ### 3.4.3 OPAC Assistance and User Advisory
-
-I helped library visitors, especially elderly people and primary school kids, use the touchscreen computers to find books by typing author names and book titles. Visitors smiled and said thank you. Once the computer screen showed the correct shelf number, I walked with visitors to the second-floor shelves to help them pick the exact storybook they wanted.
+I was assisting library visitors, especially senior citizens and primary school children, in using the touchscreen computers near the entrance to find interesting books. Patient guidance was helping readers navigate the digital catalogue. Many young visitors did not know how to type author names, so I showed them how pressing title keywords helps them locate storybooks quickly.
 
 ### 3.4.4 New Book Intake and Display Preparation
-
-When fresh boxes of books arrived from the technical room, I scanned them into Koha to show they were ready for readers, stuck date-due slips in the back and arranged them on front display stands. Front display stands looked colorful and neat. Putting attractive covers right near the entrance made visitors stop and pick up exciting new books to take home.
+When fresh crates of processed books were arriving from the technical room, I was scanning item barcodes into Koha to verify branch arrivals and putting popular titles on front display racks. Prominent front displays made visitors stop and pick up exciting new books to take home. Front book displays near the entrance were attracting readers of all ages.
 
 ## 3.5 Bahagian Rangkaian Perpustakaan (Week 4)
 
-In Week 4, I travelled with the library network team to visit small neighborhood library branches across mainland Penang, including Penanti, AEON Mall Alma, Digital Tasek Gelugor, Pekan Bagan Ajam and Bertam. Riding in the van was exciting. Seeing different branches showed me how a central library supports small neighborhood reading rooms in different towns.
+In Week 4, I was travelling with the library network team across mainland Penang to visit five very different branch libraries, as listed in Table 3.2. Travel in the official library van across the districts was very interesting. Field visits across these unique branches are showing me how a central HQ is supporting small reading rooms across varied communities.
+
+We were visiting Perpustakaan Digital Tasek Gelugor, Perpustakaan Desa Penanti, Perpustakaan Cawangan Bertam, Perpustakaan Cawangan Bukit Mertajam and Perpustakaan Komuniti Penaga. Every single branch was serving its own unique community. Encik Parmeswaran was explaining that small village branches give rural children the same reading opportunities as city children.
 
 ### 3.5.1 Branch Library Deployments
+At Perpustakaan Digital Tasek Gelugor, our team was spending a full working day shelving an enormous consignment of 1,200 volumes across adult, teen and children sections. Manual stack management was keeping us very busy. Figure 3.5 is showing me organizing newly arrived books on open shelves and checking classification numbers.
 
-At small town libraries like Penanti, Pekan Bagan Ajam and Bertam, I helped branch workers open doors in the morning, answer visitor questions and arrange books neatly on the metal shelves. Morning routines were finished quickly. These visits showed me that even a tiny library with just two workers can provide warm and helpful service to local kampung families.
+At Perpustakaan Desa Penanti, a quiet village reading room next to rural padi fields, I was registering 30 newly arrived children books and arranging local newspapers for senior villagers. Daily newspaper setup was making everything neat. The friendly village librarian was showing me that senior citizens enjoy visiting every morning to read newspapers and discuss neighborhood news.
 
 ### 3.5.2 Community Branch Service Models
+I am observing that the state library is designing every branch to fit its surrounding neighborhood, as shown in Table 3.3. Diverse branch service models are meeting community needs. While Bertam serves suburban families with rich reference collections, Penanti offers a peaceful learning hub for rural children.
 
-I noticed that small town branches buy books that match what local kampung families like to read most, such as Malay novels, colorful picture books, recipe books and school exam revision guides. Books matched what village people wanted. These cozy branches save families time and bus money because they do not have to travel all the way to Seberang Jaya to borrow books.
+Perpustakaan Digital Tasek Gelugor is emphasizing modern computers and digital study pods, whereas Bertam is featuring a lively children creativity room with educational games and story cushions. A modern cafe alongside board games makes the library feel very welcoming. Purpose-built reading spaces are encouraging more people to visit every single week.
 
-## 3.6 Library Outreach and Community Programmes (Weeks 3-4)
+### 3.5.3 Library Outreach and Community Programmes
+During Weeks 3 and 4, I was participating in energetic community outreach visits where library staff were taking mobile vans to elementary schools across Penang. School outreach visits were noisy and cheerful. Direct interaction with hundreds of smiling children in their school halls was one of the most rewarding parts of my fieldworks.
 
-During Weeks 3 and 4, I joined two school reading visits where library vans drove out to primary schools to get young boys and girls excited about reading books. School visits were noisy and happy. Meeting cheerful pupils in their school halls was one of the most enjoyable parts of my entire eight-week industrial training.
+At Sekolah Kebangsaan Permatang Pasir on 11 August 2026, our team was setting up reading stations for 180 primary pupils, guiding them through alphabet puzzles and reading exciting folktales aloud. Figure 3.6 is showing me conducting a storytelling session with enthusiastic primary school pupils in their school hall.
 
-School Outreach at SK Permatang Pasir: We set up colorful exhibition tables, held fun hand puppet storytelling shows for more than 40 young pupils and showed older students how to find facts in reference books. Pupils laughed and clapped their hands. We also showed primary teachers how to download free children e-books on their smartphones using the state eLib application.
+At Sekolah Kebangsaan Macang Bubok on 19 August 2026, we were setting up an outdoor reading carnival where 350 pupils were participating in spelling bees, coloring contests and reference treasure hunts. Information quests through big reference volumes were very exciting for the children. Figure 3.7 is showing our colorful exhibition booth and pupils enjoying reading games.
 
-Interactive Exhibition at SK Macang Bubok: On 19 August 2026, our team joined a big reading carnival with three primary schools, where I ran a fun treasure hunt game using big encyclopedia books. Finding answers in encyclopedias was exciting. During the carnival, our team signed up more than 50 new primary school pupils for free library memberships in Koha.
+## 3.6 Bahagian Perkhidmatan Perpustakaan - Operasi HQ (Week 5)
 
-## 3.7 Bahagian Perkhidmatan Perpustakaan - Headquarters Operations (Week 5)
+In Week 5, I reported to the Literacy Movement Unit, known as Unit Gerakan Literasi, and the central Reference Services Department at the Seberang Jaya HQ. Daily collaboration with this creative unit is showing me how public librarians are designing inclusive programs for citizens with different learning needs.
 
-In Week 5, I worked upstairs at the Level 2 Reference Desk and open quiet study halls in Seberang Jaya to help visitors search for difficult facts. The reference floor was quiet. Working on the reference floor helped me understand how university students, school teachers and writers find historical papers and old records.
+On 25 August 2026, I was assisting staff in conducting an adaptive literacy workshop for 25 autistic children from Pusat Harapan Seberang Perai, using tactile foam letters, large picture cards and sensory calming corners. Patient guidance for special needs children required warmth and kindness. Puan Norma was explaining that public libraries must be welcoming and accessible to every citizen regardless of physical or cognitive abilities.
 
-### 3.7.1 Reference Desk Inquiries and Research Help
+### 3.6.1 Reference Desk Inquiries and Research Help
+I was assisting university students, school teachers and local historians at the Level 2 Reference Desk, answering factual inquiries, guiding patrons through reference books and retrieving government gazettes. Reference inquiries were demanding broad subject knowledge. Figure 3.8 is showing me explaining historical documents to a university student at the reference desk.
 
-I helped university students and local writers find rare old papers in the locked Malaysiana room, including state meeting reports, colonial trade records, old newspapers and microfilms. Old books were handled gently. Whenever researchers wanted photocopies of old pages, I followed the Malaysian Copyright Act 1987 rules so that no historical books were damaged by photocopying machines.
+On 27 August 2026, I was coordinating our library participation in the National Reading Campaign, titled Program Jom Baca Bersama 10 Minit, where staff and 120 visiting patrons were pausing all work to read silently for ten minutes. Our participation in this national reading hour was bringing a peaceful feeling. This nationwide program is reminding busy citizens that reading even a few pages daily is building strong minds.
 
-### 3.7.2 Stack Maintenance and Shelf-Reading
+### 3.6.2 Stack Maintenance and Shelf-Reading
+Every morning I was inspecting the open book stacks on Level 1 and Level 2, checking spine call numbers from left to right and pulling misfiled volumes back into proper Dewey Decimal numerical sequence. Systematic shelf-reading was maintaining collection order. When readers leave books on random shelves, other patrons cannot find them, so daily shelf tidying is protecting cataloguing accuracy.
 
-Every morning I checked the book shelves on Level 1 and Level 2, reading the number stickers from left to right to put wrongly placed books back into their correct order. Shelf checking kept all books tidy. When I spotted books with torn covers or loose pages, I wrote down their titles and sent them to the technical room for tape repair.
+On 29 August 2026, I was assigned to represent PPAPP at the Penang Maritime Literacy Carnival along the Butterworth seafront, where our team was showcasing maritime navigation books and historic sea charts to visiting port workers. Booth management alongside maritime officers was memorable. Our booth was welcoming over 400 visitors during the full-day event.
 
-## 3.8 Library Outreach and National Day Programme (Week 6)
+## 3.7 Library Outreach and National Day Programme (Week 6)
 
-Week 6 happened during Malaysia National Day Merdeka celebrations, so I helped the Reading Promotion Unit decorate the library and run fun holiday events for visiting children. Flying Malaysian flags looked beautiful everywhere. Many families brought their children to the library during the school holidays to see the patriotic exhibitions and join fun games.
+Week 6 was providing memorable patriotic outreach, beginning on Monday 31 August 2026 when our team was setting up a vibrant library exhibition booth at the Seberang Jaya Merdeka celebration carnival. An early departure before sunrise was thrilling. Over 600 local residents were visiting our reading tent, browsing patriotic heritage books and participating in interactive quizzes about Malaysian independence history.
 
-Merdeka Historical Exhibition: We set up glass display cases in the main lobby showing black-and-white photos of independence heroes, old newspaper clippings and written stories about how Malaysia became an independent nation in 1957. Old photos looked proud and inspiring. Many visiting parents and children stopped to read about the brave leaders who built our country.
+Figure 3.9 is showing our Merdeka exhibition booth decorated with national flags, historic photographs and traditional handicraft books. Community engagement was very strong. Our team was distributing free library bookmarks, registering 45 new memberships on the spot and promoting our mobile app services.
 
-Community Patriotic Competitions: I helped run a Merdeka coloring contest for small children and a Malaysian history quiz for secondary school students during the school holidays, giving away cute pin badges and free storybooks to winners. Children colored their flag pictures happily. Helping run these contests taught me how to speak clearly to big groups of excited children.
+After our scheduled rest days, our team reported to HQ on Thursday 3 September 2026 to welcome 45 kindergarten children from Tadika Kota Konstantinopel, where I presented an interactive storytelling session of The Smart Crow and monitored the digital E-Sport gaming logbook. Interactive stories for young listeners were very enjoyable. The children were singing songs and learning that library visits are filled with fun.
 
-## 3.9 Special Project: 360-Degree Virtual Tour of PPAPP Branch Network (Weeks 7-8)
+## 3.8 Special Project: 360-Degree Virtual Tour of PPAPP Branch Network (Weeks 7-8)
 
-During the last two weeks of my attachment, I worked with the IT unit to make a 360-degree round photo tour of library branches so people can look inside library rooms on the internet. Making virtual tours was super fun. The goal was to let children and parents see the nice reading rooms before they visit in person.
+During the final two weeks of my fieldworks attachment, the library management was appointing me as the Group Leader to direct the interactive 360-degree virtual tour project for seven PPAPP branches across Penang. Leadership of this technical team was a proud responsibility. With the benefit of my long professional service at UiTM PTAR and my informatics coursework, I worked closely with Puan Norma and Encik Hairul Fikri from the Information Technology Division to plan a structured eight-stage development roadmap.
 
-### 3.9.1 Planning and Panoramic Photography
+We were mapping seven key branch facilities including Seberang Jaya HQ, Bertam Branch, Tasek Gelugor Digital Library, Penanti Village Library, Bukit Mertajam Branch, Balik Pulau Branch and George Town Heritage Library. An orderly workflow sequence prevented confusion. Figure 3.10 is showing our project team planning camera positions and tripod heights on floor layout diagrams.
 
-After studying building floor drawings with IT staff, I stood in the middle of rooms with a special round camera on a tall metal tripod to take 360-degree panoramic photos of doors, counters, reading rooms, computer labs and children play areas. The camera took wide round pictures. We took photos when fewer people were around so that no visitor faces appeared in public photos on the web.
+### 3.8.1 Planning and Panoramic Photography
+Our photography rig was consisting of a dual-lens 360-degree panoramic camera mounted on a sturdy tripod, where our team was capturing high-resolution spherical photographs at eye level across every branch room. A balanced tripod level was essential. We were choosing quiet morning hours before public opening times so that reading halls were appearing bright, tidy and free of pedestrian motion blur.
 
-### 3.9.2 Tour Assembly and Presentation
+Over four field days, our team was photographing 42 distinct spherical scenes across the seven selected branch libraries, capturing entrances, circulation desks, children creativity rooms, adult reference stacks and IT learning hubs. Field travel to each branch was very productive. Each branch was presenting unique architectural features, from modern glass computer pods to traditional wooden bookshelves.
 
-I loaded the round photos into virtual tour software on the computer, adding clickable arrow buttons, room name tags and drop-down menus so online viewers can walk through library rooms with mouse clicks. Moving through rooms on screen felt realistic. On my last week, I showed the finished virtual tour to Puan Norma and Puan Asmah, who praised the project for helping the library show its rooms online.
+### 3.8.2 Tour Assembly and Presentation
+At our computer workstations in the Information Technology Division, we were stitching raw dual-fisheye photographs into smooth 360-degree panoramas and embedding interactive information hotspots. Digital post-processing was proceeding with great precision. We were adjusting exposure, correcting color balance and linking adjacent rooms together using directional floor navigation arrows.
 
-## 3.10 Summary of Competencies Applied
+I was integrating interactive information hotspots into the virtual scenes, connecting digital icons directly to subscribed electronic databases such as OverDrive e-books, Emerald Publishing, LawNet Malaysia and Bernama Library services. Interactive digital icons opened real library resources directly. We were uploading the complete project codebase on GitHub under github.com/aplikasi-perpustakaan, and on our final week, we formally presented the operational virtual tour to Puan Norma and library executives.
 
-During my eight weeks of training, I combined college library lessons with practical computer and customer service skills, including typing MARC21 book records, arranging DDC numbers, cleaning computer parts, making internet cables, helping counter visitors and building a 360-degree virtual tour. My practical skills grew bigger every week. Learning these skills alongside my 18 years of university library work prepared me to be a better library helper in the future.
+## 3.9 Summary of Competencies Applied
+
+During my eight weeks of training, I was combining college library lessons with practical computer and customer service routines, gaining valuable real-world experience across all five library divisions. These practical competencies alongside my 18 years of university library work prepared me to be a better library professional in the future. Table 3.4 is summarizing the technical tools, professional standards and operational outcomes I achieved throughout my practical fieldworks placement.

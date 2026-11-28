@@ -144,10 +144,9 @@ try:
 finally:
     word.Quit()
 
-# 7. Synchronize docx across docs/ and report/output/
-shutil.copy2(docx_path, REPO_ROOT / 'docs' / 'IML310-INTERN-REPORT.docx')
+# 7. Synchronize docx across report/output/
 shutil.copy2(docx_path, REPO_ROOT / 'report' / 'output' / 'IML310-INTERN-REPORT.docx')
-print("Synchronized DOCX to docs/ and report/output/.")
+print("Synchronized DOCX to report/output/.")
 
 # 8. Synchronize HTML files
 html_replacements = [

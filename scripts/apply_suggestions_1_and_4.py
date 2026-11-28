@@ -10,8 +10,8 @@ import sys
 
 sys.stdout.reconfigure(line_buffering=True)
 
-docs_path = Path('docs/IML310-INTERN-REPORT.docx').resolve()
-print("1. Loading docs/IML310-INTERN-REPORT.docx...", flush=True)
+docs_path = (Path('report/IML310-INTERN-REPORT.docx')).resolve()
+print("1. Loading report/IML310-INTERN-REPORT.docx...", flush=True)
 doc = docx.Document(docs_path)
 
 def set_run_arial_11(r):
@@ -251,9 +251,8 @@ finally:
 print("12. Word COM closed cleanly.", flush=True)
 
 # -------------------------------------------------------------
-# Synchronize to report/ and report/output/
+# Synchronize to report/output/
 # -------------------------------------------------------------
 REPO_ROOT = Path('.').resolve()
-shutil.copy2(docs_path, REPO_ROOT / 'report' / 'IML310-INTERN-REPORT.docx')
 shutil.copy2(docs_path, REPO_ROOT / 'report' / 'output' / 'IML310-INTERN-REPORT.docx')
-print("13. Synchronized DOCX to report/ and report/output/.", flush=True)
+print("13. Synchronized DOCX to report/output/.", flush=True)

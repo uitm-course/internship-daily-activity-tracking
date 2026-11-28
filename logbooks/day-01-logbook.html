@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IML310 Daily Logbook - Day 1 (27/07/2026) | Muhamad Nasrul Bin Hussain</title>
+  <style>
+    :root {
+      --primary: #1f1542;
+      --primary-light: #37286d;
+      --accent-gold: #c59b27;
+      --accent-blue: #0284c7;
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --border-color: #e2e8f0;
+      --border-focus: #94a3b8;
+      --success-bg: #ecfdf5;
+      --success-text: #065f46;
+      --success-border: #a7f3d0;
+      --badge-bg: #eff6ff;
+      --badge-text: #1e40af;
+      --badge-border: #bfdbfe;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, sans-serif;
+      line-height: 1.6;
+      color: var(--text-main);
+      background-color: var(--bg-page);
+      padding: 24px 16px;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      background-color: var(--bg-card);
+      border-radius: 12px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+      border: 1px solid var(--border-color);
+      overflow: hidden;
+    }
+
+    .header-banner {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+      color: #ffffff;
+      padding: 32px 28px;
+      border-bottom: 4px solid var(--accent-gold);
+    }
+
+    .header-subtitle {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: #e2d9f3;
+      margin-bottom: 6px;
+      font-weight: bold;
+    }
+
+    .header-title {
+      font-size: 1.85rem;
+      font-weight: 800;
+      line-height: 1.25;
+      margin-bottom: 12px;
+    }
+
+    .header-institution {
+      font-size: 0.95rem;
+      color: #f1f5f9;
+      line-height: 1.4;
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      padding: 20px 28px;
+      background-color: #f8fafc;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .meta-item {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .meta-label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      font-weight: bold;
+      color: var(--text-muted);
+      letter-spacing: 0.5px;
+      margin-bottom: 4px;
+    }
+
+    .meta-value {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    .badge-pill {
+      display: inline-block;
+      padding: 3px 10px;
+      background-color: var(--badge-bg);
+      color: var(--badge-text);
+      border: 1px solid var(--badge-border);
+      border-radius: 9999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      width: fit-content;
+      margin-top: 2px;
+    }
+
+    .badge-success {
+      background-color: var(--success-bg);
+      color: var(--success-text);
+      border-color: var(--success-border);
+    }
+
+    .content-area {
+      padding: 28px;
+    }
+
+    .section-title {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      border-bottom: 2px solid #f1f5f9;
+      padding-bottom: 8px;
+    }
+
+    .table-wrapper {
+      overflow-x: auto;
+      margin-bottom: 32px;
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+    }
+
+    .uitm-logbook-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.95rem;
+    }
+
+    .uitm-logbook-table th {
+      background-color: var(--primary);
+      color: #ffffff;
+      padding: 12px 16px;
+      font-weight: 700;
+      font-size: 0.85rem;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      border: 1px solid var(--primary-light);
+    }
+
+    .uitm-logbook-table td {
+      padding: 18px 16px;
+      vertical-align: top;
+      border: 1px solid var(--border-color);
+      line-height: 1.65;
+    }
+
+    .col-date {
+      width: 15%;
+      font-weight: bold;
+      color: var(--primary);
+      background-color: #fafbfc;
+      white-space: nowrap;
+    }
+
+    .col-date span.day-name {
+      display: block;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      font-style: italic;
+      font-weight: normal;
+      margin-top: 4px;
+    }
+
+    .col-work {
+      width: 60%;
+      text-align: justify;
+    }
+
+    .col-work p {
+      margin-bottom: 12px;
+    }
+
+    .col-work p:last-child {
+      margin-bottom: 0;
+    }
+
+    .work-reflection {
+      background-color: #f8fafc;
+      border-left: 3px solid var(--accent-gold);
+      padding: 10px 14px;
+      border-radius: 4px;
+      margin-top: 14px;
+      font-style: normal;
+      color: #1e293b;
+    }
+
+    .work-word-count {
+      margin-top: 14px;
+      padding-top: 10px;
+      border-top: 1px dashed var(--border-color);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .count-tag {
+      font-weight: 600;
+      color: var(--primary);
+    }
+
+    .count-limit {
+      font-size: 0.74rem;
+      background-color: var(--success-bg);
+      color: var(--success-text);
+      border: 1px solid var(--success-border);
+      padding: 2px 8px;
+      border-radius: 9999px;
+      font-weight: 600;
+    }
+
+    .col-remarks {
+      width: 25%;
+      background-color: #fdfefe;
+      text-align: center;
+      padding: 16px;
+    }
+
+    .signature-card {
+      border: 1px dashed #cbd5e1;
+      border-radius: 6px;
+      padding: 12px;
+      background-color: #ffffff;
+    }
+
+    .sig-status {
+      font-weight: bold;
+      color: #15803d;
+      font-size: 0.9rem;
+      margin-bottom: 6px;
+    }
+
+    .sig-officer {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text-main);
+      line-height: 1.35;
+      margin-bottom: 6px;
+    }
+
+    .sig-chop-badge {
+      display: inline-block;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      padding: 4px 8px;
+      background-color: #f1f5f9;
+      color: var(--text-muted);
+      border-radius: 4px;
+      border: 1px solid #e2e8f0;
+      font-weight: bold;
+    }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 18px;
+      margin-bottom: 32px;
+    }
+
+    .card-item {
+      background-color: #ffffff;
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      padding: 18px;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .card-item:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    }
+
+    .card-item-title {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .card-item-body {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+
+    .card-item-body ul {
+      margin-left: 18px;
+      margin-top: 6px;
+    }
+
+    .card-item-body li {
+      margin-bottom: 4px;
+    }
+
+    .evidence-box {
+      background-color: #f8fafc;
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      padding: 20px;
+      margin-bottom: 24px;
+    }
+
+    .evidence-list {
+      list-style-type: none;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 12px;
+      margin-top: 10px;
+    }
+
+    .evidence-list li {
+      background-color: #ffffff;
+      border: 1px solid var(--border-color);
+      border-radius: 6px;
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.88rem;
+    }
+
+    .evidence-icon {
+      font-size: 1.1rem;
+      color: var(--accent-blue);
+      flex-shrink: 0;
+    }
+
+    .evidence-link {
+      color: var(--accent-blue);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .evidence-link:hover {
+      text-decoration: underline;
+    }
+
+    .evidence-note {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      display: block;
+      margin-top: 2px;
+    }
+
+    .footer-bar {
+      padding: 18px 28px;
+      background-color: #f1f5f9;
+      border-top: 1px solid var(--border-color);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    .footer-left {
+      font-weight: 600;
+    }
+
+    .footer-right {
+      display: flex;
+      gap: 14px;
+    }
+
+    @media print {
+      body {
+        padding: 0;
+        background-color: #ffffff;
+      }
+      .container {
+        box-shadow: none;
+        border: none;
+      }
+      .header-banner {
+        background: #1f1542 !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <header class="header-banner">
+      <div class="header-subtitle">UiTM IM144 Diploma in Library Informatics &bull; IML310 Library Fieldworks</div>
+      <h1 class="header-title">Daily Fieldworks Logbook: Day 1 (Monday)</h1>
+      <div class="header-institution">
+        <strong>Host Organization:</strong> Perbadanan Perpustakaan Awam Pulau Pinang (PPAPP), Seberang Jaya, Prai<br>
+        <strong>Placement Duration:</strong> 8 Weeks (27 July 2026 – 18 September 2026)
+      </div>
+    </header>
+
+    <div class="meta-grid">
+      <div class="meta-item">
+        <span class="meta-label">Student Details</span>
+        <span class="meta-value">Muhamad Nasrul Bin Hussain</span>
+        <span class="badge-pill">ID: 2024620964 &bull; IM144</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label">Date & Rotation</span>
+        <span class="meta-value">27/07/2026 (Monday)</span>
+        <span class="badge-pill badge-success">Day 1 of 38 &bull; Week 1 of 8</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label">Assigned Department</span>
+        <span class="meta-value">Unit Perolehan Koleksi</span>
+        <span style="font-size: 0.8rem; color: var(--text-muted);">Pentadbiran & Bahagian Pengurusan dan Pembangunan Koleksi</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label">Attendance Verification</span>
+        <span class="meta-value">08.30 AM &ndash; 05.33 PM</span>
+        <span class="badge-pill badge-success">TimeTec HR Verified</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label">Work Done Word Count</span>
+        <span class="meta-value">177 words</span>
+        <span class="badge-pill badge-success">≤ 200 Words &bull; Compliant</span>
+      </div>
+    </div>
+
+    <main class="content-area">
+
+      <h2 class="section-title">Official UiTM 3-Column Logbook Record</h2>
+
+      <div class="table-wrapper">
+        <table class="uitm-logbook-table">
+          <thead>
+            <tr>
+              <th style="width: 15%;">Date</th>
+              <th style="width: 60%;">
+                Exact Nature of Work Done
+                <span class="badge-pill" style="margin-left: 8px; font-size: 0.72rem; font-weight: 600; background-color: #e0f2fe; color: #0369a1; border-color: #bae6fd;">177 words</span>
+              </th>
+              <th style="width: 25%; text-align: center;">Supervisor's Remarks</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="col-date">
+                27/07/2026
+                <span class="day-name">Monday</span>
+                <div style="margin-top: 8px;">
+                  <span class="badge-pill" style="font-size: 0.72rem;">Day 01</span>
+                </div>
+              </td>
+              <td class="col-work">
+                <p>On Monday, I was reporting for duty at Perbadanan Perpustakaan Awam Pulau Pinang (PPAPP) Headquarters at 8.30 AM and was registering arrival using the TimeTec HR phone application. Good punctuality was important. At 9.00 AM, my supervisor Puan Norma was welcoming me warmly and showing me around the main library halls. At 10.00 AM, I was reporting to Bahagian Pengurusan dan Pembangunan Koleksi to begin work inside Unit Perolehan Koleksi under the guidance of Encik Syariful Nahar, Puan Zira and Puan Faizah for inspecting new book deliveries. A large delivery of 48 titles with around 1,300 book copies arrived on a three-tier trolley. We were counting physical copies, verifying delivery invoices and recording details on the official green Helaian Input Pengkatalogan (Borang PPAPP BPPK.BRG.01/5) with a 14-day processing deadline. Furthermore, I was turning each page by hand for checking printing defects, uncut leaves and loose bindings.</p>
+
+                <div class="work-reflection">
+                  <strong>Reflection.</strong> In my view, checking new books page by page inside Unit Perolehan Koleksi requires patience, but it ensures that children and adult patrons are receiving perfect books in good condition.
+                </div>
+                <div class="work-word-count">
+                  <span class="count-tag">&#128221; Word Count: <strong>177 words</strong></span>
+                  <span class="count-limit">Standard: ≤ 200 words (Compliant)</span>
+                </div>
+              </td>
+              <td class="col-remarks">
+                <div class="signature-card">
+                  <div class="sig-status">&check; Verified & Signed</div>
+                  <div class="sig-officer">
+                    Puan Norma Binti Abdullah @ Omar (Penyelia)<br>
+                    <span style="font-size: 0.75rem; color: var(--text-muted); font-weight: normal;">Supervising Officer / Pegawai Bertanggungjawab</span>
+                  </div>
+                  <div style="margin: 10px 0;">
+                    <span class="sig-chop-badge">PPAPP Official Chop</span>
+                  </div>
+                  <div style="font-size: 0.75rem; color: #64748b;">
+                    PPAPP Seberang Jaya (HQ)
+                  </div>
+                </div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 class="section-title">Technical Operations & Procedural Standards</h2>
+
+      <div class="cards-grid">
+        <div class="card-item">
+          <div class="card-item-title"><span>&bull;</span> Operational Focus & Workflow</div>
+          <div class="card-item-body"><ul><li><strong>Core Department:</strong> Pentadbiran & Bahagian Pengurusan dan Pembangunan Koleksi (Unit Perolehan Koleksi)</li><li><strong>Key Duty:</strong> Registered daily attendance using the TimeTec HR mobile application.</li></ul></div>
+        </div>
+        <div class="card-item">
+          <div class="card-item-title"><span>&bull;</span> Systems, Tools & Standards Used</div>
+          <div class="card-item-body"><ul><li><strong>Systems & Standards:</strong> TimeTec HR Application, PPAPP Cataloguing Input Sheet (Form PPAPP BPPK.BRG.01/5), Three-Tier Book Trolley.</li></ul></div>
+        </div>
+        <div class="card-item">
+          <div class="card-item-title"><span>&bull;</span> Academic Alignment & Competency</div>
+          <div class="card-item-body"><ul><li><strong>UiTM Coursework:</strong> IMC151 (Organization & Access to Information), IML152 (Introduction to Library Operations).</li><li><strong>Domain Mastery:</strong> Technical services and public library operations.</li></ul></div>
+        </div>
+        <div class="card-item">
+          <div class="card-item-title"><span>&bull;</span> Supervisory Guidance & Mentorship</div>
+          <div class="card-item-body"><ul><li><strong>Supervising Officer:</strong> Puan Norma Binti Abdullah @ Omar (Penyelia), Encik Syariful Nahar Bin Mat Saad, Puan Zira Mazlinna, Puan Faizah Binti Che Don</li><li><strong>Location:</strong> PPAPP Seberang Jaya (HQ)</li></ul></div>
+        </div>
+      </div>
+
+      <h2 class="section-title">Media Evidence & Primary Documentation</h2>
+
+      <div class="evidence-box">
+        <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 8px;">
+          Primary photographic evidence and administrative records captured during Day 1 fieldworks attachment:
+        </p>
+        <ul class="evidence-list">
+          <li>
+            <span class="evidence-icon">&#128196;</span>
+            <div>
+              <a href="https://drive.google.com/file/d/1DveIn7idph7lzSDS3qlte5kQ0UWLWG0k/view" target="_blank" class="evidence-link">TimeTec HR Attendance Screenshot (27/07/2026)</a>
+              <span class="evidence-note">Attendance Record: Clock-In: 08:30 AM | Clock-Out: 05:33 PM</span>
+            </div>
+          </li>
+          <li>
+            <span class="evidence-icon">&#128196;</span>
+            <div>
+              <a href="https://drive.google.com/drive/folders/1J97GrwGKxfO5p3LF9oK3c0gLFz1gzgFW" target="_blank" class="evidence-link">2026-07-27 Folder</a>
+              <span class="evidence-note">Photos Folder: </span>
+            </div>
+          </li>
+          <li>
+            <span class="evidence-icon">&#128196;</span>
+            <div>
+              <a href="https://docs.google.com/document/d/1b6btS_x6yvqCkrxec_tZ5_8wopScZpkpQLzj4NUQeDg/edit" target="_blank" class="evidence-link">View Photo Mapping Document</a>
+              <span class="evidence-note">Photo Mapping Guide: </span>
+            </div>
+          </li>
+          <li>
+            <span class="evidence-icon">&#128196;</span>
+            <div>
+              <a href="https://drive.google.com/file/d/1bI-ihg2RfwU5_BJvz4TsiJO_xNraZxOS/view" target="_blank" class="evidence-link">Cataloguing Input Sheet PPAPP BPPK.BRG.01/5</a>
+              <span class="evidence-note">Primary Form: </span>
+            </div>
+          </li>
+          <li>
+            <span class="evidence-icon">&#128196;</span>
+            <div>
+              <a href="https://drive.google.com/file/d/1cnRLWxBzFy2Jcjf8R5lz4nAU0IGtXqiP/view" target="_blank" class="evidence-link">Page-by-Page Inspection Workstation</a>
+              <span class="evidence-note">Workstation Photo: </span>
+            </div>
+          </li>
+          <li>
+            <span class="evidence-icon">&#128196;</span>
+            <div>
+              <a href="https://drive.google.com/file/d/1XU_rTmqLE3-m-C78ZDKwTusXnTU2AMBa/view" target="_blank" class="evidence-link">3-Tier Mobile Book Trolley (~1,300 vols / 48 titles)</a>
+              <span class="evidence-note">Trolley Photo: </span>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+    </main>
+
+    <footer class="footer-bar">
+      <div class="footer-left">
+        UiTM Cawangan Kedah &bull; Fakulti Sains Maklumat &bull; IML310 Library Fieldworks
+      </div>
+      <div class="footer-right">
+        <span>Student ID: 2024620964</span>
+        <span>&bull;</span>
+        <span>PPAPP Seberang Jaya</span>
+      </div>
+    </footer>
+
+  </div>
+
+</body>
+</html>

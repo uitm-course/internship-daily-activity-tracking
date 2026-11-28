@@ -22,7 +22,7 @@
 | **Phone (Office)** | 04-397 1058 |
 | **Phone (Counter)** | 04-390 2387 |
 | **Email** | webmaster@penanglib.gov.my |
-| **Operating Hours** | Tuesday – Sunday, 9:45 AM – 6:00 PM (Closed on Monday & Public Holidays) |
+| **Operating Hours** | Tuesday – Sunday, 9.30 AM – 6.00 PM (Closed on Monday & Public Holidays) |
 
 ---
 

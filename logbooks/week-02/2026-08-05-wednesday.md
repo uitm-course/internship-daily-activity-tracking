@@ -1,12 +1,22 @@
-# Daily Log: 05 August 2026 (Wednesday)
+# Daily Logbook: Day 8 (Wednesday)
+**Date:** 05/08/2026 | **Week:** Week 2 of 8 | **Day:** Day 8 of 38
+**Department:** Bahagian Teknologi Maklumat (BTM)
+**Location:** PPAPP Seberang Jaya (HQ)
+**Supervising Officer(s):** Encik Muhammad Amir Hafizi bin Zulkifly, Puan Asmah Binti Ahmad
+**Clock-In:** 08.21 AM | **Clock-Out:** 05.35 PM
 
-**Week: Week 2 of 8Department: Bahagian Teknologi Maklumat (BTM)Supervisor / Key Personnel: Puan Asmah Binti Ahmad (Penolong Pegawai Teknologi Maklumat FA6) & Encik Hairul**
+---
 
-| **DATE** | **EXACT NATURE OF WORK DONE** | **SUPERVISORS REMARKS** |
-| --- | --- | --- |
-| **05/08/2026** | **Reported for duty at Bahagian Teknologi Maklumat (BTM), PPAPP Headquarters at 8:21 AM (Clocked-In via TimeTec HR). Continued hands-on practical tasks on PC maintenance and workstation deployment initiated on Day 7 under the supervision of Puan Asmah Binti Ahmad and Encik Hairul. Conducted system installation, hardware diagnostics, and driver configuration on additional legacy staff PC workstations designated for BTM and PPAPP operational units. Executed clean OS deployments of Windows 11 Pro, configured essential device drivers (chipset, network, display, audio), applied security patches and system updates, and installed standard software suites (office productivity, web browsers, antivirus security software, and PDF utilities). Performed post-installation testing, including network domain join verification, printer queue setup, and peripheral connectivity checks across the restored workstations before finalizing them for active deployment. Additionally, received official Koha Integrated Library System (ILS) staff user account credentials (Username: 202200000234) provisioned by Puan Asmah Binti Ahmad. Authenticated into the PPAPP Koha staff client portal (**[http://lms.penanglib.gov.my/](http://lms.penanglib.gov.my/)**) and conducted initial system orientation, reviewing account permissions, module navigation, and cataloging interface parameters. Reflection: Deepened practical technical competencies in IT asset maintenance, OS deployment workflows, and hardware/software troubleshooting within a public library environment. Continuing workstation deployment from the previous day provided a complete understanding of system lifecycle management. Furthermore, acquiring official staff credentials for the Koha ILS marks a significant milestone, enabling direct, hands-on interaction with public library cataloging, database maintenance, and system administration workflows in alignment with IM144 coursework.** |  |
+## Log Entry (UiTM 3-Column Physical Logbook Format)
+
+| DATE | EXACT NATURE OF WORK DONE | SUPERVISORS REMARKS |
+| :--- | :--- | :--- |
+| **05/08/2026**<br>*Wednesday* | On Wednesday morning, I was working on computer software installation with Encik Muhammad Amir Hafizi bin Zulkifly inside Bahagian Teknologi Maklumat. We were installing Windows 11 on refurbished computers so staff have fresh, secure workstations. When setting up each system, Windows was asking for an online email account, but Encik Amir Hafizi was showing me a neat technical shortcut. We were pressing Shift and F10 on the keyboard for opening a black command screen, where we were typing 'OOBE\BYPASSNRO'. This simple command was allowing us to skip the online prompt and create secure local staff accounts directly on each computer. After installation finished, we were updating device drivers and safety settings. In the afternoon when Puan Asmah was creating my official staff login credentials for Koha, with username '202200000234'. I was logging into the online staff portal at lms.penanglib.gov.my, where I was testing access to cataloguing screens. Reflection. In my view, receiving my own staff login to the library computer system was making me feel like an official member of the team. When I understand how computers are prepared, it gives me confidence in managing library digital tools. | **Verified & Signed**<br>*Encik Muhammad Amir Hafizi bin Zulkifly*<br>PPAPP Official Chop |
+
+---
 
 ## Media & Document Evidence Mapping
 
-- **Attendance Record:** [TimeTec HR Attendance Screenshot (05/08/2026)](https://drive.google.com/file/d/1k7FwLczvaz5N6viBJek5IPklTUTZg_Ig/view) **(Clock-In: 08:21 AM | Clock-Out: 06:03 PM)**
-- **Koha Account Provisioning:** [Koha Staff Client Login Interface (koha-login.png)](https://drive.google.com/file/d/1LQqwXsS1A34WTYyfuT8fgUBDyh2y-DOg/view) **(Account Credential / Username: 202200000234)**
+- **Attendance Record:** [TimeTec HR Attendance Screenshot (05/08/2026)](https://drive.google.com/file/d/1k7FwLczvaz5N6viBJek5IPklTUTZg_Ig/view) (Clock-In: 08:21 AM | Clock-Out: 06:03 PM)
+- **Koha Account Provisioning:** [Koha Staff Client Login Interface (koha-login.png)](https://drive.google.com/file/d/1LQqwXsS1A34WTYyfuT8fgUBDyh2y-DOg/view) (Account Credential / Username: 202200000234)
+- **OS Deployment & Setup:** [Windows 11 Clean Installation & OOBE Bypass CLI](file:///d:/GitHub/uitm-course/IML310/media/evidence/day-08/daily-activities.md)

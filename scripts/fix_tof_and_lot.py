@@ -11,6 +11,9 @@ import shutil
 REPO_ROOT = Path(__file__).resolve().parent.parent
 docx_path = REPO_ROOT / 'report' / 'IML310-INTERN-REPORT.docx'
 
+subprocess.run(['taskkill', '/F', '/IM', 'WINWORD.EXE'], capture_output=True)
+time.sleep(0.5)
+
 doc = docx.Document(docx_path)
 
 def set_seq_caption(paragraph, label: str, title: str, seq_num: int):
@@ -75,7 +78,18 @@ figure_titles = [
     "PPAPP Quality Policy and Objectives (Dasar & Objektif Kualiti)",
     "Official Organizational Chart of PPAPP (Reconstructed High-Resolution Chart)",
     "Approved Eight-Week Departmental Rotational Schedule",
-    "Koha ILS Bibliographic Cataloguing Interface (MARC21 Record Entry)"
+    "Koha ILS Bibliographic Cataloguing Interface (MARC21 Record Entry)",
+    "Holdings Creation, Barcode Affixing and Branch Allocation Preparation",
+    "Physical End-Processing: Property Stamping, RFID Tag Integration and Spine Labelling",
+    "Internal PC Hardware Diagnostics and Power Supply Unit (PSU) Replacement",
+    "System Audit and UEFI Image Deployment at Circulation Counter Workstations",
+    "Koha ILS Self-Checkout Terminals and Patron Service Advisory Desk",
+    "Branch Network Deployment and Facility Assessment at PPAPP @ Rumah Buku Seberang Jaya",
+    "PPAPP Community Outreach and Reading Carnival Booth at SK Macang Bubok",
+    "Reference Information Showcase: Microfilm Services and Special Collections Advisory",
+    "Official PPAPP Merdeka Day Exhibition Pavilion and Community Engagement Counter",
+    "Interactive 360-Degree Panoramic Mapping and Tripod Staging Session at PPAPP Branch",
+    "Promotional Virtual Tour Access Card and Interactive QR Code Portal"
 ]
 
 table_titles = [
@@ -97,15 +111,19 @@ for p in doc.paragraphs:
         if 'Figure' in txt:
             if fig_count < len(figure_titles):
                 title = figure_titles[fig_count]
-                fig_count += 1
-                set_seq_caption(p, 'Figure', title, fig_count)
-                print(f"Updated Figure caption {fig_count}: {title}")
+            else:
+                title = txt.split(':', 1)[1].strip() if ':' in txt else txt
+            fig_count += 1
+            set_seq_caption(p, 'Figure', title, fig_count)
+            print(f"Updated Figure caption {fig_count}: {title}")
         elif 'Table' in txt:
             if tab_count < len(table_titles):
                 title = table_titles[tab_count]
-                tab_count += 1
-                set_seq_caption(p, 'Table', title, tab_count)
-                print(f"Updated Table caption {tab_count}: {title}")
+            else:
+                title = txt.split(':', 1)[1].strip() if ':' in txt else txt
+            tab_count += 1
+            set_seq_caption(p, 'Table', title, tab_count)
+            print(f"Updated Table caption {tab_count}: {title}")
 
 # Now ensure fields under TABLE OF FIGURES and LIST OF TABLES
 def set_toc_field(paragraph, instruction: str):
@@ -200,7 +218,6 @@ try:
 finally:
     word.Quit()
 
-# Synchronize docx across docs/ and report/output/
-shutil.copy2(docx_path, REPO_ROOT / 'docs' / 'IML310-INTERN-REPORT.docx')
+# Synchronize docx across report/output/
 shutil.copy2(docx_path, REPO_ROOT / 'report' / 'output' / 'IML310-INTERN-REPORT.docx')
-print("Synchronized docx files to docs/ and report/output/.")
+print("Synchronized docx files to report/output/.")

@@ -1,98 +1,60 @@
 # Chapter 2: Organizational Information
+
+This chapter is introducing Penang Public Library Corporation where I was doing my practical training for eight full weeks. The story begins with how the library started over two hundred years ago and explains its vision, its strict quality rules, its leadership team and its network of small town branches across Penang. It is showing how this state library is serving all readers in the community.
+
 ## 2.1 Overview of the Organization
 
-Penang Public Library Corporation, called PPAPP for short, is a government body that gives free books, free internet and fun reading activities to everyone living in Penang. State money pays for everything. The main office sits in Seberang Jaya on the mainland, welcoming thousands of children, parents and elderly visitors every week without charging any entrance fees.
+Penang Public Library Corporation, called PPAPP for short, is operating as a statutory state body that is providing free books, free internet access and lively reading activities to everyone living in Penang. State allocations are funding all public services. The main HQ is sitting in Seberang Jaya on the mainland, where staff are welcoming thousands of children, parents and elderly visitors every week without charging any entrance fees.
 
-This library has a very long history that started way back in 1816 when British officers opened the Prince of Wales Island Library along Farquhar Street in George Town. It is older than two centuries. Later in 1973, Penang state law turned it into a free public library for everyone, moving the big headquarters to Seberang Jaya so delivery vans can easily send books to all five districts.
+This institution is carrying a rich history that was beginning in 1816 when British officers were opening the Prince of Wales Island Library along Farquhar Street in George Town. It is older than two centuries. During those early colonial days, Farquhar Street was serving as the main educational road on the island, situated right next to the historic Penang Free School building and St. George Church where community leaders were keeping their earliest book collections.
 
-| Corporate Attribute | Organizational Details |
-| --- | --- |
-| Official Name | Perbadanan Perpustakaan Awam Pulau Pinang (Penang Public Library Corporation) |
-| Acronym | PPAPP |
-| Legal Status | State Statutory Body (Badan Berkanun Negeri) |
-| Headquarters Address | JKR 2118, Jalan Perpustakaan, Seberang Jaya, 13700 Perai, Pulau Pinang |
-| Public Operating Hours | Tuesday - Sunday: 9.45 AM - 6.00 PM (Closed on Mondays and Public Holidays) |
-| Official Portal | https://www.penanglib.gov.my |
+As more books were arriving over the decades, the library was shifting to several prominent heritage buildings around George Town to give the public better reading spaces. These new locations were helping the collection grow. From 1883 until 1905, the library was operating inside the beautiful Victorian Penang Town Hall facing the green Esplanade field, before moving into premises near the Supreme Court on Light Street where it was serving readers for nearly seventy years.
+
+In 1972, state leaders were moving the library into the newly built Dewan Sri Pinang near the coast. That was a big milestone for public readers. Soon after that in 1973, Penang state leaders were passing the Penang Public Library Corporation Enactment, which was officially creating PPAPP as a modern statutory body. Finally, administrators were building the large central HQ in Seberang Jaya so delivery vans are transporting books easily across all five districts on both island and mainland.
 
 ## 2.2 Vision, Mission and Quality Policy Standards
 
-PPAPP follows the state Penang2030 plan which wants Penang to be a clean, green, smart and happy home for all families living across the island and mainland towns. Big goals guide every worker. All staff members work together so children and adults can read more books and learn computer skills every single day.
+PPAPP is aligning with the state Penang2030 vision which is aiming for Penang to become a clean, green, smart and family-focused state across island and mainland communities. Clear organizational goals are steering daily operations. All staff members are collaborating so that children and adults can be reading books and learning computer skills every single day.
 
-Vision. To serve as the top leading guide that helps every child and adult in Penang read more books and use modern computers by the year 2030. The vision is bright and clear. Every library event works hard to make this goal come true across all five districts.
+Vision. To serve as the leading information gateway that is guiding every child and adult in Penang toward reading books and utilizing modern technology by the year 2030. The institutional vision is bright and inspiring. Every library program is contributing toward achieving this goal across all five administrative districts.
 
-Mission. To buy good storybooks and study books in four languages, provide friendly counters, bring computers to kampung villages and teach people of all ages to love learning. Books are bought for everyone. Friendly workers help visitors find the answers they need every single day.
+Mission. To acquire quality reading materials in four national languages, operate welcoming service counters, dispatch mobile units to rural villages and encourage citizens of all ages in cultivating a lifelong love for reading. New collections are being acquired for all reader groups. Courteous staff are assisting patrons in finding information during daily operating hours.
 
-To make sure visitors get fast and polite service, PPAPP has strict rules called the Quality Policy approved on 30 January 2023, shown below in Table 2.2. Fast service makes visitors happy. These rules promise that making a new library card takes only 10 minutes and borrowing books takes only 3 minutes.
-
-| Service Dimension | Official Quality Target / Benchmark |
-| --- | --- |
-| New Member Registration | Completed within 10 minutes upon submission of complete documentation |
-| Book Circulation (Borrowing) | Processed within 3 minutes per patron |
-| Book Circulation (Returning) | Processed within 3 minutes per patron |
-| Simple Reference Inquiries | Answered within 15 minutes |
-| Complex Research Inquiries | Resolved within 1 working day |
-| New Acquisition Processing | Fully catalogued, processed and shelved within 14 working days |
-| Collection Language Ratio | 45% Malay, 35% English, 10% Chinese and 10% Tamil |
-| Reading Promotion Attendance | Minimum of 30 participants per scheduled outreach or literacy session |
-| Public Complaint Resolution | Investigated and resolved within 7 working days |
+To guarantee that visitors are receiving fast and courteous service, PPAPP is enforcing strict service benchmarks under its Quality Policy approved on 30 January 2023, as shown in Table 2.2. Fast service standards are delighting library patrons. These operational guidelines are guaranteeing that registering a new library membership is taking only 10 minutes whilst borrowing books is taking only 3 minutes.
 
 ## 2.3 Organizational Structure
 
-The big boss of PPAPP is the Director, Puan Norlina binti Ahmad, who leads the whole library team under the Penang state government to make sure all services run smoothly. Good leaders help everyone work well. The headquarters has three main working divisions that take care of offices, books and visiting people every single day.
+The highest governing authority of Penang Public Library Corporation is resting with its Board of Directors, chaired by YB Dato' Dr. Mohamad bin Abdul Hamid who is guiding state policy directions and strategic community planning. Excellent top governance is supporting strong library development across Penang. Under this board leadership, executive daily operations are resting with the Director, Puan Norlina binti Ahmad, who is heading the whole library network to ensure that public services are running smoothly across all towns. The HQ is organizing its operations into three core divisions that are managing administrative affairs, collection resources and public outreach every single day.
 
-### 2.3.1 Bahagian Khidmat Pengurusan (Management Services Division)
+### 2.3.1 Bahagian Khidmat Pengurusan (BKP)
+This division is handling financial budgeting, human resource management, building maintenance, equipment procurement and the central information technology unit called Bahagian Teknologi Maklumat (BTM) for all library facilities across the state. Administrative workflows are keeping the central complex functioning efficiently. The IT team is managing local area networks, server infrastructure, Koha database administration and public computer terminals across all branch libraries in Penang.
 
-This division takes care of money, hiring workers, repairing buildings, buying supplies and running the computer unit called Bahagian Teknologi Maklumat for all library branches across the state. Office work keeps the building running. The IT team takes care of office networks, server computers, the Koha system and desktop PCs across all branches in Penang.
+### 2.3.2 Bahagian Pembangunan Sumber Maklumat (BPSM)
+This division is acquiring new books, entering bibliographic records into the Koha system, applying barcode labels on physical covers and packing delivery crates for branch libraries in every district. For the acquisitions team, buying books is a careful job that is requiring systematic evaluation. Staff are selecting books by following demographic language quotas of 45 percent Malay, 35 percent English, 10 percent Chinese and 10 percent Tamil.
 
-### 2.3.2 Bahagian Pembangunan Sumber Maklumat (Information Resource Development Division)
-
-This division buys new books, types their details into Koha, sticks barcode labels on their covers and packs them into delivery crates for branch libraries in every district. Buying books is a careful job. Staff choose books using the 45 percent Malay, 35 percent English, 10 percent Chinese and 10 percent Tamil language quota.
-
-### 2.3.3 Bahagian Perkhidmatan Perpustakaan dan Rangkaian (Library Services and Network Division)
-
-This division runs the front borrowing desks at headquarters, looks after the old Malaysiana history room, drives the mobile library bus and helps small town branches across Penang. Counter staff greet people with smiles. They plan holiday storytelling sessions, school reading visits and reading carnivals for children all year long.
+### 2.3.3 Bahagian Perkhidmatan Perpustakaan dan Rangkaian (BPPR)
+This division is operating frontline borrowing counters at HQ, maintaining reference collections, driving the mobile library fleet and coordinating regional branch libraries across Penang. Frontline staff are greeting visitors with warm smiles. They are planning holiday storytelling sessions, school reading visits and reading carnivals for children throughout the calendar year.
 
 ## 2.4 Library Branch Network and Mobile Services
 
-To help people who live far away from Seberang Jaya, PPAPP built smaller library branches across all five districts of Penang, as listed in Table 2.3. Delivery vans visit every week. Transport vans carry fresh boxes of books from headquarters to small branches so readers always find new stories on the shelves.
+To assist citizens who are living far from Seberang Jaya, PPAPP is maintaining a regional network of branch libraries across all five administrative districts of Penang, as listed in Table 2.3. Transport vans are visiting regional centers every week. These vehicles are carrying fresh boxes of books from HQ to regional branches so that patrons are finding new titles on the shelves on every visit.
 
-| Facility / Branch Name | Location Address | Administrative District |
-| --- | --- | --- |
-| Ibu Pejabat / HQ (Perpustakaan Negeri) | JKR 2118, Jalan Perpustakaan, Seberang Jaya, 13700 Perai | Seberang Perai Tengah |
-| Cawangan George Town | 11, Scotland Road, 10450 George Town | Timur Laut (Island) |
-| Perpustakaan Kanak-Kanak | 11, Scotland Road, 10450 George Town | Timur Laut (Island) |
-| Cawangan Bukit Mertajam | 29, Jalan Pegawai, 14000 Bukit Mertajam | Seberang Perai Tengah |
-| Cawangan Balik Pulau | Lot 162, Mukim G, Jalan Balik Pulau, 11000 Balik Pulau | Barat Daya (Island) |
-| Cawangan Jawi | 14200 Sungai Jawi | Seberang Perai Selatan |
-| Cawangan Bertam | JKR (P) 2687, Jalan Bertam 2, 13200 Kepala Batas | Seberang Perai Utara |
-
-Besides fixed branch buildings like Penanti, Bertam and Pekan Bagan Ajam, PPAPP also drives two big reading vehicles into kampung areas and schools so children can borrow books easily. Moving libraries travel to remote villages. These are the big Mobile Library Bus and the cute MOBBY Van filled with fun storybooks, toys and games for small kids.
+Besides permanent branch facilities like Penanti, Bertam and Pekan Bagan Ajam, PPAPP is also dispatching two mobile reading vehicles into rural villages and primary schools so children are borrowing books with total ease. Mobile library buses travel to remote villages for promoting literacy. These units are encompassing the large Mobile Library Bus and the agile MOBBY Van, which are carrying storybooks, educational games and digital tablets for young learners.
 
 ## 2.5 Core Services Provided
 
-PPAPP offers three main kinds of services so that children, students and grown-ups can read books, use computers and join fun activities without paying any money. Everything is free of charge. Library workers make sure all reading rooms are clean, cool and quiet for studying.
+PPAPP is delivering three main categories of service so that children, students and working adults are reading books, utilizing computers and participating in community activities without paying any fees. All public services are free of charge for registered users. Library attendants are making sure that all reading halls are remaining clean, cool and quiet for comfortable studying.
 
-Core Physical Library Services: Any Malaysian living in Penang can sign up for a free library card by showing their MyKad, letting them take home up to 10 books for 21 days. Borrowing books is very easy. The building has air-conditioned study rooms, a colorful children library and daily newspapers printed in Malay, English, Chinese and Tamil.
+Core Physical Library Services. Any Malaysian citizen residing in Penang can be registering for a free library membership by presenting their MyKad, which is allowing them to borrow up to 5 books for 21 days. At the front counter, borrowing books is very easy and straightforward. The HQ facility is offering air-conditioned study rooms, a dedicated children section and daily newspapers in Malay, English, Chinese and Tamil.
 
-Digital and Electronic Services: Readers can search for books online through Koha WebOPAC, borrow digital books on the eLib phone app and read national e-books on u-Pustaka from their own bedrooms. Reading on phones is popular. People can even pay late book fines online through the eBayar website without driving all the way to the library.
+Digital and Electronic Services. Readers are searching for books online through Koha WebOPAC, borrowing digital titles on the eLib mobile app and accessing national e-books on u-Pustaka from their own homes. Digital reading on smartphones is growing in popularity. Patrons are also settling overdue fines through the online eBayar portal without traveling to physical counters.
 
-Community Outreach and Literacy Programmes: The library organizes weekend puppet storytelling, school holiday art contests, basic computer lessons for school pupils and patriotic Merdeka reading games. Many families come to join. These fun activities teach children that reading storybooks is just as fun as playing video games on screens.
+Community Outreach and Literacy Programmes. The library is organizing weekend puppet shows, school holiday arts workshops, introductory computer classes for pupils and patriotic reading exhibitions during Merdeka celebrations. Many local families are joining these vibrant gatherings. These outreach activities are demonstrating to young learners that reading books at home is providing equal excitement alongside digital entertainment.
 
-## 2.6 Student’s Assigned Departments and Rotational Schedule
+## 2.6 Student's Assigned Departments and Rotation Schedule
 
-My host supervisor made an eight-week timetable so that I could move from one department to another between 27 July and 18 September 2026 to learn different library jobs. Rotating departments was exciting every week. This schedule let me practice typing book records, fixing computers, helping counter visitors, visiting branch libraries and building a 360-degree virtual tour.
+My host supervisor was designing an eight-week rotational schedule so that I was moving between departments from 27 July to 18 September 2026 for experiencing diverse library operations. A weekly rotation across departments was offering broad practical exposure. This schedule was allowing me to practice cataloguing in Koha, troubleshooting computers, assisting counter patrons, visiting regional branches and authoring a 360-degree virtual tour.
 
 ## 2.7 Key Personnel and Supervisory Team
 
-Experienced librarians, computer officers and senior library assistants guided my daily work and gave me kind advice whenever I had questions, as shown in Table 2.4. Kind teachers helped me learn fast. Their patient guidance made sure that all my cataloguing, computer cabling, counter duties and school visits were done properly.
-
-| Name | Designation | Supervisory Role |
-| --- | --- | --- |
-| Puan Norlina binti Ahmad | Pengarah (Director) | Head of Host Organization (PPAPP) |
-| Puan Norma binti Abdullah @ Omar | Pustakawan, Bahagian Khidmat Pengurusan | Overall Host Supervisor and UiTM Liaison |
-| Puan Hasliza binti Abd Majid | Pembantu Pustakawan (S3), Unit Teknikal | Mentor for Koha Cataloguing, MARC21 and DDC |
-| Encik Parmeswaran A/L Balasubramaniam | Pembantu Pustakawan (S1), Unit Teknikal | Supervisor for Physical Processing, Stamping and RFID |
-| Encik Zambri | Pembantu Operasi, Unit Teknikal | Briefing Officer for RFID Transit and Branch Logistics |
-| Puan Asmah binti Ahmad | Penolong Pegawai Teknologi Maklumat (FA6), BTM | Supervisor for Hardware Maintenance, Cabling and Servers |
-| Encik Mohd Hafiz | Pegawai, Unit Sirkulasi | Supervisor for Circulation Counter and Fine Management |
-| Puan Siti Hajar | Pegawai, Unit Sirkulasi | Supervisor for Member Registration and Patron Advisory |
+Senior librarians, computer officers and senior library assistants were guiding my daily tasks and offering helpful advice whenever I was seeking clarification, as outlined in Table 2.4. Supportive mentors were helping me acquire practical competencies quickly. Their patient guidance was ensuring that my cataloguing, computer maintenance, circulation duties and school outreach tasks were adhering strictly to established library standards.

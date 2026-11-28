@@ -353,7 +353,6 @@ try:
 finally:
     word.Quit()
 
-# Synchronize docx across docs/ and report/output/
-shutil.copy2(docx_path, REPO_ROOT / 'docs' / 'IML310-INTERN-REPORT.docx')
+# Synchronize docx across report/output/
 shutil.copy2(docx_path, REPO_ROOT / 'report' / 'output' / 'IML310-INTERN-REPORT.docx')
-print('Synchronized updated docx files to docs/ and report/output/')
+print('Synchronized updated docx files to report/output/')

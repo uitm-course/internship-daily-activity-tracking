@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Koha ILS Cataloging Workflow</title>
+    <meta name="description" content="Step-by-step mapping of the Koha ILS Cataloging workflow at PPAPP.">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+        :root {
+            --primary-bg: #0A1628;
+            --secondary-bg: #1C2333;
+            --accent-blue: #2D6CDF;
+            --accent-gold: #C9A84C;
+            --text-light: #E8ECF1;
+            --text-muted: #8892A0;
+            --card-bg: #3A3F4B;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, var(--primary-bg) 0%, var(--secondary-bg) 100%);
+            color: var(--text-light);
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            line-height: 1.6;
+        }
+
+        header {
+            text-align: center;
+            padding: 4rem 2rem;
+            background: rgba(28, 35, 51, 0.7);
+            border-bottom: 2px solid var(--accent-blue);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+            margin-bottom: 3rem;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 3rem;
+            font-weight: 700;
+            letter-spacing: -1px;
+            background: -webkit-linear-gradient(45deg, var(--text-light), var(--accent-gold));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        header p {
+            color: var(--text-muted);
+            font-size: 1.2rem;
+            margin-top: 1rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem 4rem;
+        }
+
+        .step-card {
+            background: var(--card-bg);
+            border-radius: 16px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            margin-bottom: 3rem;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.4s ease;
+        }
+
+        .step-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(45, 108, 223, 0.2);
+            border-color: rgba(45, 108, 223, 0.4);
+        }
+
+        @media (min-width: 900px) {
+            .step-card {
+                flex-direction: row;
+                align-items: stretch;
+            }
+            .step-card:nth-child(even) {
+                flex-direction: row-reverse;
+            }
+        }
+
+        .step-image {
+            flex: 1;
+            position: relative;
+            overflow: hidden;
+            background: #ffffff; /* White background for Koha screenshots */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+        }
+
+        .step-image img {
+            width: 100%;
+            height: auto;
+            max-height: 400px;
+            object-fit: contain;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.5s ease;
+        }
+
+        .step-card:hover .step-image img {
+            transform: scale(1.03);
+        }
+
+        .step-content {
+            flex: 1;
+            padding: 3rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            background: linear-gradient(to right, rgba(0,0,0,0.2), transparent);
+        }
+
+        .step-number {
+            font-size: 4rem;
+            font-weight: 700;
+            color: rgba(201, 168, 76, 0.15);
+            line-height: 1;
+            margin-bottom: -1rem;
+        }
+
+        .step-title {
+            font-size: 1.8rem;
+            color: var(--accent-gold);
+            margin: 0 0 1rem 0;
+        }
+
+        .step-description {
+            font-size: 1.1rem;
+            color: var(--text-light);
+            margin-bottom: 1.5rem;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 0.4rem 1rem;
+            background: rgba(45, 108, 223, 0.2);
+            color: #8bb3ff;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border: 1px solid rgba(45, 108, 223, 0.4);
+            align-self: flex-start;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Koha ILS Cataloging Workflow</h1>
+        <p>A detailed step-by-step documentation of the library cataloging process at Unit Pendokumentasian Dan Teknikal, PPAPP.</p>
+    </header>
+
+    <div class="container">
+        
+        <!-- Step 1 -->
+        <article class="step-card" id="step1">
+            <div class="step-image">
+                <img src="Screenshot 2026-08-04 214725.png" alt="Koha Login Screen">
+            </div>
+            <div class="step-content">
+                <div class="step-number">01</div>
+                <h2 class="step-title">System Authentication</h2>
+                <p class="step-description">Accessing the Koha Integrated Library System (ILS) via the PPAPP staff client portal at <code><a href="http://lms.penanglib.gov.my/" target="_blank" style="color: #8bb3ff; text-decoration: none; border-bottom: 1px dashed #8bb3ff;">http://lms.penanglib.gov.my/</a></code>. This initial step secures the back-end technical services interface, requiring authorized credentials and the selection of the specific library branch before initiating the session.</p>
+                <span class="badge">Security & Access</span>
+            </div>
+        </article>
+
+        <!-- Step 2 -->
+        <article class="step-card" id="step2">
+            <div class="step-image">
+                <img src="Screenshot 2026-08-04 214815.png" alt="Koha Main Dashboard">
+            </div>
+            <div class="step-content">
+                <div class="step-number">02</div>
+                <h2 class="step-title">Dashboard Navigation</h2>
+                <p class="step-description">The main Koha dashboard provides an overview of all library management modules. To commence daily technical processing tasks, the cataloger navigates directly to the <strong>"Cataloging"</strong> module, bypassing public-facing modules like Patrons or Circulation.</p>
+                <span class="badge">Module Selection</span>
+            </div>
+        </article>
+
+        <!-- Step 3 -->
+        <article class="step-card" id="step3">
+            <div class="step-image">
+                <img src="Screenshot 2026-08-04 214928.png" alt="Koha Cataloging Menu">
+            </div>
+            <div class="step-content">
+                <div class="step-number">03</div>
+                <h2 class="step-title">Cataloging Sub-Menu & Tools</h2>
+                <p class="step-description">Within the Cataloging environment, various technical tools are available. Crucially, this interface houses the <strong>"Upload local cover image"</strong> tool. This function is vital for attaching digital book cover scans to bibliographic records, enriching the visual metadata displayed on the public OPAC.</p>
+                <span class="badge">Technical Tools</span>
+            </div>
+        </article>
+
+        <!-- Step 4 -->
+        <article class="step-card" id="step4">
+            <div class="step-image">
+                <img src="Screenshot 2026-08-04 215041.png" alt="Koha Add MARC Record">
+            </div>
+            <div class="step-content">
+                <div class="step-number">04</div>
+                <h2 class="step-title">MARC Framework Selection</h2>
+                <p class="step-description">When creating a new bibliographic entry, the cataloger must select the appropriate template. By navigating to Settings &gt; Change framework, the <strong>"BUKU DAN MANUSKRIP TERMASUK RDA"</strong> framework is selected. This ensures the blank MARC record provides the exact RDA-compliant tags (such as 020 for ISBN, 082 for DDC, and 245 for Title) required by PPAPP standards.</p>
+                <span class="badge">MARC21 & RDA</span>
+            </div>
+        </article>
+
+    </div>
+
+</body>
+</html>

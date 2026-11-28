@@ -305,27 +305,27 @@ Based on the [attendance report](file:///D:/_ASSISTANTS/COURSES/SEM_5/IML310/INT
 | 11 | 10/08/2026 | Monday | Unit Sirkulasi | PUSAT |
 | 12 | 11/08/2026 | Tuesday | Unit Sirkulasi | PUSAT |
 | 13 | 12/08/2026 | Wednesday | Promosi @ Sek Keb Permatang Pasir (AM) / Unit Sirkulasi (PM) | LUAR / PUSAT |
-| 14 | 13/08/2026 | Thursday | Unit Sirkulasi | PUSAT |
-| 15 | 14/08/2026 | Friday | Unit Rujukan | PUSAT |
-| 16 | 15/08/2026 | Saturday | *(to be determined from images)* | PUSAT |
+| 14 | 13/08/2026 | Thursday | Bahagian Teknologi Maklumat — Pembangunan 'Luna Dashboard' | PUSAT |
+| 15 | 14/08/2026 | Friday | BPPM — Unit Rujukan & Bahan Bersiri | PUSAT |
+| 16 | 15/08/2026 | Saturday | BPPM — Perpustakaan Kanak-Kanak & Kaunter Hujung Minggu | PUSAT |
 | **Week 4** | | | | |
-| 17 | 18/08/2026 | Tuesday | Bahagian Rangkaian Perpustakaan | LUAR / SPT |
-| 18 | 19/08/2026 | Wednesday | Unit Promosi | PUSAT / ALMA |
-| 19 | 20/08/2026 | Thursday | *(to be determined from images)* | DTG |
-| 20 | 21/08/2026 | Friday | *(to be determined from images)* | PBA |
-| 21 | 22/08/2026 | Saturday | *(to be determined from images)* | BT |
+| 17 | 18/08/2026 | Tuesday | Bahagian Rangkaian Perpustakaan — PPAPP @ Penanti (PDP) | SPT |
+| 18 | 19/08/2026 | Wednesday | Outreach SK Macang Bubok (Pagi) & PPAPP @ AEON Alma (Petang) | LUAR / ALMA |
+| 19 | 20/08/2026 | Thursday | Bahagian Rangkaian Perpustakaan — PPAPP @ Digital Tasek Gelugor (PDTG) | DTG |
+| 20 | 21/08/2026 | Friday | Bahagian Rangkaian Perpustakaan — PPAPP @ Pekan Bagan Ajam (PBA) | PBA |
+| 21 | 22/08/2026 | Saturday | Bahagian Rangkaian Perpustakaan — PPAPP @ Bertam (BT) | BT |
 | **Week 5** | | | | |
 | — | 25/08/2026 | Tuesday | *Public Holiday — Maulidur Rasul* | — |
-| 22 | 26/08/2026 | Wednesday | *(to be determined from images)* | PUSAT |
-| 23 | 27/08/2026 | Thursday | *(to be determined from images)* | PUSAT |
-| 24 | 28/08/2026 | Friday | *(to be determined from images)* | PUSAT |
-| 25 | 29/08/2026 | Saturday | *(to be determined from images)* | LUAR |
-| 26 | 30/08/2026 | Sunday | *(to be determined from images)* | PUSAT |
+| 22 | 26/08/2026 | Wednesday | BPPM — Perpustakaan Kanak-Kanak & Sirkulasi | PUSAT |
+| 23 | 27/08/2026 | Thursday | BPPM — Unit Sirkulasi, Penjilidan & Pemuliharaan Koleksi | PUSAT |
+| 24 | 28/08/2026 | Friday | BPPM — Khidmat Komuniti & Operasi Perpustakaan Bergerak | PUSAT |
+| 25 | 29/08/2026 | Saturday | Unit Promosi — Program Outreach & Pameran Komuniti Hujung Minggu | LUAR |
+| 26 | 30/08/2026 | Sunday | BPPM — Pengurusan Perkhidmatan Pengguna Hujung Minggu | PUSAT |
 | **Week 6** | | | | |
-| 27 | 31/08/2026 | Monday | Program Promosi Perpustakaan (Padang Kota) | LUAR |
-| 28 | 03/09/2026 | Thursday | *(to be determined from images)* | PUSAT |
-| 29 | 04/09/2026 | Friday | *(to be determined from images)* | GT |
-| 30 | 05/09/2026 | Saturday | *(to be determined from images)* | GT |
+| 27 | 31/08/2026 | Monday | Program Promosi Hari Kebangsaan (Padang Kota Lama, George Town) | LUAR |
+| 28 | 03/09/2026 | Thursday | Bahagian Pengurusan dan Pembangunan Koleksi (BPPK) — Pengkatalogan & Pemprosesan | PUSAT |
+| 29 | 04/09/2026 | Friday | Bahagian Rangkaian Perpustakaan — PPAPP @ KOMTAR | GT |
+| 30 | 05/09/2026 | Saturday | Bahagian Rangkaian Perpustakaan — PPAPP @ Cawangan George Town | GT |
 | **Week 7** | | | | |
 | 31 | 08/09/2026 | Tuesday | Projek Khas — Perbincangan Topik & Poster Integriti | PUSAT |
 | 32 | 09/09/2026 | Wednesday | Projek Khas — 360 Virtual Tour | BT |

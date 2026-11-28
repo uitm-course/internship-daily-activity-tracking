@@ -3,7 +3,13 @@ import sys
 sys.path.insert(0, r"D:\GitHub\uitm-course\humanizer\scripts")
 from verify_humanized import audit_text
 
-with open("report_payload.json", "r", encoding="utf-8") as f:
+from pathlib import Path
+
+payload_path = Path("data/report_payload.json")
+if not payload_path.exists():
+    payload_path = Path("report_payload.json")
+
+with open(payload_path, "r", encoding="utf-8") as f:
     data = json.load(f)
 
 print("Auditing report_payload.json across all sections...")
