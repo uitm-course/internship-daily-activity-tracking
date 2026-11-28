@@ -146,8 +146,6 @@ SECTION_324 = """    # 3.2.4 Week 4
         "Hazwanuddin bin Abdul Halem, exploring the local history archive dedicated to the Seventh Penang Governor TYT Tun Abdul Rahman Abbas, guiding junior readers on the Pickatale "
         "digital platform and managing front counter borrowing. Branch travel across mainland Penang was deeply inspiring. Fieldwork strengthened peer collaboration.\\n"
     )
-    md.append("![Figure 10: Regional Branch Library Operations and Community Outreach at Penanti Branch](../media/report-figures/branch-deployment-rumah-buku.jpg)\\n")
-    md.append("*Figure 10: Regional Branch Library Operations and Community Outreach at Penanti Branch*\\n")
     md.append("#### What I Have Learned from This Activity\\n")
     md.append(
         "Through traveling with fellow intern colleagues Rizq and Alif to rural branches and school outreach events, I was learning that public libraries must extend beyond "
@@ -174,8 +172,8 @@ SECTION_325 = """    # 3.2.5 Week 5
         "library and circulation counter duties with Cik Ummil Khairiah, pasting call number labels on new picture books and assisting visiting families. "
         "Community outreach was creating strong connections. Inclusive activities enriched public literacy.\\n"
     )
-    md.append("![Figure 11: Reference Advisory and Local Heritage Research Services](../media/report-figures/reference-services-showcase.jpg)\\n")
-    md.append("*Figure 11: Reference Advisory and Local Heritage Research Services*\\n")
+    md.append("![Figure 10: Reference Advisory and Local Heritage Research Services](../media/report-figures/reference-services-showcase.jpg)\\n")
+    md.append("*Figure 10: Reference Advisory and Local Heritage Research Services*\\n")
     md.append("#### What I Have Learned from This Activity\\n")
     md.append(
         "Through guiding special-needs pupils from PPKI SK Bandar Baru Perda and creating inclusive learning materials, I was understanding that public libraries "
@@ -204,8 +202,8 @@ SECTION_326 = """    # 3.2.6 Week 6
         "colonial architecture, managing frontline counter loans and exploring Lincoln Corner reading resources. Historic library preservation was deeply inspiring. "
         "Thoughtful service inspired civic pride.\\n"
     )
-    md.append("![Figure 12: School Reading Outreach and Storytelling Session at SK Macang Bubok](../media/report-figures/school-outreach-sk-macang-bubok.jpg)\\n")
-    md.append("*Figure 12: School Reading Outreach and Storytelling Session at SK Macang Bubok*\\n")
+    md.append("![Figure 11: School Reading Outreach and Storytelling Session at SK Macang Bubok](../media/report-figures/school-outreach-sk-macang-bubok.jpg)\\n")
+    md.append("*Figure 11: School Reading Outreach and Storytelling Session at SK Macang Bubok*\\n")
     md.append("#### What I Have Learned from This Activity\\n")
     md.append(
         "Through participating in the Penang State National Day Parade at Padang Kota Lama and serving at historic urban branches, I was realizing that state libraries "
@@ -234,8 +232,8 @@ SECTION_327 = """    # 3.2.7 Week 7
         "and Lincoln Corner reading rooms, followed by programming our application code until 6.01 PM. Photography required patience and precision. "
         "Branch panoramas were stunning.\\n"
     )
-    md.append("![Figure 13: 360-Degree Panoramic Photography Mapping Session for Virtual Tour](../media/report-figures/virtual-tour-360-mapping-session.jpg)\\n")
-    md.append("*Figure 13: 360-Degree Panoramic Photography Mapping Session for Virtual Tour*\\n")
+    md.append("![Figure 12: 360-Degree Panoramic Photography Mapping Session for Virtual Tour](../media/report-figures/virtual-tour-360-mapping-session.jpg)\\n")
+    md.append("*Figure 12: 360-Degree Panoramic Photography Mapping Session for Virtual Tour*\\n")
     md.append("#### What I Have Learned from This Activity\\n")
     md.append(
         "Through leading spatial node mapping and operating the 360-degree panoramic camera across five regional branches alongside Rizq and Alif, I was learning "

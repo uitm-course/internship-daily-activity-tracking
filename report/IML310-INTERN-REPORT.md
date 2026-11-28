@@ -174,10 +174,9 @@ The report systematically details practical competencies acquired across four op
 - [Figure 7: Internal PC Hardware Diagnostics and Power Supply Unit Replacement](#figure-7-internal-pc-hardware-diagnostics-and-power-supply-unit-replacement)
 - [Figure 8: System Image Deployment at Circulation Counter Workstations](#figure-8-system-image-deployment-at-circulation-counter-workstations)
 - [Figure 9: Koha ILS Self-Checkout Terminals and Patron Service Advisory Desk](#figure-9-koha-ils-self-checkout-terminals-and-patron-service-advisory-desk)
-- [Figure 10: Regional Branch Library Operations and Community Outreach at Penanti Branch](#figure-10-regional-branch-library-operations-and-community-outreach-at-penanti-branch)
-- [Figure 11: Reference Advisory and Local Heritage Research Services](#figure-11-reference-advisory-and-local-heritage-research-services)
-- [Figure 12: School Reading Outreach and Storytelling Session at SK Macang Bubok](#figure-12-school-reading-outreach-and-storytelling-session-at-sk-macang-bubok)
-- [Figure 13: 360-Degree Panoramic Photography Mapping Session for Virtual Tour](#figure-13-360-degree-panoramic-photography-mapping-session-for-virtual-tour)
+- [Figure 10: Reference Advisory and Local Heritage Research Services](#figure-10-reference-advisory-and-local-heritage-research-services)
+- [Figure 11: School Reading Outreach and Storytelling Session at SK Macang Bubok](#figure-11-school-reading-outreach-and-storytelling-session-at-sk-macang-bubok)
+- [Figure 12: 360-Degree Panoramic Photography Mapping Session for Virtual Tour](#figure-12-360-degree-panoramic-photography-mapping-session-for-virtual-tour)
 
 ---
 
@@ -498,10 +497,6 @@ In Week 4, I was traveling alongside my two student intern colleagues **Rizq Sya
 
 On Wednesday morning, 19 August 2026, from 9.00 AM to 1.00 PM, **Rizq**, **Alif** and I were participating in an energetic school outreach programme at **SK Macang Bubok** alongside school coordinator **Puan Roshita binti Ibrahim**. Together, our intern group was organizing an encyclopedia **Info Hunt** game, conducting interactive storytelling and registering over fifty primary pupils as new library members. In the afternoon, we were transitioning to **PPAPP** @ AEON Mall Bukit Mertajam in Alma inside the shopping complex, managing circulation counter duties for visiting families and returning fiction books to low reading shelves. Suburban library duty was delightful. On Thursday, 20 August 2026, our intern team was reporting to **PPAPP @ Digital Tasek Gelugor (PDTG)**, carrying out intensive physical handling and bulk reshelving of approximately 1,200 newly arrived book volumes across adult, junior and reference rows, whilst inspecting self-checkout terminals and testing Kindle e-reader units. Systematic shelf realignment protected collection order. On Friday, 21 August 2026, we were reporting to **PPAPP @ Pekan Bagan Ajam** along the Butterworth coast under branch officer **Puan Manja binti Awang**, taking inventory of cognitive educational toys in the children's corner, fixing daily newspapers onto wooden reading rods and clearing returned items from the exterior book drop box. Coastal branch service was rewarding. On Saturday, 22 August 2026, we were completing our weekly branch rotation at **PPAPP @ Bertam** in Kepala Batas under **Encik Muhammad Hazwanuddin bin Abdul Halem**, exploring the local history archive dedicated to the Seventh Penang Governor TYT Tun Abdul Rahman Abbas, guiding junior readers on the **Pickatale** digital platform and managing front counter borrowing. Branch travel across mainland Penang was deeply inspiring. Fieldwork strengthened peer collaboration.
 
-![Figure 10: Regional Branch Library Operations and Community Outreach at Penanti Branch](../media/report-figures/branch-deployment-rumah-buku.jpg)
-
-*Figure 10: Regional Branch Library Operations and Community Outreach at Penanti Branch*
-
 #### What I Have Learned from This Activity
 
 Through traveling with fellow intern colleagues **Rizq** and **Alif** to rural branches and school outreach events, I was learning that public libraries must extend beyond central headquarters to connect with children in distant communities, where interactive reading games and village libraries are nurturing strong learning curiosity. Cheerful outreach inspires young minds. By reorganizing over one thousand volumes at Tasek Gelugor and auditing coastal collections at Bagan Ajam, I was discovering how branch facilities adapt collections to serve local neighborhood needs, whilst sharing duties with dedicated branch officers demonstrated how coordinated teamwork keeps regional services running smoothly. Community presence builds lasting trust.
@@ -512,9 +507,9 @@ In Week 5, I was rotating to **Unit Gerakan Literasi (UGL)** under the supervisi
 
 On Thursday, 27 August 2026, working with **Puan Aisyah**, I was exploring generative AI prompts through Google Gemini to create patriotic photo booth props, character speech bubbles and Merdeka quiz cards for children. On Friday, 28 August 2026, our team was co-organizing **Majlis Malaysia #QuranHour** in the **Main Auditorium** at **PPAPP** Headquarters, arranging seats, handling audio microphones and coordinating registration for over 150 community participants. On Saturday, 29 August 2026, I was joining Promotional Officer **Puan Noor Hidayah binti Yusoff** and **Puan Norma** at the **Karnival Ambang Merdeka Sahabat MADANI** held at **UiTM Cawangan Pulau Pinang** **Kampus Permatang Pauh**, managing promotional reading booths, handing out bookmarks and conducting membership drives. On Sunday, 30 August 2026, I was completing children's library and circulation counter duties with **Cik Ummil Khairiah**, pasting call number labels on new picture books and assisting visiting families. Community outreach was creating strong connections. Inclusive activities enriched public literacy.
 
-![Figure 11: Reference Advisory and Local Heritage Research Services](../media/report-figures/reference-services-showcase.jpg)
+![Figure 10: Reference Advisory and Local Heritage Research Services](../media/report-figures/reference-services-showcase.jpg)
 
-*Figure 11: Reference Advisory and Local Heritage Research Services*
+*Figure 10: Reference Advisory and Local Heritage Research Services*
 
 #### What I Have Learned from This Activity
 
@@ -526,9 +521,9 @@ In Week 6, I was engaging in statewide independence celebrations and urban branc
 
 On Thursday, 3 September 2026, I was reporting to **Perpustakaan Kanak-Kanak** at HQ at 8.30 AM alongside **Cik Ummil Khairiah** to welcome 45 kindergarten pupils from **Tadika Kota Konstantinopel**. In the activity room, colleague **Rizq** was delivering an animated storytelling session of **The Smart Crow**, whilst I was guiding children in origami paper folding crafts and coloring. Such interactive storytelling nurtured creative thinking. On Friday, 4 September 2026, colleagues **Rizq**, **Alif** and I were stationed at **PPAPP** @ KOMTAR on Level 3 in George Town under branch officer **Puan Nuraida binti Musa**. We were evaluating the **Pickatale** digital reading application on Samsung Android tablets, testing interactive audio narration and animated illustrations, whilst reshelving returned fiction books onto open racks. Modern digital reading tools engaged young readers. On Saturday, 5 September 2026, our intern trio was reporting to **PPAPP** @ Daerah Timur Laut in George Town at 8.43 AM, where branch officer **Puan Sabrina binti Abdul Rashid** was welcoming us to the historic Victorian premises on Jalan Farquhar, original home of the 1817 Penang Library. We were examining colonial architecture, managing frontline counter loans and exploring Lincoln Corner reading resources. Historic library preservation was deeply inspiring. Thoughtful service inspired civic pride.
 
-![Figure 12: School Reading Outreach and Storytelling Session at SK Macang Bubok](../media/report-figures/school-outreach-sk-macang-bubok.jpg)
+![Figure 11: School Reading Outreach and Storytelling Session at SK Macang Bubok](../media/report-figures/school-outreach-sk-macang-bubok.jpg)
 
-*Figure 12: School Reading Outreach and Storytelling Session at SK Macang Bubok*
+*Figure 11: School Reading Outreach and Storytelling Session at SK Macang Bubok*
 
 #### What I Have Learned from This Activity
 
@@ -540,9 +535,9 @@ In Week 7, as appointed Project Leader under the direct supervision of **Puan No
 
 Over the next four field days, our intern trio was conducting panoramic photographic mapping across regional branches. On Wednesday, 9 September 2026, reporting at 8.50 AM, we were capturing 360-degree panoramic scenes at **PPAPP @ Bertam** (SPU District Branch), documenting the front entrance, main borrowing desk, children zone and the TYT Tun Abdul Rahman Abbas local history archive. On Thursday, 10 September 2026, reporting at 8.55 AM, we were traveling to **PPAPP @ Jawi** (SPS District Branch), photographing rural district facilities, study halls, public computer labs and the courtyard garden. On Friday, 11 September 2026, reporting at 8.53 AM, we were mapping **PPAPP @ Bukit Mertajam** (SPT District Branch), capturing two-tier reading mezzanines and children activity rooms. On Saturday, 12 September 2026, our team was crossing the Penang Bridge to photograph two urban locations. From 8.45 AM to 10.30 AM, we were mapping **PPAPP** @ KOMTAR across the commercial shopping floor, before traveling to **PPAPP** @ Daerah Timur Laut in George Town from 11.00 AM to 3.00 PM to capture historic timber doorways and Lincoln Corner reading rooms, followed by programming our application code until 6.01 PM. Photography required patience and precision. Branch panoramas were stunning.
 
-![Figure 13: 360-Degree Panoramic Photography Mapping Session for Virtual Tour](../media/report-figures/virtual-tour-360-mapping-session.jpg)
+![Figure 12: 360-Degree Panoramic Photography Mapping Session for Virtual Tour](../media/report-figures/virtual-tour-360-mapping-session.jpg)
 
-*Figure 13: 360-Degree Panoramic Photography Mapping Session for Virtual Tour*
+*Figure 12: 360-Degree Panoramic Photography Mapping Session for Virtual Tour*
 
 #### What I Have Learned from This Activity
 
