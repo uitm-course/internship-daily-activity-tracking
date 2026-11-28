@@ -299,7 +299,6 @@ TERMS_AND_NAMES_TO_BOLD = [
     "Form BPPK.BRG.01/5",
     "360-Degree Virtual Tour",
     "Lawatan Maya 360°",
-    "Luna Dashboard",
     "TimeTec HR",
     "TimeTec",
     "Windows 11 Pro",
@@ -434,7 +433,7 @@ def build_senior_report():
     md.append(
         "I also extend my warmest gratitude to my departmental mentors across PPAPP, including Puan Hasliza binti Abd Majid and Encik Parmeswaran "
         "A/L Balasubramaniam (Unit Pendokumentasian dan Teknikal), Encik Hairul Fikri bin Omar and Puan Asmah binti Ahmad (Bahagian Teknologi Maklumat), "
-        "Puan Nor Azizah and Encik Zulkifli (Unit Sirkulasi), Puan Manja binti Awang and Encik Muhammad Hazwanuddin bin Abdul Halem (Bahagian Rangkaian Perpustakaan), and Puan Siti Hajar (Unit Rujukan). "
+        "Puan Nor Azizah and Encik Zulkifli (Unit Sirkulasi), and Puan Manja binti Awang and Encik Muhammad Hazwanuddin bin Abdul Halem (Bahagian Rangkaian Perpustakaan). "
         "Their generous guidance and professional sharing enriched my practical learning experience immeasurably.\n"
     )
     md.append(
@@ -945,7 +944,7 @@ def build_senior_report():
         ["Puan Hasliza binti Abd Majid", "Pembantu Perpustakaan Kanan, Gred S3 (TBK2), Unit Pendokumentasian dan Teknikal (BPPK)", "Mentor for Bibliographic Cataloguing & Koha Processing (Week 1)"],
         ["Encik Parmeswaran A/L Balasubramaniam", "Pembantu Perpustakaan, Gred S1, Unit Pendokumentasian dan Teknikal", "Mentor for Physical End-Processing & Branch Logistics (Week 1)"],
         ["Encik Mohd Fadly bin Mohd Ismail", "Pegawai Teknologi Maklumat, Bahagian Teknologi Maklumat (BTM)", "Mentor for Server Infrastructure & IT Orientation (Week 2)"],
-        ["Encik Hairul Fikri bin Omar", "Penolong Pegawai Teknologi Maklumat, Gred FA6 (TBK1), Bahagian Teknologi Maklumat", "Mentor for Hardware Maintenance, Luna Dashboard & Cabling (Week 2, Week 3)"],
+        ["Encik Hairul Fikri bin Omar", "Penolong Pegawai Teknologi Maklumat, Gred FA6 (TBK1), Bahagian Teknologi Maklumat", "Mentor for Hardware Maintenance & Structured Cabling (Week 2)"],
         ["Puan Asmah binti Ahmad", "Penolong Pegawai Teknologi Maklumat, Gred FA5, Bahagian Teknologi Maklumat", "Mentor for Workstation Diagnostics & Network Testing (Week 2)"],
         ["Encik Muhammad Amir Hafizi bin Zulkifly", "Penolong Pegawai Teknologi Maklumat, Bahagian Teknologi Maklumat", "Mentor for RJ45 Network Cabling and Switch Port Auditing (Week 2)"],
         ["Encik Zairul Iftarsani bin Zulkifle", "Pembantu Operasi / Juruteknik Komputer, Bahagian Teknologi Maklumat", "Mentor for Windows 11 Deployment & RAM Upgrades (Week 2)"],
@@ -1092,8 +1091,8 @@ def build_senior_report():
         "to check out and return books within the 3-minute Client Charter KPI, where each member is borrowing up to five books for three weeks. On Wednesday, 12 August 2026, "
         "I was clearing the exterior 24-hour return chute every morning at 9.30 AM before main entrance doors opened, inspecting returned books and discharging them in Koha. "
         "Next, I was registering new library members within ten minutes and generating automated overdue notices in Koha. Courteous registration reassured new patrons. "
-        "On Thursday, 13 August 2026, I was receiving new delivery crates from the cataloguing unit, curating attractive new arrival displays on wooden racks with Unit Promosi, "
-        "and collaborating with Encik Hairul Fikri bin Omar in BTM on building a prototype for the Luna Dashboard to display real-time circulation figures. "
+        "On Thursday, 13 August 2026, I was receiving new delivery crates sent down from the technical unit, verifying barcode accession numbers in Koha and attaching "
+        "protective plastic covers to books, before arranging fresh fiction and non-fiction titles on display stands near the main entrance to attract visiting readers. "
         "On Friday, 14 August 2026, with Pembantu Perpustakaan Puan Sabariah binti Ayub, I was attending to reference inquiries and collecting overdue fine payments in Koha. "
         "On Saturday, 15 August 2026, I was completing a full weekend duty shift inside the Children Division alongside Puan Atikah and Cik Ummil Khairiah, managing heavy family "
         "crowds and guiding young readers during interactive library storytelling. Weekend shifts were delightful.\n"
@@ -1105,7 +1104,7 @@ def build_senior_report():
         "Through conducting systematic shelf-reading during Monday closed-door maintenance and serving daily counter visitors, I was learning that orderly "
         "shelves are directly supporting quick book retrieval for families, where friendly counter service is creating a welcoming atmosphere for new borrowers. "
         "Friendly assistance reassures young readers. By clearing the exterior book chute and handling reference inquiries patiently, I was developing strong "
-        "active listening habits, whilst testing the Luna Dashboard prototype demonstrated how live circulation figures help supervisors make better daily planning decisions. "
+        "active listening habits, whilst curating fresh book displays demonstrated how attractive presentations encourage readers to explore new knowledge. "
         "Patient service builds community trust.\n"
     )
 
@@ -1273,7 +1272,7 @@ def build_senior_report():
         ["Department / Unit", "Core Practical Tasks Performed", "Professional Competencies Acquired"],
         ["Pentadbiran & Bahagian Pengurusan dan Pembangunan Koleksi (Unit Perolehan & Unit Pendokumentasian)", "Physical QA inspection of 1,300 new volumes using Form BPPK.BRG.01/5; Koha MARC21/RDA cataloguing; assigning DDC numbers and Sears headings; stamping, 2.5 cm labeling, silver RFID security strip insertion, and branch crate dispatch.", "Mastered standard cataloguing access points, developed precision in physical item end-processing, understood statewide resource allocation."],
         ["Bahagian Teknologi Maklumat (BTM)", "Touring enterprise server room and UPS systems; workstation dust blow-out; 8GB DDR4 RAM and SSD upgrades; automated Windows 11 Pro deployment via Ventoy UEFI (OOBE\\BYPASSNRO); RJ45 network cabling and testing.", "Gained practical troubleshooting capability in PC hardware diagnostics; mastered rapid automated OS deployment; developed precision in network cable crimping and continuity testing; appreciated the foundational role of ICT in modern libraries."],
-        ["Bahagian Perkhidmatan Perpustakaan dan Maklumat (Unit Sirkulasi & Rujukan)", "Executing loans and returns within 3-minute Client Charter KPI; new member registrations (10-minute KPI); clearing 24-hr return chute; collecting fines; curating new arrival displays; prototyping Luna Dashboard; weekend counter shifts.", "Acquired frontline customer service etiquette, mastered circulation transaction workflows, developed user advisory capabilities under high-volume public conditions."],
+        ["Bahagian Perkhidmatan Perpustakaan dan Maklumat (Unit Sirkulasi & Rujukan)", "Executing loans and returns within 3-minute Client Charter KPI; new member registrations (10-minute KPI); clearing 24-hr return chute; collecting fines; curating new arrival displays; weekend counter shifts.", "Acquired frontline customer service etiquette, mastered circulation transaction workflows, developed user advisory capabilities under high-volume public conditions."],
         ["Bahagian Rangkaian Perpustakaan (Cawangan & Bergerak)", "Multi-branch deployment (Penanti, Bertam, Pekan Bagan Ajam, PDTG, AEON Alma); SK Macang Bubok outreach (Info Hunt and 50+ pupil registrations); 1,200 volume bulk reshelving; coastal collection audits.", "Understood decentralized library operations, learned community collection balancing strategies, developed insights into rural reading service models."],
         ["Bahagian Perkhidmatan Perpustakaan dan Maklumat (Unit Gerakan Literasi)", "Welcoming special education pupils from PPKI SK Bandar Baru Perda (multi-sensory room, tactile books); designing Merdeka photo booth props using Gemini AI; co-organizing Majlis Malaysia #QuranHour; Merdeka carnival at UiTM Permatang Pauh.", "Developed specialized inclusive education communication skills, mastered AI-assisted graphic asset creation, strengthened community reading campaign coordination."],
         ["Unit Promosi & Outreach Negeri", "Penang State National Day Parade (05:53 AM mobilization at Padang Kota Lama); storytelling The Smart Crow and origami crafts for Tadika Kota Konstantinopel; KOMTAR branch services and Pickatale app review; Georgetown branch open stacks.", "Gained state event protocol experience, developed interactive youth storytelling techniques, strengthened digital reading application evaluation."],
@@ -1604,7 +1603,7 @@ def build_senior_report():
         ["Week 2<br>(3 – 7 Aug 2026)", "5 Days<br>(40.0 Hours)", "Bahagian Teknologi Maklumat (BTM): Workstation hardware diagnostics, 8GB DDR4 RAM and PSU upgrades, RJ45 network cabling, Acronis system backup.", "Encik Hairul Fikri Bin Omar (Penolong Pegawai TM FA5)<br>[Verified & Endorsed]"],
         ["Week 3<br>(10 – 15 Aug 2026)", "6 Days<br>(48.0 Hours)", "Unit Sirkulasi (BPPR): Frontline counter loans/returns within 3-minute KPI, new member registration, drive-through drop box clearing, overdue fine receipting, WebOPAC assistance, weekend children literacy event.", "Puan Nor Azizah & Puan Norma Binti Abdullah @ Omar<br>[Verified & Endorsed]"],
         ["Week 4<br>(18 – 22 Aug 2026)", "5 Days<br>(40.0 Hours)", "Bahagian Rangkaian Perpustakaan: Regional branch deployment (Penanti, AEON Alma, PDTG, Bagan Ajam, Bertam) & Outreach at SK Macang Bubok", "Puan Norma Binti Abdullah @ Omar & Puan Manja binti Awang<br>[Verified & Endorsed]"],
-        ["Week 5<br>(26 – 30 Aug 2026)", "5 Days<br>(40.0 Hours)", "Bahagian Perkhidmatan Perpustakaan (HQ & Rujukan): Multi-sensory room equipment support, mobile library loans, Level 2 Reference Desk inquiries, assisting academic researchers, copyright compliance, stack shelf-reading.", "Puan Siti Hajar & Puan Norma Binti Abdullah @ Omar<br>[Verified & Endorsed]"],
+        ["Week 5<br>(26 – 30 Aug 2026)", "5 Days<br>(40.0 Hours)", "Bahagian Perkhidmatan Perpustakaan (HQ & Rujukan): Multi-sensory room equipment support, mobile library loans, Level 2 Reference Desk inquiries, assisting academic researchers, copyright compliance, stack shelf-reading.", "Puan Nuraisyah Hajjar binti Ismail & Puan Norma Binti Abdullah @ Omar<br>[Verified & Endorsed]"],
         ["Week 6<br>(31 Aug – 5 Sep 2026)", "5 Days<br>(40.0 Hours)", "Program Galakan Membaca & Hari Kebangsaan: 69th Merdeka reading exhibition setup, children colouring contest, Merdeka history quizzes, SK Permatang Pasir storytelling, SK Macang Bubok reading carnival.", "Puan Norma Binti Abdullah @ Omar (Ketua Bahagian)<br>[Verified & Endorsed]"],
         ["Week 7<br>(8 – 12 Sep 2026)", "5 Days<br>(40.0 Hours)", "Bahagian Rangkaian & BTM (Projek Khas): 360-degree virtual tour spatial planning, Insta360 camera tripod setup, capturing 360° panoramas across HQ and regional branches.", "Encik Hairul Fikri Bin Omar & Puan Norma Binti Abdullah @ Omar<br>[Verified & Endorsed]"],
         ["Week 8<br>(15 – 18 Sep 2026)", "4 Days<br>(32.0 Hours)", "Bahagian Rangkaian & BTM (Projek Khas): Virtual tour image stitching, node hotspot interconnectivity, WebOPAC integration, formal oral presentation to Director and divisional heads, training handover.", "Puan Norlina Binti Ahmad (Pengarah) & Puan Norma Binti Abdullah @ Omar<br>[Verified & Endorsed]"]
