@@ -103,8 +103,8 @@ TERMS_AND_NAMES_TO_BOLD = [
     "Puan Norlina binti Ahmad",
     "Puan Norlina binti Hj. Ahmad",
     "Puan Norlina",
-    "Puan Norma binti Abdullah @ Omar",
-    "Puan Norma",
+    "Cik Norma binti Abdullah @ Omar",
+    "Cik Norma",
     "Encik Syariful Nahar bin Mat Saad",
     "Encik Syariful Nahar",
     "Puan Hasliza binti Abd Majid",
@@ -364,9 +364,70 @@ def bold_paragraph_content(para: str) -> str:
 def bold_all_paragraphs(full_md: str) -> str:
     lines = full_md.splitlines()
     processed_lines = []
+    in_references = False
     for line in lines:
-        processed_lines.append(bold_paragraph_content(line))
+        if line.strip() == "# REFERENCES":
+            in_references = True
+        elif in_references and line.startswith("# "):
+            in_references = False
+
+        if in_references:
+            processed_lines.append(line)
+        else:
+            processed_lines.append(bold_paragraph_content(line))
     return "\n".join(processed_lines)
+
+
+def generate_full_appendix_b_logbooks():
+    import glob
+    week_titles = [
+        ("week-01", "B.1 Week 1 Daily Log Records: Bahagian Pengurusan dan Pembangunan Koleksi (27 – 31 July 2026)"),
+        ("week-02", "B.2 Week 2 Daily Log Records: Bahagian Teknologi Maklumat (3 – 7 August 2026)"),
+        ("week-03", "B.3 Week 3 Daily Log Records: Bahagian Perkhidmatan Perpustakaan dan Maklumat - Unit Sirkulasi & Rujukan (10 – 15 August 2026)"),
+        ("week-04", "B.4 Week 4 Daily Log Records: Bahagian Rangkaian Perpustakaan - Mobilisasi Cawangan & Outreach (18 – 22 August 2026)"),
+        ("week-05", "B.5 Week 5 Daily Log Records: Bahagian Perkhidmatan Perpustakaan dan Maklumat - Unit Gerakan Literasi & Rujukan (26 – 30 August 2026)"),
+        ("week-06", "B.6 Week 6 Daily Log Records: Unit Promosi & Outreach Negeri - Sambutan Hari Kebangsaan Peringkat Negeri & Cawangan (31 August – 5 September 2026)"),
+        ("week-07", "B.7 Week 7 Daily Log Records: Projek Khas - Lawatan Maya 360° PPAPP: Perancangan & Fotografi Lapangan (8 – 12 September 2026)"),
+        ("week-08", "B.8 Week 8 Daily Log Records: Projek Khas - Fotografi Ibu Pejabat, Pengkodan & Pembentangan Akhir (15 – 18 September 2026)")
+    ]
+    
+    out = []
+    out.append("### Complete Practical Training Logbook Entries across All 8 Rotational Weeks\n\n")
+    out.append(
+        "The following subsections present the exhaustive daily operational records, technical duty accounts, "
+        "and supervisory endorsements recorded across all 38 working days (and the special project sprint day) "
+        "of the industrial training placement, formatted strictly according to the official UiTM 3-column physical logbook structure.\n\n"
+    )
+
+    for wd, wtitle in week_titles:
+        out.append(f"### {wtitle}\n\n")
+        files = sorted(glob.glob(f"logbooks/{wd}/*.md"))
+        for f in files:
+            with open(f, "r", encoding="utf-8") as fp:
+                c = fp.read()
+            m_title = re.search(r"# Daily Logbook:\s*(.+)", c)
+            title = m_title.group(1).strip() if m_title else Path(f).stem
+            m_date = re.search(r"\*\*Date:\*\*\s*([^|\r\n]+)", c)
+            date_str = m_date.group(1).strip() if m_date else ""
+            m_dept = re.search(r"\*\*Department:\*\*\s*([^\r\n]+)", c)
+            dept_str = m_dept.group(1).strip() if m_dept else ""
+            m_loc = re.search(r"\*\*Location:\*\*\s*([^\r\n]+)", c)
+            loc_str = m_loc.group(1).strip() if m_loc else ""
+            m_sup = re.search(r"\*\*Supervising Officer\(s\):\*\*\s*([^\r\n]+)", c)
+            sup_str = m_sup.group(1).strip() if m_sup else ""
+            m_hours = re.search(r"(\*\*Clock-In:\*\*.*|\*\*Working Hours:\*\*.*)", c)
+            hours_str = m_hours.group(1).strip() if m_hours else ""
+            
+            table_match = re.search(r"(\| DATE \| EXACT NATURE OF WORK DONE \| SUPERVISORS REMARKS \|.*?)(?=\n##|\Z)", c, re.DOTALL)
+            table_str = table_match.group(1).strip() if table_match else ""
+            
+            out.append(f"#### {title} ({date_str})\n\n")
+            out.append(f"- **Department & Location:** {dept_str} | {loc_str}\n")
+            out.append(f"- **Supervising Officer(s):** {sup_str}\n")
+            out.append(f"- {hours_str}\n\n")
+            out.append(f"{table_str}\n\n---\n\n")
+
+    return "".join(out)
 
 def build_senior_report():
     md = []
@@ -391,7 +452,7 @@ def build_senior_report():
     md.append("- **Group Code:** KCDIM1445E")
     md.append("- **Faculty Supervisor:** Dr. Noryana binti Ahmad Khusaini")
     md.append("- **Faculty Coordinator:** Puan Anis Faradella binti Abdul Malik")
-    md.append("- **Industry Supervisor:** Puan Norma binti Abdullah @ Omar")
+    md.append("- **Industry Supervisor:** Cik Norma binti Abdullah @ Omar")
     md.append("- **Head of Host Institution:** Puan Norlina binti Ahmad (Director, PPAPP)")
     md.append("- **Submission Date:** Week 12/13, November 2026\n")
     md.append("---\n")
@@ -402,7 +463,7 @@ def build_senior_report():
         "I hereby declare that this industrial training report titled **IML310 - Library Fieldworks - Industrial Training Final Report** "
         "is the result of my own authentic academic and operational work completed during my eight-week professional placement at "
         "Perbadanan Perpustakaan Awam Pulau Pinang (PPAPP) from 27 July 2026 to 18 September 2026, under the direct supervision of "
-        "Puan Norma binti Abdullah @ Omar and academic guidance of Dr. Noryana binti Ahmad Khusaini.\n"
+        "Cik Norma binti Abdullah @ Omar and academic guidance of Dr. Noryana binti Ahmad Khusaini.\n"
     )
     md.append(
         "All extracts, data, system interfaces, policies, and bibliographic procedures referenced herein have been duly acknowledged "
@@ -426,7 +487,7 @@ def build_senior_report():
     md.append(
         "Sincerest appreciation and profound professional respect are extended to the leadership of PPAPP, particularly to Director "
         "Puan Norlina binti Ahmad, for granting institutional approval and welcoming me into the state library system. Special and "
-        "heartfelt thanks are conveyed to my primary host supervisor, Puan Norma binti Abdullah @ Omar, for her tireless mentoring, "
+        "heartfelt thanks are conveyed to my primary host supervisor, Cik Norma binti Abdullah @ Omar, for her tireless mentoring, "
         "operational wisdom, and unwavering encouragement across all eight rotational weeks.\n"
     )
     md.append(
@@ -544,6 +605,14 @@ def build_senior_report():
         ("APPENDICES", "#appendices"),
         ("  APPENDIX A: Official Placement and Acceptance Letters", "#appendix-a-official-placement-and-acceptance-letters"),
         ("  APPENDIX B: Weekly Industrial Training Logbook Records", "#appendix-b-weekly-industrial-training-logbook-records"),
+        ("    B.1 Week 1 Daily Log Records: Bahagian Pengurusan dan Pembangunan Koleksi (27 – 31 July 2026)", "#b1-week-1-daily-log-records-bahagian-pengurusan-dan-pembangunan-koleksi-27--31-july-2026"),
+        ("    B.2 Week 2 Daily Log Records: Bahagian Teknologi Maklumat (3 – 7 August 2026)", "#b2-week-2-daily-log-records-bahagian-teknologi-maklumat-3--7-august-2026"),
+        ("    B.3 Week 3 Daily Log Records: Unit Sirkulasi & Rujukan (10 – 15 August 2026)", "#b3-week-3-daily-log-records-bahagian-perkhidmatan-perpustakaan-dan-maklumat---unit-sirkulasi--rujukan-10--15-august-2026"),
+        ("    B.4 Week 4 Daily Log Records: Bahagian Rangkaian Perpustakaan (18 – 22 August 2026)", "#b4-week-4-daily-log-records-bahagian-rangkaian-perpustakaan---mobilisasi-cawangan--outreach-18--22-august-2026"),
+        ("    B.5 Week 5 Daily Log Records: Unit Gerakan Literasi & Rujukan (26 – 30 August 2026)", "#b5-week-5-daily-log-records-bahagian-perkhidmatan-perpustakaan-dan-maklumat---unit-gerakan-literasi--rujukan-26--30-august-2026"),
+        ("    B.6 Week 6 Daily Log Records: Unit Promosi & Outreach Negeri (31 August – 5 September 2026)", "#b6-week-6-daily-log-records-unit-promosi--outreach-negeri---sambutan-hari-kebangsaan-peringkat-negeri--cawangan-31-august--5-september-2026"),
+        ("    B.7 Week 7 Daily Log Records: Projek Khas 360° Fotografi Lapangan (8 – 12 September 2026)", "#b7-week-7-daily-log-records-projek-khas---lawatan-maya-360-ppapp-perancangan--fotografi-lapangan-8--12-september-2026"),
+        ("    B.8 Week 8 Daily Log Records: Projek Khas Pengkodan & Pembentangan Akhir (15 – 18 September 2026)", "#b8-week-8-daily-log-records-projek-khas---fotografi-ibu-pejabat-pengkodan--pembentangan-akhir-15--18-september-2026"),
         ("  APPENDIX C: Sample MARC21 Bibliographic and Holdings Records in Koha ILS", "#appendix-c-sample-marc21-bibliographic-and-holdings-records-in-koha-ils"),
         ("  APPENDIX D: Photographic Documentation of Technical and Community Activities", "#appendix-d-photographic-documentation-of-technical-and-community-activities"),
         ("  APPENDIX E: Project Portfolio: PPAPP Branch Network 360-Degree Virtual Tour", "#appendix-e-project-portfolio-ppapp-branch-network-360-degree-virtual-tour")
@@ -580,12 +649,16 @@ def build_senior_report():
         ("Figure 4: Official Organizational Chart of PPAPP (Chaired by YB Dato' Dr. Mohamad bin Abdul Hamid)", "#figure-4-official-organizational-chart-of-ppapp-chaired-by-yb-dato-dr-mohamad-bin-abdul-hamid"),
         ("Figure 5: Koha ILS Bibliographic Cataloguing and Holdings Interface", "#figure-5-koha-ils-bibliographic-cataloguing-and-holdings-interface"),
         ("Figure 6: Official PPAPP Cataloguing Manual - Panduan untuk Mengkatalog Bahan (Buku)", "#figure-6-official-ppapp-cataloguing-manual---panduan-untuk-mengkatalog-bahan-buku"),
-        ("Figure 7: Internal PC Hardware Diagnostics and Power Supply Unit Replacement", "#figure-7-internal-pc-hardware-diagnostics-and-power-supply-unit-replacement"),
-        ("Figure 8: System Image Deployment at Circulation Counter Workstations", "#figure-8-system-image-deployment-at-circulation-counter-workstations"),
-        ("Figure 9: Koha ILS Self-Checkout Terminals and Patron Service Advisory Desk", "#figure-9-koha-ils-self-checkout-terminals-and-patron-service-advisory-desk"),
-        ("Figure 10: Reference Advisory and Local Heritage Research Services", "#figure-10-reference-advisory-and-local-heritage-research-services"),
-        ("Figure 11: School Reading Outreach and Storytelling Session at SK Macang Bubok", "#figure-11-school-reading-outreach-and-storytelling-session-at-sk-macang-bubok"),
-        ("Figure 12: 360-Degree Panoramic Photography Mapping Session for Virtual Tour", "#figure-12-360-degree-panoramic-photography-mapping-session-for-virtual-tour")
+        ("Figure 7: Physical End-Processing, Accession Stamping, and Spine Labeling in Technical Processing", "#figure-7-physical-end-processing-accession-stamping-and-spine-labeling-in-technical-processing"),
+        ("Figure 8: Internal PC Hardware Diagnostics and Power Supply Unit Replacement", "#figure-8-internal-pc-hardware-diagnostics-and-power-supply-unit-replacement"),
+        ("Figure 9: System Image Deployment at Circulation Counter Workstations", "#figure-9-system-image-deployment-at-circulation-counter-workstations"),
+        ("Figure 10: Koha ILS Self-Checkout Terminals and Patron Service Advisory Desk", "#figure-10-koha-ils-self-checkout-terminals-and-patron-service-advisory-desk"),
+        ("Figure 11: Collection Analysis, Shelf Reorganization, and Transit Delivery Logistics at Perpustakaan Cawangan Penanti (Rumah Buku)", "#figure-11-collection-analysis-shelf-reorganization-and-transit-delivery-logistics-at-perpustakaan-cawangan-penanti-rumah-buku"),
+        ("Figure 12: Reference Advisory and Local Heritage Research Services", "#figure-12-reference-advisory-and-local-heritage-research-services"),
+        ("Figure 13: School Reading Outreach and Storytelling Session at SK Macang Bubok", "#figure-13-school-reading-outreach-and-storytelling-session-at-sk-macang-bubok"),
+        ("Figure 14: PPAPP Public Literacy Promotion and Interactive Exhibition Booth at the State-Level National Day Celebrations, Padang Kota Lama", "#figure-14-ppapp-public-literacy-promotion-and-interactive-exhibition-booth-at-the-state-level-national-day-celebrations-padang-kota-lama"),
+        ("Figure 15: 360-Degree Panoramic Photography Mapping Session for Virtual Tour", "#figure-15-360-degree-panoramic-photography-mapping-session-for-virtual-tour"),
+        ("Figure 16: Interactive User Interface, Spatial Hotspot Node Architecture, and WebOPAC Access Integration of the PPAPP 360-Degree Virtual Tour", "#figure-16-interactive-user-interface-spatial-hotspot-node-architecture-and-webopac-access-integration-of-the-ppapp-360-degree-virtual-tour")
     ]
     for title, link in lof_items:
         md.append(f"- [{title.strip()}]({link})")
@@ -642,7 +715,7 @@ def build_senior_report():
         "Industrial training is a compulsory practical class where students are leaving classrooms to work in a real library so they can be "
         "learning actual working skills for eight weeks. All university students are taking this practical course. Under the course code IML310 "
         "called Library Fieldworks, this subject is carrying four credit hours based on national guidelines from the Malaysian Qualifications "
-        "Agency (MQA, 2013) and the official faculty student guide (Universiti Teknologi MARA (UiTM), 2025) where each single credit is "
+        "Agency (MQA, 2013) and the official faculty student guide from Universiti Teknologi MARA (2025), where each single credit is "
         "requiring two full weeks of active learning.\n"
     )
     md.append(
@@ -833,9 +906,9 @@ def build_senior_report():
         "staff are assisting patrons in finding information during daily operating hours.\n"
     )
     md.append(
-        "To guarantee that visitors are receiving fast and courteous service, PPAPP is enforcing strict service benchmarks under its Quality Policy approved "
-        "on 30 January 2023. Fast service standards are delighting library patrons. These operational guidelines are guaranteeing that registering a new library "
-        "membership is taking only 10 minutes whilst borrowing books is taking only 3 minutes.\n"
+        "To guarantee that visitors are receiving fast and courteous service, PPAPP is enforcing strict service benchmarks under its official Quality Policy and Customer Charter "
+        "(Perbadanan Perpustakaan Awam Pulau Pinang, 2023) approved on 30 January 2023. Fast service standards are delighting library patrons. These operational guidelines "
+        "are guaranteeing that registering a new library membership is taking only 10 minutes whilst borrowing books is taking only 3 minutes.\n"
     )
 
     md.append("## 2.2 Organisational Structure\n")
@@ -900,11 +973,11 @@ def build_senior_report():
     md.append("### 2.3.5 Bahagian Rangkaian Perpustakaan\n")
     md.append(
         "To assist citizens who are living far from Seberang Jaya, Bahagian Rangkaian Perpustakaan is maintaining a regional network of branch libraries "
-        "across all five administrative districts of Penang. Transport vans are visiting regional centers every week, carrying fresh boxes of books from HQ "
-        "to regional branches so that patrons are finding new titles on the shelves on every visit. Besides permanent branch facilities like Penanti, Bertam, "
-        "and Pekan Bagan Ajam, this division is also dispatching mobile reading vehicles into rural villages and primary schools so children are borrowing "
-        "books with total ease. These vehicles are encompassing the large Mobile Library Bus and the agile MOBBY Van, which are carrying storybooks, "
-        "educational games and digital tablets for young learners.\n"
+        "across all five administrative districts of Penang. As reported in official administrative publications (Perbadanan Perpustakaan Awam Pulau Pinang, 2024), "
+        "transport vans are visiting regional centers every week, carrying fresh boxes of books from HQ to regional branches so that patrons are finding new titles "
+        "on the shelves on every visit. Besides permanent branch facilities like Penanti, Bertam, and Pekan Bagan Ajam, this division is also dispatching mobile "
+        "reading vehicles into rural villages and primary schools so children are borrowing books with total ease. These vehicles are encompassing the large "
+        "Mobile Library Bus and the agile MOBBY Van, which are carrying storybooks, educational games and digital tablets for young learners.\n"
     )
 
     md.append("## 2.4 Student’s Assigned Departments and Units\n")
@@ -937,7 +1010,7 @@ def build_senior_report():
     t4_rows = [
         ["Key Personnel", "Official Designation & Grade", "Supervisory & Mentoring Role"],
         ["Puan Norlina binti Ahmad", "Pengarah (Director), Gred S12", "Head of Host Organisation (PPAPP)"],
-        ["Puan Norma binti Abdullah @ Omar", "Pustakawan Kanan, Gred S9", "Overall Host Industry Supervisor and UiTM Liaison"],
+        ["Cik Norma binti Abdullah @ Omar", "Pustakawan Kanan, Gred S9", "Overall Host Industry Supervisor and UiTM Liaison"],
         ["Encik Syariful Nahar bin Mat Saad", "Penolong Pustakawan, Unit Perolehan Koleksi (BPPK)", "Mentor for Collection Acquisition & QA Inspection (Week 1)"],
         ["Puan Hasliza binti Abd Majid", "Pembantu Perpustakaan Kanan, Gred S3 (TBK2), Unit Pendokumentasian dan Teknikal (BPPK)", "Mentor for Bibliographic Cataloguing & Koha Processing (Week 1)"],
         ["Encik Parmeswaran A/L Balasubramaniam", "Pembantu Perpustakaan, Gred S1, Unit Pendokumentasian dan Teknikal", "Mentor for Physical End-Processing & Branch Logistics (Week 1)"],
@@ -989,7 +1062,7 @@ def build_senior_report():
     md.append("### 3.2.1 Week 1: Pentadbiran & Bahagian Pengurusan dan Pembangunan Koleksi (27 – 31 July 2026)\n")
     md.append(
         "On Monday, 27 July 2026, I was reporting for duty at PPAPP Headquarters in Seberang Jaya at 8.30 in the morning and was registering my arrival "
-        "using the TimeTec HR phone application. Good punctuality was important. At 9.00 AM, my supervisor Puan Norma binti Abdullah @ Omar was welcoming me warmly and "
+        "using the TimeTec HR phone application. Good punctuality was important. At 9.00 AM, my supervisor Cik Norma binti Abdullah @ Omar was welcoming me warmly and "
         "giving me a thorough orientation tour around the main library halls. At 10.00 AM, I was reporting to Bahagian Pengurusan dan Pembangunan Koleksi to begin "
         "work inside Unit Perolehan Koleksi under the guidance of Encik Syariful Nahar bin Mat Saad, Puan Zira Mazlinna and Puan Faizah binti Che Don for inspecting "
         "incoming book shipments. A large consignment of 48 titles comprising roughly 1,300 book copies was arriving from suppliers on heavy three-tier trolleys. "
@@ -1007,11 +1080,13 @@ def build_senior_report():
     )
     md.append(
         "From Wednesday, 29 July 2026 to Thursday, 30 July 2026, I was transitioning to Unit Pendokumentasian dan Teknikal under Senior Library Assistant "
-        "Puan Hasliza binti Abd Majid for learning cataloguing inside the Koha library system. With the official internal manual called Panduan untuk Mengkatalog Bahan (Buku), "
-        "I was doing copy and original cataloguing for new books, including titles like 101 Tentang Bangsa Melayu by Izzuddin Al Jitrawiy with Dewey Decimal Classification "
-        "number 305.89240409. I was typing author names in MARC21 tag 100, exact book titles in tag 245, publisher details in tag 264, pagination in tag 300, Dewey "
-        "numbers in tag 082 and Sears subject headings in tag 650. Book cataloguing required deep concentration. I was also generating barcode numbers in tag 952 and recording "
-        "branch allocation codes for Butterworth, Kepala Batas and George Town. Data precision was essential.\n"
+        "Puan Hasliza binti Abd Majid for learning cataloguing inside the Koha library system. Under Resource Description and Access guidelines "
+        "(American Library Association, 2013) alongside the official internal manual called Panduan untuk Mengkatalog Bahan (Buku), I was doing copy and "
+        "original cataloguing for new books, including titles like 101 Tentang Bangsa Melayu by Izzuddin Al Jitrawiy. In accordance with MARC 21 formatting "
+        "standards (Library of Congress, 2020), I was typing author names in tag 100, exact book titles in tag 245, publisher details in tag 264 and pagination "
+        "in tag 300. Book cataloguing required deep concentration. Furthermore, I was assigning call numbers from the twenty-third edition of the Dewey Decimal "
+        "Classification (Dewey, 2011) in tag 082 and selecting topical terms from the Sears List of Subject Headings (Sears, 2018) in tag 650, before generating "
+        "barcode numbers in tag 952 and recording branch allocation codes for Butterworth, Kepala Batas and George Town. Data precision was essential.\n"
     )
     md.append("![Figure 5: Koha ILS Bibliographic Cataloguing and Holdings Interface](../media/report-figures/holdings-barcode-preparation.jpg)\n")
     md.append("*Figure 5: Koha ILS Bibliographic Cataloguing and Holdings Interface*\n")
@@ -1026,6 +1101,8 @@ def build_senior_report():
     )
     md.append("![Figure 6: Official PPAPP Cataloguing Manual - Panduan untuk Mengkatalog Bahan (Buku)](../media/report-figures/ppapp-panduan-mengkatalog-manual.jpg)\n")
     md.append("*Figure 6: Official PPAPP Cataloguing Manual - Panduan untuk Mengkatalog Bahan (Buku)*\n")
+    md.append("![Figure 7: Physical End-Processing, Accession Stamping, and Spine Labeling in Technical Processing](../media/report-figures/physical-end-processing-stamping.jpg)\n")
+    md.append("*Figure 7: Physical End-Processing, Accession Stamping, and Spine Labeling in Technical Processing*\n")
     md.append("#### What I Have Learned from This Activity\n")
     md.append(
         "Through inspecting incoming book consignments and typing MARC21 tags into the Koha system, I was learning that careful cataloguing is keeping the entire "
@@ -1055,13 +1132,13 @@ def build_senior_report():
         "Cat6 UTP cables, stripping outer plastic sheaths, arranging internal twisted copper wires according to the T568B color wiring code and crimping RJ45 modular jacks "
         "with ratcheting tools. Furthermore, we were verifying pin-to-pin signal continuity using a Fluke cable tester and mapping wall ports onto central patch panels. "
         "Such structured cabling prevented signal losses. On Friday, 7 August 2026, I was concluding Week 2 alongside Encik Muhammad Amir Hafizi and Encik Zairul Iftarsani "
-        "by testing and deploying refurbished workstations at frontline circulation counters on Level 1. Together with supervisor Puan Norma, we were verifying "
+        "by testing and deploying refurbished workstations at frontline circulation counters on Level 1. Together with supervisor Cik Norma, we were verifying "
         "local network response times, barcode scanner inputs and Koha client connectivity. Public counter systems operated flawlessly.\n"
     )
-    md.append("![Figure 7: Internal PC Hardware Diagnostics and Power Supply Unit Replacement](../media/report-figures/pc-hardware-maintenance-psu.jpg)\n")
-    md.append("*Figure 7: Internal PC Hardware Diagnostics and Power Supply Unit Replacement*\n")
-    md.append("![Figure 8: System Image Deployment at Circulation Counter Workstations](../media/report-figures/system-backup-counter-audit.jpg)\n")
-    md.append("*Figure 8: System Image Deployment at Circulation Counter Workstations*\n")
+    md.append("![Figure 8: Internal PC Hardware Diagnostics and Power Supply Unit Replacement](../media/report-figures/pc-hardware-maintenance-psu.jpg)\n")
+    md.append("*Figure 8: Internal PC Hardware Diagnostics and Power Supply Unit Replacement*\n")
+    md.append("![Figure 9: System Image Deployment at Circulation Counter Workstations](../media/report-figures/system-backup-counter-audit.jpg)\n")
+    md.append("*Figure 9: System Image Deployment at Circulation Counter Workstations*\n")
     md.append("#### What I Have Learned from This Activity\n")
     md.append(
         "Through blowing out dust from computer motherboards and crimping Cat6 network cables, I was discovering that stable computer networks are forming the physical "
@@ -1080,8 +1157,8 @@ def build_senior_report():
         "across open reading halls. Under the guidance of Cik Ummil Khairiah, I was conducting intensive shelf-reading across four large double-sided book racks in "
         "Dewey Decimal Classification Class 600 for Applied Sciences. I was checking call numbers from 600 to 690, straightening metal bookends, relocating misplaced books "
         "and repairing worn spine labels so that items are neat before visitors return on Tuesday. In addition, we were using this quiet closed-day period for practicing "
-        "borrower checkout routines inside the Koha circulation module, searching patron records by identity card numbers and testing barcode scanners. "
-        "Practical simulations built strong confidence.\n"
+        "borrower checkout routines inside the Koha circulation module according to operational workflows documented by the Koha Community (2024), searching "
+        "patron records by identity card numbers and testing barcode scanners. Practical simulations built strong confidence.\n"
     )
     md.append(
         "On Tuesday, 11 August 2026, when the library was reopening to the public, I was taking up frontline customer service duties at the main borrowing desk on Level 1 "
@@ -1095,8 +1172,8 @@ def build_senior_report():
         "On Saturday, 15 August 2026, I was completing a full weekend duty shift inside the Children Division alongside Puan Atikah and Cik Ummil Khairiah, managing heavy family "
         "crowds and guiding young readers during interactive library storytelling. Weekend shifts were delightful.\n"
     )
-    md.append("![Figure 9: Koha ILS Self-Checkout Terminals and Patron Service Advisory Desk](../media/report-figures/koha-self-checkout-kiosk.jpg)\n")
-    md.append("*Figure 9: Koha ILS Self-Checkout Terminals and Patron Service Advisory Desk*\n")
+    md.append("![Figure 10: Koha ILS Self-Checkout Terminals and Patron Service Advisory Desk](../media/report-figures/koha-self-checkout-kiosk.jpg)\n")
+    md.append("*Figure 10: Koha ILS Self-Checkout Terminals and Patron Service Advisory Desk*\n")
     md.append("#### What I Have Learned from This Activity\n")
     md.append(
         "Through conducting systematic shelf-reading during Monday closed-door maintenance and serving daily counter visitors, I was learning that orderly "
@@ -1116,6 +1193,8 @@ def build_senior_report():
         "which was closed for official staff matters. At Penanti village library, we were conducting a community gotong-royong cleaning session, clearing sediment from perimeter "
         "drainage trenches, raking dry leaves across front grounds, testing four public internet workstations and guiding local pupils to study desks. Rural library services were essential.\n"
     )
+    md.append("![Figure 11: Collection Analysis, Shelf Reorganization, and Transit Delivery Logistics at Perpustakaan Cawangan Penanti (Rumah Buku)](../media/report-figures/branch-deployment-rumah-buku.jpg)\n")
+    md.append("*Figure 11: Collection Analysis, Shelf Reorganization, and Transit Delivery Logistics at Perpustakaan Cawangan Penanti (Rumah Buku)*\n")
     md.append(
         "On Wednesday morning, 19 August 2026, from 9.00 AM to 1.00 PM, Rizq, Alif and I were participating in an energetic school outreach programme at SK Macang Bubok alongside "
         "school coordinator Puan Roshita binti Ibrahim. Together, our intern group was organizing an encyclopedia Info Hunt game, conducting interactive storytelling and registering "
@@ -1142,7 +1221,7 @@ def build_senior_report():
     md.append("### 3.2.5 Week 5: Bahagian Perkhidmatan Perpustakaan dan Maklumat - Unit Gerakan Literasi (26 – 30 August 2026)\n")
     md.append(
         "In Week 5, I was rotating to Unit Gerakan Literasi (UGL) under the supervision of Assistant Librarian Puan Nuraisyah Hajjar binti Ismail (Puan Aisyah) "
-        "and Puan Norma. Community reading programs were deeply rewarding. On Wednesday, 26 August 2026, we were welcoming a special education school delegation "
+        "and Cik Norma. Community reading programs were deeply rewarding. On Wednesday, 26 August 2026, we were welcoming a special education school delegation "
         "from PPKI SK Bandar Baru Perda. I was guiding special children through our multi-sensory room, showing them colorful tactile books, textured puzzle mats "
         "and wooden animal games for encouraging sensory learning. Sensory learning brought great joy.\n"
     )
@@ -1150,13 +1229,15 @@ def build_senior_report():
         "On Thursday, 27 August 2026, working with Puan Aisyah, I was exploring generative AI prompts through Google Gemini to create patriotic photo booth props, "
         "character speech bubbles and Merdeka quiz cards for children. On Friday, 28 August 2026, our team was co-organizing Majlis Malaysia #QuranHour in the Main Auditorium "
         "at PPAPP Headquarters, arranging seats, handling audio microphones and coordinating registration for over 150 community participants. On Saturday, 29 August 2026, "
-        "I was joining Promotional Officer Puan Noor Hidayah binti Yusoff and Puan Norma at the Karnival Ambang Merdeka Sahabat MADANI held at UiTM Cawangan Pulau Pinang Kampus "
+        "I was joining Promotional Officer Puan Noor Hidayah binti Yusoff and Cik Norma at the Karnival Ambang Merdeka Sahabat MADANI held at UiTM Cawangan Pulau Pinang Kampus "
         "Permatang Pauh, managing promotional reading booths, handing out bookmarks and conducting membership drives. On Sunday, 30 August 2026, I was completing children's "
         "library and circulation counter duties with Cik Ummil Khairiah, pasting call number labels on new picture books and assisting visiting families. "
         "Community outreach was creating strong connections. Inclusive activities enriched public literacy.\n"
     )
-    md.append("![Figure 10: Reference Advisory and Local Heritage Research Services](../media/report-figures/reference-services-showcase.jpg)\n")
-    md.append("*Figure 10: Reference Advisory and Local Heritage Research Services*\n")
+    md.append("![Figure 12: Reference Advisory and Local Heritage Research Services](../media/report-figures/reference-services-showcase.jpg)\n")
+    md.append("*Figure 12: Reference Advisory and Local Heritage Research Services*\n")
+    md.append("![Figure 13: School Reading Outreach and Storytelling Session at SK Macang Bubok](../media/report-figures/school-outreach-sk-macang-bubok.jpg)\n")
+    md.append("*Figure 13: School Reading Outreach and Storytelling Session at SK Macang Bubok*\n")
     md.append("#### What I Have Learned from This Activity\n")
     md.append(
         "Through guiding special-needs pupils from PPKI SK Bandar Baru Perda and creating inclusive learning materials, I was understanding that public libraries "
@@ -1185,8 +1266,8 @@ def build_senior_report():
         "during the morning, whilst managing the main service counter in the afternoon to answer patron telephone inquiries and process book renewals in Koha until our "
         "6.00 PM clock-out. Attentive branch services supported local readers. Thoughtful service inspired strong civic pride.\n"
     )
-    md.append("![Figure 11: School Reading Outreach and Storytelling Session at SK Macang Bubok](../media/report-figures/school-outreach-sk-macang-bubok.jpg)\n")
-    md.append("*Figure 11: School Reading Outreach and Storytelling Session at SK Macang Bubok*\n")
+    md.append("![Figure 14: PPAPP Public Literacy Promotion and Interactive Exhibition Booth at the State-Level National Day Celebrations, Padang Kota Lama](../media/report-figures/merdeka-outreach-exhibition.jpg)\n")
+    md.append("*Figure 14: PPAPP Public Literacy Promotion and Interactive Exhibition Booth at the State-Level National Day Celebrations, Padang Kota Lama*\n")
     md.append("#### What I Have Learned from This Activity\n")
     md.append(
         "Through participating in the Penang State National Day Parade at Padang Kota Lama and serving at busy urban branches, I was realizing that state libraries "
@@ -1199,9 +1280,9 @@ def build_senior_report():
     # 3.2.7 Week 7
     md.append("### 3.2.7 Week 7: Projek Khas - Lawatan Maya 360° PPAPP: Perancangan & Fotografi Lapangan (8 – 12 September 2026)\n")
     md.append(
-        "In Week 7, as appointed Project Leader under the direct supervision of Puan Norma binti Abdullah @ Omar, I was leading our intern team with colleagues "
+        "In Week 7, as appointed Project Leader under the direct supervision of Cik Norma binti Abdullah @ Omar, I was leading our intern team with colleagues "
         "Rizq Syahmi bin Muhammad Fuad and Muhammad Aliff bin Md Khairani in developing the PPAPP 360-Degree Virtual Tour Web Application. Interactive digital mapping "
-        "was expanding library accessibility. On Tuesday, 8 September 2026, we were meeting Puan Norma at headquarters to propose and finalize our project scope, "
+        "was expanding library accessibility. On Tuesday, 8 September 2026, we were meeting Cik Norma at headquarters to propose and finalize our project scope, "
         "establishing spatial node mapping blueprints and calibrating an Insta360 panoramic camera mounted on a heavy leveling tripod. Nodal planning was very important.\n"
     )
     md.append(
@@ -1215,8 +1296,8 @@ def build_senior_report():
         "and Lincoln Corner reading rooms, followed by programming our application code until 6.01 PM. Photography required patience and precision. "
         "Branch panoramas were stunning.\n"
     )
-    md.append("![Figure 12: 360-Degree Panoramic Photography Mapping Session for Virtual Tour](../media/report-figures/virtual-tour-360-mapping-session.jpg)\n")
-    md.append("*Figure 12: 360-Degree Panoramic Photography Mapping Session for Virtual Tour*\n")
+    md.append("![Figure 15: 360-Degree Panoramic Photography Mapping Session for Virtual Tour](../media/report-figures/virtual-tour-360-mapping-session.jpg)\n")
+    md.append("*Figure 15: 360-Degree Panoramic Photography Mapping Session for Virtual Tour*\n")
     md.append("#### What I Have Learned from This Activity\n")
     md.append(
         "Through leading spatial node mapping and operating the 360-degree panoramic camera across five regional branches alongside Rizq and Alif, I was learning "
@@ -1240,13 +1321,15 @@ def build_senior_report():
     md.append(
         "On Thursday, 17 September 2026, reporting at 8.55 AM following the holiday, we were testing our 360-degree virtual tour across desktop, tablet and smartphone "
         "browsers to guarantee smooth loading. Next, we were compiling a technical maintenance manual, before conducting a pre-presentation rehearsal before supervisor "
-        "Puan Norma in the meeting room, practicing live demonstrations until 6.00 PM. On Friday, 18 September 2026, I was completing my final day of industrial training "
-        "inside Bahagian Teknologi Maklumat. Because supervisor Puan Norma was away on other official commitments, our virtual tour team was delivering our official "
+        "Cik Norma in the meeting room, practicing live demonstrations until 6.00 PM. On Friday, 18 September 2026, I was completing my final day of industrial training "
+        "inside Bahagian Teknologi Maklumat. Because supervisor Cik Norma was away on other official commitments, our virtual tour team was delivering our official "
         "Final Project Presentation at 10.30 AM before an evaluation panel comprising Assistant IT Officer Encik Hairul Fikri bin Omar, Penolong Pustakawan Encik Syariful "
         "Nahar bin Mat Saad and BTM IT officers. The panel was commending our work warmly. Furthermore, we were formally handing over the GitHub repository, source code "
         "and project files on a flash drive, concluding eight weeks of fieldworks before our 6.08 PM exit clearance. My eight weeks of training finished on a high note. "
         "The final oral presentation concluded with great success.\n"
     )
+    md.append("![Figure 16: Interactive User Interface, Spatial Hotspot Node Architecture, and WebOPAC Access Integration of the PPAPP 360-Degree Virtual Tour](../media/report-figures/ppapp_virtual_tour_card.png)\n")
+    md.append("*Figure 16: Interactive User Interface, Spatial Hotspot Node Architecture, and WebOPAC Access Integration of the PPAPP 360-Degree Virtual Tour*\n")
     md.append("#### What I Have Learned from This Activity\n")
     md.append(
         "Through assembling the equirectangular panoramas and demonstrating the completed web application before senior evaluators, I was realizing that modern digital "
@@ -1389,12 +1472,12 @@ def build_senior_report():
         "parents and senior citizens who are looking for recreational storybooks or calm study corners.\n"
     )
     md.append(
-        "In technical processing, the contrast between the Library of Congress Classification and the Dewey Decimal Classification shapes how patrons discover "
-        "items on the physical shelves. Academic libraries rely on granular alphanumeric call numbers to separate narrow research disciplines like physical "
-        "chemistry from organic chemistry, whereas public libraries apply three-digit Dewey numbers that allow school pupils and general readers to browse broad "
-        "subject shelves with total ease. Decimal numbers are simpler for young children. Furthermore, while academic collection development purchases expensive "
-        "scholarly database subscriptions, public library acquisitions balance popular fiction across Malay, English, Chinese and Tamil language quotas alongside "
-        "community reference materials.\n"
+        "In technical processing, the contrast between the Library of Congress Classification and the Dewey Decimal Classification is shaping how patrons discover "
+        "items on the physical shelves. Academic libraries are relying on granular alphanumeric call numbers to separate narrow research disciplines like physical "
+        "chemistry from organic chemistry, whereas public libraries are applying three-digit Dewey numbers that allow school pupils and general readers to browse broad "
+        "subject shelves with total ease. Decimal numbers are simpler for young children. Furthermore, while academic library patrons are seeking peer-reviewed "
+        "scholarly journals for specialized research projects (Tenopir et al., 2019), public library acquisitions are balancing popular fiction across Malay, English, "
+        "Chinese and Tamil language quotas alongside community reference materials.\n"
     )
 
     md.append("## 4.3 Successful Projects, Accomplishments and Challenges Overcome\n")
@@ -1541,7 +1624,7 @@ def build_senior_report():
         "with creative digital media to promote library spaces dynamically.\n"
     )
     md.append(
-        "I am expressing my sincere gratitude to Puan Norlina binti Ahmad, Puan Norma binti Abdullah @ Omar, my industry supervisors and the faculty lecturers "
+        "I am expressing my sincere gratitude to Puan Norlina binti Ahmad, Cik Norma binti Abdullah @ Omar, my industry supervisors and the faculty lecturers "
         "at Universiti Teknologi MARA for their continuous guidance and encouragement throughout this internship. Supportive mentors are inspiring future "
         "library leaders. The practical knowledge, technical competencies and administrative insights gained during this industrial training will be strengthening "
         "my ongoing contributions to library and information services for many years to come.\n"
@@ -1553,18 +1636,18 @@ def build_senior_report():
     # =========================================================================
     md.append("# REFERENCES\n")
     ref_entries = [
-        "American Library Association. (2013). *RDA: Resource description and access*. American Library Association.",
-        "Dewey, M. (2011). *Dewey decimal classification and relative index* (23rd ed.). OCLC Online Computer Library Center.",
+        "American Library Association. (2013). *RDA: Resource description and access*. American Library Association. https://www.rdatoolkit.org/",
+        "Dewey, M. (2011). *Dewey decimal classification and relative index* (23rd ed.). OCLC Online Computer Library Center. https://www.oclc.org/en/dewey.html",
         "Koha Community. (2024). *Koha 24.05 manual*. Koha Community. https://koha-community.org/documentation/",
-        "Library of Congress. (2020). *MARC 21 format for bibliographic data*. Library of Congress Network Development and MARC Standards Office.",
-        "Malaysian Qualifications Agency. (2013). *Programme standards: Information studies*. Malaysian Qualifications Agency.",
+        "Library of Congress. (2020). *MARC 21 format for bibliographic data*. Library of Congress Network Development and MARC Standards Office. https://www.loc.gov/marc/bibliographic/",
+        "Malaysian Qualifications Agency. (2013). *Programme standards: Information studies*. Malaysian Qualifications Agency. https://www.mqa.gov.my",
         "Penang Heritage Trust. (2020). *Colonial architecture and municipal landmarks of George Town: The Penang Town Hall and Farquhar Street civic precinct*. Penang Heritage Trust. https://pht.org.my",
-        "Perbadanan Perpustakaan Awam Pulau Pinang. (2023). *Dasar kualiti, objektif kualiti dan piagam pelanggan*. PPAPP.",
-        "Perbadanan Perpustakaan Awam Pulau Pinang. (2024). *Laporan tahunan 2023: Memperkasa budaya membaca negeri Pulau Pinang*. PPAPP.",
-        "Sears, M. E. (2018). *Sears list of subject headings* (22nd ed.). Grey House Publishing.",
-        "Sinnasamy, J., & Edzan, N. N. (2015). Industrial training and its role in preparing library science undergraduates for the job market. *Malaysian Journal of Library & Information Science*, 20(3), 15–28.",
-        "Tenopir, C., Christian, L., & Kaufman, J. (2015). Seeking, reading, and use of scholarly articles: An international study of perceptions and behavior of researchers. *Aslib Journal of Information Management*, 67(6), 642–666. https://doi.org/10.1108/AJIM-05-2015-0081",
-        "Universiti Teknologi MARA. (2025). *Student guide for IML310: Library fieldworks (Diploma in Library Informatics)*. College of Computing, Informatics and Mathematics, UiTM Cawangan Kedah."
+        "Perbadanan Perpustakaan Awam Pulau Pinang. (2023). *Dasar kualiti, objektif kualiti dan piagam pelanggan*. Perbadanan Perpustakaan Awam Pulau Pinang. https://www.penanglib.gov.my",
+        "Perbadanan Perpustakaan Awam Pulau Pinang. (2024). *Laporan tahunan 2023: Memperkasa budaya membaca negeri Pulau Pinang*. Perbadanan Perpustakaan Awam Pulau Pinang. https://www.penanglib.gov.my",
+        "Sears, M. E. (2018). *Sears list of subject headings* (22nd ed.). Grey House Publishing. https://www.hwwilsoninprint.com/sears.php",
+        "Sinnasamy, J., & Edzan, N. N. (2015). Industrial training for library and information science students: Malaysian experience. *Proceedings of the 16th Congress of Southeast Asian Librarians (CONSAL XVI)*. http://eprints.um.edu.my/14074/",
+        "Tenopir, C., Christian, L., & Kaufman, J. (2019). Seeking, reading, and use of scholarly articles: An international study of perceptions and behavior of researchers. *Publications*, 7(1), Article 18. https://doi.org/10.3390/publications7010018",
+        "Universiti Teknologi MARA. (2025). *Student guide for IML310: Library fieldworks (Diploma in Library Informatics)*. College of Computing, Informatics and Mathematics, Universiti Teknologi MARA Cawangan Kedah. https://kedah.uitm.edu.my"
     ]
     for r in sorted(ref_entries, key=lambda s: s.lower()):
         md.append(f"- {r}")
@@ -1595,14 +1678,14 @@ def build_senior_report():
     )
     t_b1_rows = [
         ["Week & Dates", "Days & Hours", "Assigned Division / Unit & Operational Tasks", "Supervising Officer & Endorsement Status"],
-        ["Week 1<br>(27 – 31 July 2026)", "5 Days<br>(40.0 Hours)", "Unit Pendokumentasian & Teknikal (BPPK): Copy cataloguing in Koha ILS (MARC21/RDA), DDC 23rd edition classification, physical end-processing (stamping, 2.5 cm labeling, RFID strips), packing transit crates for regional branches.", "Puan Hasliza binti Abd Majid & Puan Norma Binti Abdullah @ Omar<br>[Verified & Endorsed]"],
+        ["Week 1<br>(27 – 31 July 2026)", "5 Days<br>(40.0 Hours)", "Unit Pendokumentasian & Teknikal (BPPK): Copy cataloguing in Koha ILS (MARC21/RDA), DDC 23rd edition classification, physical end-processing (stamping, 2.5 cm labeling, RFID strips), packing transit crates for regional branches.", "Puan Hasliza binti Abd Majid & Cik Norma Binti Abdullah @ Omar<br>[Verified & Endorsed]"],
         ["Week 2<br>(3 – 7 Aug 2026)", "5 Days<br>(40.0 Hours)", "Bahagian Teknologi Maklumat (BTM): Workstation hardware diagnostics, 8GB DDR4 RAM and PSU upgrades, RJ45 network cabling, Acronis system backup.", "Encik Hairul Fikri Bin Omar (Penolong Pegawai TM FA5)<br>[Verified & Endorsed]"],
-        ["Week 3<br>(10 – 15 Aug 2026)", "6 Days<br>(48.0 Hours)", "Unit Sirkulasi (BPPM): Frontline counter loans/returns within 3-minute KPI, new member registration, drive-through drop box clearing, overdue fine receipting, WebOPAC assistance, weekend children literacy event.", "Cik Ummil Khairiah binti Azhar & Puan Norma Binti Abdullah @ Omar<br>[Verified & Endorsed]"],
-        ["Week 4<br>(18 – 22 Aug 2026)", "5 Days<br>(40.0 Hours)", "Bahagian Rangkaian Perpustakaan: Regional branch deployment (Penanti, AEON Alma, PDTG, Bagan Ajam, Bertam) & Outreach at SK Macang Bubok", "Puan Norma Binti Abdullah @ Omar & Puan Manja binti Awang<br>[Verified & Endorsed]"],
-        ["Week 5<br>(26 – 30 Aug 2026)", "5 Days<br>(40.0 Hours)", "Bahagian Perkhidmatan Perpustakaan (HQ & Rujukan): Multi-sensory room equipment support, mobile library loans, Level 2 Reference Desk inquiries, assisting academic researchers, copyright compliance, stack shelf-reading.", "Puan Nuraisyah Hajjar binti Ismail & Puan Norma Binti Abdullah @ Omar<br>[Verified & Endorsed]"],
-        ["Week 6<br>(31 Aug – 5 Sep 2026)", "5 Days<br>(40.0 Hours)", "Program Galakan Membaca & Hari Kebangsaan: 69th Merdeka reading exhibition setup, children colouring contest, Merdeka history quizzes, SK Permatang Pasir storytelling, SK Macang Bubok reading carnival.", "Puan Norma Binti Abdullah @ Omar (Ketua Bahagian)<br>[Verified & Endorsed]"],
-        ["Week 7<br>(8 – 12 Sep 2026)", "5 Days<br>(40.0 Hours)", "Bahagian Rangkaian & BTM (Projek Khas): 360-degree virtual tour spatial planning, Insta360 camera tripod setup, capturing 360° panoramas across HQ and regional branches.", "Encik Hairul Fikri Bin Omar & Puan Norma Binti Abdullah @ Omar<br>[Verified & Endorsed]"],
-        ["Week 8<br>(15 – 18 Sep 2026)", "4 Days<br>(32.0 Hours)", "Bahagian Rangkaian & BTM (Projek Khas): Virtual tour image stitching, node hotspot interconnectivity, WebOPAC integration, formal oral presentation to Director and divisional heads, training handover.", "Puan Norlina Binti Ahmad (Pengarah) & Puan Norma Binti Abdullah @ Omar<br>[Verified & Endorsed]"]
+        ["Week 3<br>(10 – 15 Aug 2026)", "6 Days<br>(48.0 Hours)", "Unit Sirkulasi (BPPM): Frontline counter loans/returns within 3-minute KPI, new member registration, drive-through drop box clearing, overdue fine receipting, WebOPAC assistance, weekend children literacy event.", "Cik Ummil Khairiah binti Azhar & Cik Norma Binti Abdullah @ Omar<br>[Verified & Endorsed]"],
+        ["Week 4<br>(18 – 22 Aug 2026)", "5 Days<br>(40.0 Hours)", "Bahagian Rangkaian Perpustakaan: Regional branch deployment (Penanti, AEON Alma, PDTG, Bagan Ajam, Bertam) & Outreach at SK Macang Bubok", "Cik Norma Binti Abdullah @ Omar & Puan Manja binti Awang<br>[Verified & Endorsed]"],
+        ["Week 5<br>(26 – 30 Aug 2026)", "5 Days<br>(40.0 Hours)", "Bahagian Perkhidmatan Perpustakaan (HQ & Rujukan): Multi-sensory room equipment support, mobile library loans, Level 2 Reference Desk inquiries, assisting academic researchers, copyright compliance, stack shelf-reading.", "Puan Nuraisyah Hajjar binti Ismail & Cik Norma Binti Abdullah @ Omar<br>[Verified & Endorsed]"],
+        ["Week 6<br>(31 Aug – 5 Sep 2026)", "5 Days<br>(40.0 Hours)", "Program Galakan Membaca & Hari Kebangsaan: 69th Merdeka reading exhibition setup, children colouring contest, Merdeka history quizzes, SK Permatang Pasir storytelling, SK Macang Bubok reading carnival.", "Cik Norma Binti Abdullah @ Omar (Ketua Bahagian)<br>[Verified & Endorsed]"],
+        ["Week 7<br>(8 – 12 Sep 2026)", "5 Days<br>(40.0 Hours)", "Bahagian Rangkaian & BTM (Projek Khas): 360-degree virtual tour spatial planning, Insta360 camera tripod setup, capturing 360° panoramas across HQ and regional branches.", "Encik Hairul Fikri Bin Omar & Cik Norma Binti Abdullah @ Omar<br>[Verified & Endorsed]"],
+        ["Week 8<br>(15 – 18 Sep 2026)", "4 Days<br>(32.0 Hours)", "Bahagian Rangkaian & BTM (Projek Khas): Virtual tour image stitching, node hotspot interconnectivity, WebOPAC integration, formal oral presentation to Director and divisional heads, training handover.", "Puan Norlina Binti Ahmad (Pengarah) & Cik Norma Binti Abdullah @ Omar<br>[Verified & Endorsed]"]
     ]
     md.append("### Table B.1: Eight-Week Practical Training Logbook Summary & Verification Matrix\n")
     md.append(make_md_table(t_b1_rows) + "\n\n")
@@ -1626,7 +1709,8 @@ def build_senior_report():
         ["Sheet 15", "15 – 18 September 2026", "Projek Khas: Virtual tour stitching, hotspot node linking, final presentation to Director.", "`media/evidence/day-36/handwritten-logbook-day-36.jpg`"]
     ]
     md.append("### Table B.2: Inventory of Digitized Physical Logbook Facsimile Archive\n")
-    md.append(make_md_table(t_b2_rows) + "\n\n---\n")
+    md.append(make_md_table(t_b2_rows) + "\n\n---\n\n")
+    md.append(generate_full_appendix_b_logbooks())
 
     md.append("## APPENDIX C: Sample MARC21 Bibliographic and Holdings Records in Koha ILS\n")
     md.append(
@@ -1667,16 +1751,19 @@ def build_senior_report():
         "This appendix provides a structured photographic documentation of operational tasks, community engagements "
         "and technical milestones achieved during the eight-week industrial training at PPAPP.\n"
     )
-    md.append("![Reporting for Duty at PPAPP Headquarters](../media/report-figures/reporting-for-duty.jpg)\n*Plate D.1: Reporting for Duty at PPAPP Headquarters with Industrial Supervisor Puan Norma binti Abdullah @ Omar*\n\n")
+    md.append("![Reporting for Duty at PPAPP Headquarters](../media/report-figures/reporting-for-duty.jpg)\n*Plate D.1: Reporting for Duty at PPAPP Headquarters with Industrial Supervisor Cik Norma binti Abdullah @ Omar*\n\n")
     md.append("![Koha ILS Cataloguing Workspace](../media/report-figures/holdings-barcode-preparation.jpg)\n*Plate D.2: Bibliographic Metadata Entry and Holdings Generation in Koha ILS*\n\n")
     md.append("![Official PPAPP Cataloguing Manual](../media/report-figures/ppapp-panduan-mengkatalog-manual.jpg)\n*Plate D.3: Official PPAPP Cataloguing Manual - Panduan untuk Mengkatalog Bahan (Buku)*\n\n")
-    md.append("![PC Diagnostics and Dust Cleaning](../media/report-figures/pc-hardware-maintenance-psu.jpg)\n*Plate D.4: Internal PC Diagnostics, Dust Blow-Out and RAM Upgrades in the IT Room*\n\n")
-    md.append("![Circulation Counter Workstation Audit](../media/report-figures/system-backup-counter-audit.jpg)\n*Plate D.5: System Image Deployment and Network Diagnostics at Front Counter Terminals*\n\n")
-    md.append("![Frontline Borrowing Desk](../media/report-figures/koha-self-checkout-kiosk.jpg)\n*Plate D.6: Frontline Borrowing Counter and Self-Checkout Advisory at Seberang Jaya*\n\n")
-    md.append("![Regional Branch Operations](../media/report-figures/branch-deployment-rumah-buku.jpg)\n*Plate D.7: Collection Analysis and Transit Delivery Logistics at Penanti Branch Library*\n\n")
-    md.append("![Reference Advisory Desk](../media/report-figures/reference-services-showcase.jpg)\n*Plate D.8: Reference Advisory and State Heritage Local History Collection Consultation*\n\n")
-    md.append("![School Reading Outreach](../media/report-figures/school-outreach-sk-macang-bubok.jpg)\n*Plate D.9: Community Literacy Outreach and Storytelling Session at SK Macang Bubok*\n\n")
-    md.append("![360-Degree Panoramic Photography](../media/report-figures/virtual-tour-360-mapping-session.jpg)\n*Plate D.10: 360-Degree Panoramic Photographic Mapping for the Virtual Tour Project*\n\n---\n")
+    md.append("![Physical End-Processing and Accession Stamping](../media/report-figures/physical-end-processing-stamping.jpg)\n*Plate D.4: Physical End-Processing, Accession Stamping, and Spine Labeling in Technical Processing*\n\n")
+    md.append("![PC Diagnostics and Dust Cleaning](../media/report-figures/pc-hardware-maintenance-psu.jpg)\n*Plate D.5: Internal PC Diagnostics, Dust Blow-Out and RAM Upgrades in the IT Room*\n\n")
+    md.append("![Circulation Counter Workstation Audit](../media/report-figures/system-backup-counter-audit.jpg)\n*Plate D.6: System Image Deployment and Network Diagnostics at Front Counter Terminals*\n\n")
+    md.append("![Frontline Borrowing Desk](../media/report-figures/koha-self-checkout-kiosk.jpg)\n*Plate D.7: Frontline Borrowing Counter and Self-Checkout Advisory at Seberang Jaya*\n\n")
+    md.append("![Regional Branch Operations](../media/report-figures/branch-deployment-rumah-buku.jpg)\n*Plate D.8: Collection Analysis and Transit Delivery Logistics at Penanti Branch Library*\n\n")
+    md.append("![Reference Advisory Desk](../media/report-figures/reference-services-showcase.jpg)\n*Plate D.9: Reference Advisory and State Heritage Local History Collection Consultation*\n\n")
+    md.append("![School Reading Outreach](../media/report-figures/school-outreach-sk-macang-bubok.jpg)\n*Plate D.10: Community Literacy Outreach and Storytelling Session at SK Macang Bubok*\n\n")
+    md.append("![State-Level Merdeka Literacy Exhibition](../media/report-figures/merdeka-outreach-exhibition.jpg)\n*Plate D.11: PPAPP Public Literacy Promotion and Interactive Exhibition Booth at the State-Level National Day Celebrations, Padang Kota Lama*\n\n")
+    md.append("![360-Degree Panoramic Photography](../media/report-figures/virtual-tour-360-mapping-session.jpg)\n*Plate D.12: 360-Degree Panoramic Photographic Mapping for the Virtual Tour Project*\n\n")
+    md.append("![Virtual Tour Interface Card](../media/report-figures/ppapp_virtual_tour_card.png)\n*Plate D.13: Interactive User Interface and Spatial Node Navigation of the PPAPP 360-Degree Virtual Tour*\n\n---\n")
 
     md.append("## APPENDIX E: Project Portfolio: PPAPP Branch Network 360-Degree Virtual Tour\n")
     md.append(
@@ -1688,7 +1775,7 @@ def build_senior_report():
         ["Project Title", "PPAPP Branch Network 360-Degree Virtual Tour (Lawatan Maya 360° Rangkaian Perpustakaan PPAPP)"],
         ["Project Lead", "Muhamad Nasrul Bin Hussain (Senior Library Assistant / Intern)"],
         ["Executive Sponsor", "Puan Norlina binti Ahmad (Director, PPAPP)"],
-        ["Technical Mentors", "Encik Hairul Fikri bin Omar (Assistant IT Officer) & Puan Norma binti Abdullah @ Omar (Senior Librarian)"],
+        ["Technical Mentors", "Encik Hairul Fikri bin Omar (Assistant IT Officer) & Cik Norma binti Abdullah @ Omar (Senior Librarian)"],
         ["Camera Hardware", "Insta360 ONE X2 / X3 Panoramic Camera with 5.7K 360° dual-lens optical sensors"],
         ["Mounting & Calibration", "Carbon-fibre leveling tripod with counterweight ballast; height set to 155 cm (eye level)"],
         ["Exposure & Capture Mode", "High Dynamic Range (HDR) 3-bracket exposure; ISO 100; auto white balance with manual indoor calibration"],

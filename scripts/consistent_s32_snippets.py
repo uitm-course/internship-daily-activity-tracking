@@ -24,11 +24,13 @@ SECTION_321 = """    # 3.2.1 Week 1
     )
     md.append(
         "From Wednesday, 29 July 2026 to Thursday, 30 July 2026, I was transitioning to Unit Pendokumentasian dan Teknikal under Senior Library Assistant "
-        "Puan Hasliza binti Abd Majid for learning cataloguing inside the Koha library system. With the official internal manual called Panduan untuk Mengkatalog Bahan (Buku), "
-        "I was doing copy and original cataloguing for new books, including titles like 101 Tentang Bangsa Melayu by Izzuddin Al Jitrawiy with Dewey Decimal Classification "
-        "number 305.89240409. I was typing author names in MARC21 tag 100, exact book titles in tag 245, publisher details in tag 264, pagination in tag 300, Dewey "
-        "numbers in tag 082 and Sears subject headings in tag 650. Book cataloguing required deep concentration. I was also generating barcode numbers in tag 952 and recording "
-        "branch allocation codes for Butterworth, Kepala Batas and George Town. Data precision was essential.\\n"
+        "Puan Hasliza binti Abd Majid for learning cataloguing inside the Koha library system. Under Resource Description and Access guidelines "
+        "(American Library Association, 2013) alongside the official internal manual called Panduan untuk Mengkatalog Bahan (Buku), I was doing copy and "
+        "original cataloguing for new books, including titles like 101 Tentang Bangsa Melayu by Izzuddin Al Jitrawiy. In accordance with MARC 21 formatting "
+        "standards (Library of Congress, 2020), I was typing author names in tag 100, exact book titles in tag 245, publisher details in tag 264 and pagination "
+        "in tag 300. Book cataloguing required deep concentration. Furthermore, I was assigning call numbers from the twenty-third edition of the Dewey Decimal "
+        "Classification (Dewey, 2011) in tag 082 and selecting topical terms from the Sears List of Subject Headings (Sears, 2018) in tag 650, before generating "
+        "barcode numbers in tag 952 and recording branch allocation codes for Butterworth, Kepala Batas and George Town. Data precision was essential.\\n"
     )
     md.append("![Figure 5: Koha ILS Bibliographic Cataloguing and Holdings Interface](../media/report-figures/holdings-barcode-preparation.jpg)\\n")
     md.append("*Figure 5: Koha ILS Bibliographic Cataloguing and Holdings Interface*\\n")
@@ -43,6 +45,8 @@ SECTION_321 = """    # 3.2.1 Week 1
     )
     md.append("![Figure 6: Official PPAPP Cataloguing Manual - Panduan untuk Mengkatalog Bahan (Buku)](../media/report-figures/ppapp-panduan-mengkatalog-manual.jpg)\\n")
     md.append("*Figure 6: Official PPAPP Cataloguing Manual - Panduan untuk Mengkatalog Bahan (Buku)*\\n")
+    md.append("![Figure 7: Physical End-Processing, Accession Stamping, and Spine Labeling in Technical Processing](../media/report-figures/physical-end-processing-stamping.jpg)\\n")
+    md.append("*Figure 7: Physical End-Processing, Accession Stamping, and Spine Labeling in Technical Processing*\\n")
     md.append("#### What I Have Learned from This Activity\\n")
     md.append(
         "Through inspecting incoming book consignments and typing MARC21 tags into the Koha system, I was learning that careful cataloguing is keeping the entire "
@@ -75,10 +79,10 @@ SECTION_322 = """    # 3.2.2 Week 2
         "by testing and deploying refurbished workstations at frontline circulation counters on Level 1. Together with supervisor Puan Norma, we were verifying "
         "local network response times, barcode scanner inputs and Koha client connectivity. Public counter systems operated flawlessly.\\n"
     )
-    md.append("![Figure 7: Internal PC Hardware Diagnostics and Power Supply Unit Replacement](../media/report-figures/pc-hardware-maintenance-psu.jpg)\\n")
-    md.append("*Figure 7: Internal PC Hardware Diagnostics and Power Supply Unit Replacement*\\n")
-    md.append("![Figure 8: System Image Deployment at Circulation Counter Workstations](../media/report-figures/system-backup-counter-audit.jpg)\\n")
-    md.append("*Figure 8: System Image Deployment at Circulation Counter Workstations*\\n")
+    md.append("![Figure 8: Internal PC Hardware Diagnostics and Power Supply Unit Replacement](../media/report-figures/pc-hardware-maintenance-psu.jpg)\\n")
+    md.append("*Figure 8: Internal PC Hardware Diagnostics and Power Supply Unit Replacement*\\n")
+    md.append("![Figure 9: System Image Deployment at Circulation Counter Workstations](../media/report-figures/system-backup-counter-audit.jpg)\\n")
+    md.append("*Figure 9: System Image Deployment at Circulation Counter Workstations*\\n")
     md.append("#### What I Have Learned from This Activity\\n")
     md.append(
         "Through blowing out dust from computer motherboards and crimping Cat6 network cables, I was discovering that stable computer networks are forming the physical "
@@ -97,8 +101,8 @@ SECTION_323 = """    # 3.2.3 Week 3
         "across open reading halls. Under the guidance of Cik Ummil Khairiah, I was conducting intensive shelf-reading across four large double-sided book racks in "
         "Dewey Decimal Classification Class 600 for Applied Sciences. I was checking call numbers from 600 to 690, straightening metal bookends, relocating misplaced books "
         "and repairing worn spine labels so that items are neat before visitors return on Tuesday. In addition, we were using this quiet closed-day period for practicing "
-        "borrower checkout routines inside the Koha circulation module, searching patron records by identity card numbers and testing barcode scanners. "
-        "Practical simulations built strong confidence.\\n"
+        "borrower checkout routines inside the Koha circulation module according to operational workflows documented by the Koha Community (2024), searching "
+        "patron records by identity card numbers and testing barcode scanners. Practical simulations built strong confidence.\\n"
     )
     md.append(
         "On Tuesday, 11 August 2026, when the library was reopening to the public, I was taking up frontline customer service duties at the main borrowing desk on Level 1 "
@@ -112,8 +116,8 @@ SECTION_323 = """    # 3.2.3 Week 3
         "On Saturday, 15 August 2026, I was completing a full weekend duty shift inside the Children Division alongside Puan Atikah and Cik Ummil Khairiah, managing heavy family "
         "crowds and guiding young readers during interactive library storytelling. Weekend shifts were delightful.\\n"
     )
-    md.append("![Figure 9: Koha ILS Self-Checkout Terminals and Patron Service Advisory Desk](../media/report-figures/koha-self-checkout-kiosk.jpg)\\n")
-    md.append("*Figure 9: Koha ILS Self-Checkout Terminals and Patron Service Advisory Desk*\\n")
+    md.append("![Figure 10: Koha ILS Self-Checkout Terminals and Patron Service Advisory Desk](../media/report-figures/koha-self-checkout-kiosk.jpg)\\n")
+    md.append("*Figure 10: Koha ILS Self-Checkout Terminals and Patron Service Advisory Desk*\\n")
     md.append("#### What I Have Learned from This Activity\\n")
     md.append(
         "Through conducting systematic shelf-reading during Monday closed-door maintenance and serving daily counter visitors, I was learning that orderly "
@@ -133,6 +137,8 @@ SECTION_324 = """    # 3.2.4 Week 4
         "which was closed for official staff matters. At Penanti village library, we were conducting a community gotong-royong cleaning session, clearing sediment from perimeter "
         "drainage trenches, raking dry leaves across front grounds, testing four public internet workstations and guiding local pupils to study desks. Rural library services were essential.\\n"
     )
+    md.append("![Figure 11: Collection Analysis, Shelf Reorganization, and Transit Delivery Logistics at Perpustakaan Cawangan Penanti (Rumah Buku)](../media/report-figures/branch-deployment-rumah-buku.jpg)\\n")
+    md.append("*Figure 11: Collection Analysis, Shelf Reorganization, and Transit Delivery Logistics at Perpustakaan Cawangan Penanti (Rumah Buku)*\\n")
     md.append(
         "On Wednesday morning, 19 August 2026, from 9.00 AM to 1.00 PM, Rizq, Alif and I were participating in an energetic school outreach programme at SK Macang Bubok alongside "
         "school coordinator Puan Roshita binti Ibrahim. Together, our intern group was organizing an encyclopedia Info Hunt game, conducting interactive storytelling and registering "
@@ -172,8 +178,10 @@ SECTION_325 = """    # 3.2.5 Week 5
         "library and circulation counter duties with Cik Ummil Khairiah, pasting call number labels on new picture books and assisting visiting families. "
         "Community outreach was creating strong connections. Inclusive activities enriched public literacy.\\n"
     )
-    md.append("![Figure 10: Reference Advisory and Local Heritage Research Services](../media/report-figures/reference-services-showcase.jpg)\\n")
-    md.append("*Figure 10: Reference Advisory and Local Heritage Research Services*\\n")
+    md.append("![Figure 12: Reference Advisory and Local Heritage Research Services](../media/report-figures/reference-services-showcase.jpg)\\n")
+    md.append("*Figure 12: Reference Advisory and Local Heritage Research Services*\\n")
+    md.append("![Figure 13: School Reading Outreach and Storytelling Session at SK Macang Bubok](../media/report-figures/school-outreach-sk-macang-bubok.jpg)\\n")
+    md.append("*Figure 13: School Reading Outreach and Storytelling Session at SK Macang Bubok*\\n")
     md.append("#### What I Have Learned from This Activity\\n")
     md.append(
         "Through guiding special-needs pupils from PPKI SK Bandar Baru Perda and creating inclusive learning materials, I was understanding that public libraries "
@@ -202,8 +210,8 @@ SECTION_326 = """    # 3.2.6 Week 6
         "during the morning, whilst managing the main service counter in the afternoon to answer patron telephone inquiries and process book renewals in Koha until our "
         "6.00 PM clock-out. Attentive branch services supported local readers. Thoughtful service inspired strong civic pride.\\n"
     )
-    md.append("![Figure 11: School Reading Outreach and Storytelling Session at SK Macang Bubok](../media/report-figures/school-outreach-sk-macang-bubok.jpg)\\n")
-    md.append("*Figure 11: School Reading Outreach and Storytelling Session at SK Macang Bubok*\\n")
+    md.append("![Figure 14: PPAPP Public Literacy Promotion and Interactive Exhibition Booth at the State-Level National Day Celebrations, Padang Kota Lama](../media/report-figures/merdeka-outreach-exhibition.jpg)\\n")
+    md.append("*Figure 14: PPAPP Public Literacy Promotion and Interactive Exhibition Booth at the State-Level National Day Celebrations, Padang Kota Lama*\\n")
     md.append("#### What I Have Learned from This Activity\\n")
     md.append(
         "Through participating in the Penang State National Day Parade at Padang Kota Lama and serving at busy urban branches, I was realizing that state libraries "
@@ -232,8 +240,8 @@ SECTION_327 = """    # 3.2.7 Week 7
         "and Lincoln Corner reading rooms, followed by programming our application code until 6.01 PM. Photography required patience and precision. "
         "Branch panoramas were stunning.\\n"
     )
-    md.append("![Figure 12: 360-Degree Panoramic Photography Mapping Session for Virtual Tour](../media/report-figures/virtual-tour-360-mapping-session.jpg)\\n")
-    md.append("*Figure 12: 360-Degree Panoramic Photography Mapping Session for Virtual Tour*\\n")
+    md.append("![Figure 15: 360-Degree Panoramic Photography Mapping Session for Virtual Tour](../media/report-figures/virtual-tour-360-mapping-session.jpg)\\n")
+    md.append("*Figure 15: 360-Degree Panoramic Photography Mapping Session for Virtual Tour*\\n")
     md.append("#### What I Have Learned from This Activity\\n")
     md.append(
         "Through leading spatial node mapping and operating the 360-degree panoramic camera across five regional branches alongside Rizq and Alif, I was learning "
@@ -264,6 +272,8 @@ SECTION_328 = """    # 3.2.8 Week 8
         "and project files on a flash drive, concluding eight weeks of fieldworks before our 6.08 PM exit clearance. My eight weeks of training finished on a high note. "
         "The final oral presentation concluded with great success.\\n"
     )
+    md.append("![Figure 16: Interactive User Interface, Spatial Hotspot Node Architecture, and WebOPAC Access Integration of the PPAPP 360-Degree Virtual Tour](../media/report-figures/ppapp_virtual_tour_card.png)\\n")
+    md.append("*Figure 16: Interactive User Interface, Spatial Hotspot Node Architecture, and WebOPAC Access Integration of the PPAPP 360-Degree Virtual Tour*\\n")
     md.append("#### What I Have Learned from This Activity\\n")
     md.append(
         "Through assembling the equirectangular panoramas and demonstrating the completed web application before senior evaluators, I was realizing that modern digital "
