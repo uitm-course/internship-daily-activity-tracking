@@ -4340,7 +4340,10 @@
       "Penamaan",
       "PEMBANTU PUSTAKAWAN/ S1"
     ],
-    "ImagePath": "staff_images\\NUR HASLINDA BINTI KHAMIS_profile.png"
+    "ImagePath": "staff_images\\NUR HASLINDA BINTI KHAMIS_profile.png",
+    "Login User Name (email)": "linda@penanglib.gov.my",
+    "Organization Structure": "PPAPP @ Daerah Seberang Perai Tengah",
+    "Designation": "PEMBANTU PUSTAKAWAN/ S1"
   },
   "ATIKAH BINTI ISMAIL": {
     "RawText": [
@@ -4373,7 +4376,10 @@
       "Penamaan",
       "PEMBANTU PUSTAKAWAN/ S1"
     ],
-    "ImagePath": "staff_images\\ATIKAH BINTI ISMAIL_profile.png"
+    "ImagePath": "staff_images\\ATIKAH BINTI ISMAIL_profile.png",
+    "Login User Name (email)": "atikahismail@penanglib.gov.my",
+    "Organization Structure": "PPAPP @ Simpang Ampat",
+    "Designation": "PEMBANTU PUSTAKAWAN/ S1"
   },
   "NOR HANIZA BINTI ZULKIFLI": {
     "RawText": [
@@ -4406,7 +4412,10 @@
       "Penamaan",
       "PEMBANTU PUSTAKAWAN"
     ],
-    "ImagePath": "staff_images\\NOR HANIZA BINTI ZULKIFLI_profile.png"
+    "ImagePath": "staff_images\\NOR HANIZA BINTI ZULKIFLI_profile.png",
+    "Login User Name (email)": "niza@penanglib.gov.my",
+    "Organization Structure": "PPAPP @ Rumah Buku Seberang Jaya",
+    "Designation": "PEMBANTU PUSTAKAWAN"
   },
   "NORASHIKIN BINTI AHMAD SOID": {
     "Name": "NORASHIKIN BINTI AHMAD SOID",
@@ -4507,7 +4516,10 @@
       "Penamaan",
       "PEMBANTU PUSTAKAWAN/ S1"
     ],
-    "ImagePath": "staff_images\\NORHAFIZA BINTI MAT SAID_profile.png"
+    "ImagePath": "staff_images\\NORHAFIZA BINTI MAT SAID_profile.png",
+    "Login User Name (email)": "norhafiza@penanglib.gov.my",
+    "Organization Structure": "PPAPP @ Tasek Junjong",
+    "Designation": "PEMBANTU PUSTAKAWAN/ S1"
   },
   "ROBIANA BINTI MAT SAID": {
     "Name": "ROBIANA BINTI MAT SAID",
