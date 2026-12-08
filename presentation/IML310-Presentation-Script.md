@@ -115,8 +115,8 @@
 > **The Issue:** First, in technical services, two linked challenges surfaced. At the intellectual level, public libraries classify materials using **Dewey Decimal Classification (DDC 23rd ed.)** rather than the academic **Library of Congress Classification (LCC)** taught heavily in campus settings and used at UiTM PTAR. Without strict local mapping checks, translated comics, children's series (like CK 741.5), and general nonfiction risk misfiling across branches. At the physical level, processing large cleared batches of **1,300+ volumes** sequentially by a single person — inserting silver RFID strips, pasting thermal barcodes, wrapping price-tiered jackets, and aligning 2.5 cm spine labels — creates trolley bottlenecks that delay branch dispatch.
 >
 > **Proposed Best Practice:**
-> 1. **Standardized Local Authority & Checklist Governance:** Pair DDC 23rd ed. relative index lookups with PPAPP's *Panduan untuk Mengkatalog Bahan (Buku)* manual and mandatory MARC tag `090` Cutter verification before item barcodes are printed, ensuring zero "invisible books" in WebOPAC.
-> 2. **Cellular Assembly-Line Batch Processing:** Replace solo end-to-end processing with specialized parallel stations — separating RFID insertion, thermal barcoding, plastic wrapping, and branch pigeonhole sorting reconciled against the *Buku Rekod Penghantaran*. Under Encik Parmeswaran's workflow model, this eliminated backlog stalls and kept regional dispatch trolleys moving on schedule.
+> 1. **Standardized Local Authority & Checklist Governance:** Guided by **Dewey (2011)** DDC 23rd edition schedules and **Library of Congress (2020)** MARC21 standards, pair relative index lookups with PPAPP's *Panduan untuk Mengkatalog Bahan (Buku)* manual and mandatory tag `090` Cutter verification before barcodes are printed, ensuring zero "invisible books" in WebOPAC.
+> 2. **Cellular Assembly-Line Batch Processing & Pre-Deployment Readiness:** Replace solo end-to-end processing with specialized parallel stations — separating RFID insertion, thermal barcoding, plastic wrapping, and branch pigeonhole sorting reconciled against the *Buku Rekod Penghantaran*. As **Sinnasamy & Edzan (2015)** highlight regarding Malaysian LIS fieldwork readiness, embedding hands-on Koha and DDC labs before placement further eliminates Week 1 learning lag.
 
 ---
 
@@ -127,8 +127,8 @@
 > **The Issue:** Second, during BTM counter audits across HQ and older units, legacy Dell OptiPlex and Acer Veriton workstations still running mechanical hard drives (HDDs) and low RAM suffered severe boot and Koha browser lag — threatening PPAPP's **3-minute borrowing** and **10-minute registration** Client Charter KPIs. Simultaneously, field security audits uncovered occasional terminals with **disabled Windows Defender** alerts, exposing public-facing and staff systems to malware and unauthorized USB risks.
 >
 > **Proposed Best Practice:**
-> 1. **Targeted Hardware Lifecycle Extension (SSD + RAM Retrofits):** Instead of costly full-PC replacement, systematically migrate legacy SATA HDDs to **240GB/480GB SATA SSDs** with **4GB–8GB DDR4 RAM** upgrades. As verified during Week 2, this extends usable workstation life at a fraction of new hardware cost.
-> 2. **Golden-Image Standardization & Scheduled Endpoint Audits:** Deploy standardized **Acronis PE** bare-metal recovery images alongside Windows 11 Pro hardening, and institutionalize monthly **PPAPP PC Audit Toolkit** sweeps across all branches so endpoint protection status is centrally logged rather than fixed reactively.
+> 1. **Targeted Hardware Lifecycle Extension (SSD + RAM Retrofits):** Instead of costly full-PC replacement, systematically migrate legacy SATA HDDs to **240GB/480GB SATA SSDs** with **4GB–8GB DDR4 RAM** upgrades — restoring responsive **Koha Community (2024)** browser performance at a fraction of new hardware cost.
+> 2. **Golden-Image Standardization & Scheduled Endpoint Audits:** Deploy standardized **Acronis PE** bare-metal recovery images alongside Windows 11 Pro hardening, and institutionalize monthly **PPAPP PC Audit Toolkit** sweeps logged under MS ISO quality records so endpoint protection supports PPAPP's **2023** Client Charter KPIs reliably.
 
 ---
 
@@ -151,7 +151,7 @@
 > **The Issue:** Fourth, across frontline outreach and branch networks, three operational friction points stood out: first, first-time patrons cannot preview branch facilities or accessible zones before travelling; second, literacy officers spend significant manual hours recreating carnival visuals for recurring school outreaches; and third, busy circulation desks experience payment-inquiry friction when trainees are strictly prohibited from handling cash or **DuitNow QR** transactions.
 >
 > **Proposed Best Practice:**
-> 1. **WebOPAC & Lobby Virtual Tour Integration:** Embed the live **422-node 360-Degree Virtual Tour** directly on PPAPP's main portal, WebOPAC branch pages, and interactive lobby touchscreens so families, researchers, and PPKI educators can preview study carrels, Toy Libraries, and Snoezelen rooms in advance.
+> 1. **WebOPAC & Lobby Virtual Tour Integration:** Aligning with **IFLA** public library accessibility best practices, embed the live **422-node 360-Degree Virtual Tour** directly on PPAPP's main portal, WebOPAC branch pages, and interactive lobby touchscreens so families, researchers, and PPKI educators can preview study carrels, Toy Libraries, and Snoezelen rooms in advance.
 > 2. **Reusable Digital Outreach Toolkits:** Package tested **Google Gemini** illustration prompt templates and curated **Pickatale** reading guides into a shared BPPM toolkit to slash event-prep time.
 > 3. **Day-1 Intern Orientation & Escalation Protocol:** Issue a concise digital/print **Intern Orientation Handbook** detailing division contacts and clear counter escalation rules (checking Koha status calmly, then handing off all cash/QR settlements to permanent officers), eliminating Day-1 ambiguity and audit risks.
 

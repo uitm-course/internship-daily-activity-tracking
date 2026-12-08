@@ -611,9 +611,9 @@ def build_deck() -> None:
             "BPPK: Acquisition & Cataloging",
             METRO_COBALT,
             [
-                ("1,300 Volumes:", "Physical QA via Form BPPK.BRG.01/5."),
-                ("76 Copies:", "Koha MARC21/RDA copy cataloging & DDC."),
-                ("End-Processing:", "RFID strips, 2.5cm labels & dispatch."),
+                ("1,300 Vols:", "Physical QA via Form BPPK.BRG.01/5."),
+                ("76 Copies:", "Koha MARC21/RDA cataloging & DDC."),
+                ("Processing:", "RFID strips, 2.5cm labels & dispatch."),
             ],
             "koha-cataloguing-interface.png",
             "Koha ILS bibliographic & item processing",
@@ -622,9 +622,9 @@ def build_deck() -> None:
             "BTM: IT, Hardware & Security",
             METRO_EMERALD,
             [
-                ("Hardware:", "4GB RAM & ADATA SU650 SSD retrofits."),
-                ("OS & Cabling:", "Win 11 Pro, Acronis PE & Cat6 T568B."),
-                ("Audits:", "Server EMS, AV standby & PC Audit Toolkit."),
+                ("Hardware:", "4GB RAM & ADATA SU650 SSDs."),
+                ("OS & Cabling:", "Win 11 Pro, Acronis PE & Cat6."),
+                ("Audits:", "Server EMS, AV & PC Audit Toolkit."),
             ],
             "day09-hardware-acronis-imaging.jpg",
             "Workstation SSD/RAM upgrade & Acronis imaging",
@@ -633,9 +633,9 @@ def build_deck() -> None:
             "BPPM & State Outreach",
             METRO_ORANGE,
             [
-                ("Circulation:", "3-min loans, Book Drop & CK 741.5 quotas."),
-                ("Reference:", "72-reel microfilm audit & BRG.02/5 clippings."),
-                ("Community:", "195 SK Permatang Pasir pupils & Padang Kota."),
+                ("Circulation:", "3-min loans, Book Drop & CK 741.5."),
+                ("Reference:", "72 microfilm reels & BRG.02/5 files."),
+                ("Community:", "195 SK Permatang Pasir pupils & state booth."),
             ],
             "day27-padang-kota-merdeka-outreach.jpg",
             "69th National Day Pavilion, Padang Kota Lama",
@@ -686,15 +686,15 @@ def build_deck() -> None:
         7.10,
         3.62,
         [
-            ("Web Architecture:", "Photo Sphere Viewer v5 + Three.js ES Modules, native HTML5/CSS3 (<custom-marker>)."),
-            ("Zero-Friction Hosting:", "No Node/Webpack build step — runs on GitHub Pages, Apache, or Windows IIS."),
-            ("Privacy Floor Grid:", "Blue tape protocol (X planned, / cleared, * skipped for occupied seats)."),
-            ("Coverage (422 Nodes):", "Seberang Jaya HQ (151), DTL (101), Bertam (72), Jawi (57), BM (19), KOMTAR (12), AEON (10)."),
-            ("Team & Handover:", "Led by Nasrul (Web Architect) with Rizq & Aliff; handed over via GitHub to En. Zairul (BTM)."),
+            ("Architecture:", "Photo Sphere Viewer v5 + Three.js ES Modules (<custom-marker>)."),
+            ("Zero Bundlers:", "Runs natively on GitHub Pages, Apache, or Windows IIS."),
+            ("Privacy Grid:", "Blue floor tape (X planned, / cleared, * occupied skipped)."),
+            ("7 Locations:", "HQ (151), DTL (101), Bertam (72), Jawi (57), BM (19), KOMTAR (12), AEON (10)."),
+            ("Handover:", "Led by Nasrul with Rizq & Aliff; GitHub transferred to BTM."),
         ],
         font_size=14,
         lead_color=METRO_COBALT,
-        space_after=9,
+        space_after=10,
     )
 
     add_picture_tile(s7, "projek-khas-equipment-rig-workflow.jpg", 8.32, 1.30, 4.46, 2.68, caption="HUAWEI CV60 rig & blue tape mapping workflow", tile_bg=METRO_DARK)
@@ -805,22 +805,23 @@ def build_deck() -> None:
         "Issue 1: Cataloging Notation Shift & Processing Bottlenecks",
         "LCC-to-DDC Adaptation & Sequential Batch Delays",
         [
-            ("Notation Gap:", "Graduates trained in academic LCC face unfamiliar DDC 23rd ed. mapping for comics & juvenile series."),
-            ("Discovery Risk:", "Inaccurate tag 090 Cutter numbers or access points cause 'invisible books' in Koha WebOPAC."),
-            ("Physical Stall:", "Solo end-processing (RFID + barcode + jacket + 2.5cm label) delays 1,300+ volume dispatches."),
+            ("Notation Gap:", "Academic LCC background meets unfamiliar public DDC 23rd ed. mapping."),
+            ("Discovery Risk:", "Tag 090 Cutter errors risk 'invisible books' in Koha WebOPAC."),
+            ("Physical Stall:", "Solo RFID, barcode, wrapping & labeling delays 1,300-vol batches."),
         ],
         "Dual Authority & Cellular Assembly Workflow",
         [
-            ("Authority Checklist:", "Enforce Panduan Mengkatalog manual + tag 090 verification prior to barcode printing."),
-            ("Station Splitting:", "Divide RFID, barcoding, wrapping & branch pigeonhole sorting into parallel stations."),
-            ("Pre-Deployment Lab:", "Embed hands-on Koha MARC21 & DDC 23rd ed. labs in UiTM CDIM144 before placement."),
+            ("Authority Control:", "Apply Dewey (2011) + LC (2020) MARC21 & Panduan Mengkatalog check."),
+            ("Station Splitting:", "Run parallel RFID, barcoding, wrapping & pigeonhole sorting stations."),
+            ("Pre-Placement Labs:", "Embed Koha/DDC labs early (Sinnasamy & Edzan, 2015)."),
         ],
         "physical-end-processing-rfid-labeling.jpg",
         "BPPK sequential RFID, barcoding & spine labeling station",
-        "Outcome: Zero metadata errors across 76 Koha copies & smooth dispatch across 1,300 inspected volumes.",
+        "Benchmark: Dewey (2011), LC (2020) & Sinnasamy & Edzan (2015)  |  0 errors across 76 copies.",
         "7:30-9:30 | Detail Issue 1: Transitioning from 18 years of LCC at PTAR to DDC 23rd ed. at PPAPP (comics, juvenile "
-        "collections), plus solo sequential end-processing delays across 1,300 volumes. Best practices: standardized local "
-        "cataloging checklist + tag 090 Cutter check + cellular assembly-line task division under Encik Parmeswaran + pre-deployment Koha labs.",
+        "collections), plus solo sequential end-processing delays across 1,300 volumes. Anchor best practices in Dewey (2011), "
+        "Library of Congress (2020) MARC21 tag 090 verification, cellular assembly-line task division under Encik Parmeswaran, "
+        "and Sinnasamy & Edzan (2015) on bridging LIS classroom theory with hands-on Koha/DDC pre-deployment labs.",
     )
 
     # SLIDE 10: ISSUE 2
@@ -829,22 +830,23 @@ def build_deck() -> None:
         "Issue 2: Legacy Workstation Latency & Security Gaps",
         "Mechanical HDD Lag & Disabled Endpoint Protection",
         [
-            ("Hardware Lag:", "Legacy Dell OptiPlex & Acer Veriton HDD towers slow down Koha circulation & public OPAC."),
-            ("KPI Threat:", "Boot and browser delays jeopardize PPAPP's 3-minute loan & 10-minute registration targets."),
-            ("Security Exposure:", "Counter audits detected terminals with disabled Windows Defender alerts."),
+            ("Hardware Lag:", "Legacy Dell/Acer HDD towers slow Koha circulation & public OPAC."),
+            ("KPI Threat:", "Boot delays threaten PPAPP's 3-min loan & 10-min registration KPIs."),
+            ("Security Risk:", "Counter audits detected disabled Windows Defender alerts."),
         ],
         "SSD/RAM Lifecycle Retrofits & Monthly Audits",
         [
-            ("Targeted Retrofits:", "Upgrade HDDs to 240GB/480GB SATA SSDs + 4–8GB DDR4 RAM at ~15–20% of new-PC cost."),
-            ("Golden Imaging:", "Standardize deployment using Acronis PE bare-metal recovery images & Win 11 Pro hardening."),
-            ("Routine Audits:", "Institutionalize monthly PPAPP PC Audit Toolkit sweeps logged under MS ISO quality records."),
+            ("Targeted Retrofits:", "Migrate HDDs to 240/480GB SSDs + 4–8GB RAM at fraction of new-PC cost."),
+            ("Golden Imaging:", "Standardize Win 11 Pro & Acronis PE images for Koha (2024) endpoints."),
+            ("Routine Audits:", "Log monthly PPAPP PC Audit Toolkit checks in MS ISO records."),
         ],
         "day09-cabling-security-audit.jpg",
         "BTM security audit & Cat6 continuity verification",
-        "Outcome: Extends hardware lifespan on tight public budgets while protecting counter terminals & patron data.",
+        "Benchmark: Koha Community (2024) & PPAPP (2023) Client Charter  |  Extends fleet life safely.",
         "9:30-11:30 | Detail Issue 2: Observed HDD slowness on legacy Dell/Acer PCs and disabled Windows Defender alerts during "
-        "Week 2 BTM audits. Best practices: targeted ADATA SU650 SSD + RAM retrofits instead of expensive full PC replacement, "
-        "Acronis PE golden images, and monthly MS ISO-tracked PC Audit Toolkit checks.",
+        "Week 2 BTM audits. Best practices: targeted ADATA SU650 SSD + RAM retrofits at a fraction of full-PC replacement cost, "
+        "Acronis PE golden images for reliable Koha Community (2024) browser terminals, and monthly MS ISO-tracked PC Audit Toolkit "
+        "checks to uphold PPAPP (2023) Client Charter KPIs.",
     )
 
     # SLIDE 11: ISSUE 3
@@ -853,22 +855,22 @@ def build_deck() -> None:
         "Issue 3: Heritage Collection Wear vs. Remote Discovery",
         "Physical Handling Degradation & Location-Bound Access",
         [
-            ("Fragile Holdings:", "Rare Penang monographs, Berita Harian clippings (BRG.02/3 & 02/5) & 72 microfilm reels."),
-            ("Wear & Tear:", "Repeated manual retrieval stresses fragile bindings and acid-prone newsprint."),
-            ("Access Barrier:", "Statewide researchers outside Seberang Jaya cannot inspect holdings remotely."),
+            ("Fragile Holdings:", "Rare Penang books, BRG.02/5 clippings & 72 microfilm reels."),
+            ("Wear & Tear:", "Repeated manual retrieval stresses fragile bindings and newsprint."),
+            ("Access Barrier:", "Remote researchers outside Seberang Jaya cannot preview records."),
         ],
         "Planetary Scanning & WebOPAC Tag 856 Links",
         [
-            ("Non-Destructive Scan:", "Use Level 2 CopiBook planetary scanner (no spine crushing) following IFLA/OAIS standards."),
-            ("Metadata Indexing:", "Apply Dublin Core / MARC21 tag 856 links to connect surrogates directly in Koha WebOPAC."),
-            ("Copyright Tiers:", "Open remote access for public-domain/PPAPP works; intranet-only for in-copyright clippings."),
+            ("Planetary Scan:", "Use Level 2 CopiBook overhead scanner under IFLA/OAIS standards."),
+            ("OPAC Linking:", "Connect Dublin Core / MARC21 tag 856 surrogates inside Koha WebOPAC."),
+            ("Copyright Tiers:", "Open remote access for public domain; intranet-only for clippings."),
         ],
         "day15-microfilm-copibook-archive.jpg",
         "CopiBook overhead scanner & 72-reel microfilm archive at HQ",
-        "Outcome: Preserves irreplaceable Penang heritage artifacts while enabling safe statewide digital research.",
+        "Benchmark: IFLA/OAIS Preservation & Library of Congress (2020) MARC21 Tag 856 linking.",
         "11:30-13:30 | Detail Issue 3: In Unit Rujukan, 72 microfilm reels, Berita Harian clippings, and rare Penang books face "
-        "physical wear and limited remote visibility. Best practice: systematic CopiBook planetary scanning (preserving spines), "
-        "MARC21 tag 856 linking in Koha WebOPAC, and clear copyright-compliant access tiers.",
+        "physical wear and limited remote visibility. Best practice: systematic CopiBook planetary scanning (preserving spines "
+        "per IFLA/OAIS standards), MARC21 tag 856 linking (Library of Congress, 2020) in Koha WebOPAC, and copyright-compliant tiers.",
     )
 
     # SLIDE 12: ISSUE 4
@@ -877,22 +879,23 @@ def build_deck() -> None:
         "Issue 4: Branch Discovery, Outreach Prep & Intern Boundaries",
         "Spatial Unfamiliarity, Manual Design Prep & Counter Limits",
         [
-            ("Spatial Blindness:", "Remote families & PPKI educators cannot preview branch study or sensory rooms beforehand."),
-            ("Manual Prep Load:", "Staff recreate carnival posters and activity guides from scratch for recurring outreaches."),
-            ("Payment Friction:", "Busy counters risk confusion because interns are barred from handling cash or DuitNow QR."),
+            ("Spatial Blindness:", "Remote families & PPKI teachers cannot preview branches beforehand."),
+            ("Manual Prep Load:", "Staff rebuild recurring carnival visuals and guides from scratch."),
+            ("Payment Friction:", "Counters risk confusion over intern cash/DuitNow QR prohibitions."),
         ],
         "360° Tour Portal, AI Toolkits & Day-1 Handbook",
         [
-            ("Portal & Kiosks:", "Embed the 422-node 360° Virtual Tour on WebOPAC & lobby touchscreens (zero extra license cost)."),
-            ("Reusable Toolkits:", "Standardize Google Gemini visual prompts & Pickatale guides for Unit Gerakan Literasi."),
-            ("Boundary Protocol:", "Issue a Day-1 Intern Orientation Handbook defining Koha lookup vs. officer payment handoff."),
+            ("Portal & Kiosks:", "Embed 422-node Virtual Tour on WebOPAC & touchscreens (IFLA access)."),
+            ("Outreach Kits:", "Standardize reusable Google Gemini prompts & Pickatale guides."),
+            ("Boundary Protocol:", "Issue Day-1 Intern Handbook separating Koha checks from cash handoff."),
         ],
         "day32-36-virtual-tour-branch-mapping.jpg",
         "Branch-wide 360° mapping across Bertam, Jawi, DTL & HQ",
-        "Outcome: Immediate zero-cost branch visibility, faster outreach prep & zero counter audit discrepancies.",
+        "Benchmark: IFLA Public Library Accessibility & PPAPP (2023) Governance  |  Zero-cost rollout.",
         "13:30-15:15 | Detail Issue 4: Three linked frontline gaps — patrons unable to preview branches, repetitive carnival "
-        "design prep, and counter cash/DuitNow QR boundary friction. Best practices: link our already-built 422-node Virtual "
-        "Tour onto WebOPAC/touchscreens, package reusable Gemini/Pickatale kits, and issue a Day-1 Intern Handbook.",
+        "design prep, and counter cash/DuitNow QR boundary friction. Best practices aligned with IFLA public library accessibility "
+        "and PPAPP (2023) governance: link our 422-node Virtual Tour onto WebOPAC/touchscreens, package reusable Gemini/Pickatale kits, "
+        "and issue a Day-1 Intern Handbook.",
     )
 
     # ------------------------------------------------------------------
@@ -904,48 +907,47 @@ def build_deck() -> None:
     add_tile(s13, 0.55, 1.30, 6.05, 5.52, METRO_WHITE, line_color=METRO_BORDER)
     add_tile(s13, 0.55, 1.30, 6.05, 0.54, METRO_COBALT)
     add_textbox(s13, 0.75, 1.34, 5.65, 0.46, "For Host Organization (PPAPP)", font_size=18, bold=True, color=METRO_WHITE, valign=MSO_ANCHOR.MIDDLE)
-    add_bullets(
-        s13,
-        0.75,
-        2.00,
-        5.65,
-        4.65,
-        [
-            ("1. Workstation & Security:", "Complete 240/480GB SSD + 4–8GB RAM retrofits and monthly PC Audit Toolkit checks."),
-            ("2. Heritage Digitization:", "Expand CopiBook overhead scanning and index digital surrogates via WebOPAC tag 856."),
-            ("3. Digital Gateways:", "Publish the 360° Virtual Tour on WebOPAC/kiosks and adopt reusable Gemini/Pickatale kits."),
-            ("4. Intern Onboarding:", "Deploy a standardized Day-1 Intern Orientation Handbook with payment-handling rules."),
-        ],
-        font_size=15,
-        lead_color=METRO_COBALT,
-        space_after=16,
-    )
+
+    ppapp_recs = [
+        ("ZERO COST", METRO_EMERALD, "3. Publish 360° Tour & Outreach Kits", "Link Virtual Tour on WebOPAC + reuse Gemini/Pickatale templates."),
+        ("POLICY", METRO_TEAL, "4. Day-1 Intern Orientation Handbook", "Clarify division contacts & strict cash/DuitNow QR limits."),
+        ("LOW CAPEX", METRO_COBALT, "1. SSD/RAM Retrofits & PC Audits", "Upgrade remaining HDDs (240/480GB) + monthly audit logs."),
+        ("MEDIUM CAPEX", METRO_ORANGE, "2. CopiBook Digitization Pipeline", "Scan fragile heritage files & link via WebOPAC tag 856."),
+    ]
+    y = 2.02
+    for tag, tag_col, head, body in ppapp_recs:
+        add_tile(s13, 0.75, y, 1.32, 0.96, tag_col)
+        add_textbox(s13, 0.75, y, 1.32, 0.96, tag, font_size=11, bold=True, color=METRO_WHITE, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
+        add_tile(s13, 2.07, y, 4.33, 0.96, METRO_LIGHT, line_color=METRO_BORDER)
+        add_textbox(s13, 2.20, y + 0.08, 4.10, 0.34, head, font_size=14, bold=True, color=METRO_DARK)
+        add_textbox(s13, 2.20, y + 0.44, 4.10, 0.46, body, font_size=12, color=METRO_MUTED)
+        y += 1.15
 
     add_tile(s13, 6.80, 1.30, 5.98, 5.52, METRO_WHITE, line_color=METRO_BORDER)
     add_tile(s13, 6.80, 1.30, 5.98, 0.54, METRO_TEAL)
     add_textbox(s13, 7.00, 1.34, 5.58, 0.46, "For UiTM (Faculty of Information Science)", font_size=18, bold=True, color=METRO_WHITE, valign=MSO_ANCHOR.MIDDLE)
-    add_bullets(
-        s13,
-        7.00,
-        2.00,
-        5.58,
-        4.65,
-        [
-            ("1. Extend Duration (8 → 10 Weeks):", "Allows deeper rotation across 6 divisions and full project testing without holiday crunches."),
-            ("2. Pre-Deployment Koha Labs:", "Hands-on MARC21, RDA & DDC 23rd ed. cataloging labs before internship deployment."),
-            ("3. Student Travel Stipends:", "Monthly transport allowance for trainees rotating across regional district branches & outreaches."),
-            ("4. Digital Logbook Alignment:", "Standardized digital templates & real-time mid-placement supervisor check-ins."),
-        ],
-        font_size=15,
-        lead_color=METRO_TEAL,
-        space_after=16,
-    )
+
+    uitm_recs = [
+        ("CURRICULUM", METRO_COBALT, "1. Pre-Deployment Koha & DDC Labs", "Hands-on MARC21, RDA & DDC 23rd ed. labs before Week 1."),
+        ("STRUCTURE", METRO_INDIGO, "2. Extend Duration (8 → 10 Weeks)", "Avoid holiday crunches; deepen 6-division & project testing."),
+        ("WELFARE", METRO_AMBER, "3. Regional Travel Stipends", "Support trainees rotating across mainland & island branches."),
+        ("ADVISORY", METRO_EMERALD, "4. Digital Logbook Alignment", "Standardize digital templates & live mid-placement check-ins."),
+    ]
+    y = 2.02
+    for tag, tag_col, head, body in uitm_recs:
+        add_tile(s13, 7.00, y, 1.32, 0.96, tag_col)
+        add_textbox(s13, 7.00, y, 1.32, 0.96, tag, font_size=11, bold=True, color=METRO_WHITE, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE)
+        add_tile(s13, 8.32, y, 4.26, 0.96, METRO_LIGHT, line_color=METRO_BORDER)
+        add_textbox(s13, 8.45, y + 0.08, 4.02, 0.34, head, font_size=14, bold=True, color=METRO_DARK)
+        add_textbox(s13, 8.45, y + 0.44, 4.02, 0.46, body, font_size=12, color=METRO_MUTED)
+        y += 1.15
 
     set_notes(
         s13,
-        "15:15-16:15 | Summarize the two recommendation tracks clearly: four practical pillars for PPAPP (SSD/audit, "
-        "CopiBook + WebOPAC 856, Virtual Tour + outreach kits, Day-1 Intern Handbook) and curriculum/welfare enhancements "
-        "for UiTM CDIM144 (8 to 10 weeks, Koha/DDC labs, regional travel support)."
+        "15:15-16:15 | Highlight prioritization clearly: PPAPP can execute the Virtual Tour WebOPAC embed, outreach kits, "
+        "and Day-1 Intern Handbook immediately at zero extra budget, followed by SSD/RAM retrofits and CopiBook digitization. "
+        "For UiTM CDIM144, pre-deployment Koha/DDC labs (Sinnasamy & Edzan, 2015), 10-week duration, and travel stipends "
+        "strengthen student readiness."
     )
 
     # ------------------------------------------------------------------

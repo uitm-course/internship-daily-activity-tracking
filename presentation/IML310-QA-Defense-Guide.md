@@ -8,7 +8,7 @@
 ## Category A: Library Management Issues & Best Practices (50% Core)
 
 ### Q1. You proposed SSD + RAM upgrades for legacy PCs instead of buying new computers. Why is that a better management practice for a public library?
-- **Direct Answer:** Retrofitting existing Dell OptiPlex and Acer Veriton towers with 240GB/480GB SATA SSDs and 4GB–8GB DDR4 RAM delivers immediate Koha and browser responsiveness at roughly 15–20% of the cost of full workstation replacement.
+- **Direct Answer:** Retrofitting existing Dell OptiPlex and Acer Veriton towers with 240GB/480GB SATA SSDs and 4GB–8GB DDR4 RAM delivers immediate Koha and browser responsiveness at a fraction of the cost of full workstation replacement.
 - **PPAPP Evidence:** During Week 2 in BTM, we upgraded legacy towers using ADATA SU650 SSDs, 4GB RAM modules, and bare-metal Acronis PE images — restoring sluggish terminals to reliable daily service without waiting for new capital procurement cycles.
 - **Best-Practice Link:** For state statutory bodies operating under fixed annual budgets, lifecycle extension frees funds for collection acquisition and public outreach while still meeting PPAPP's 3-minute borrowing and 10-minute registration KPIs.
 
@@ -65,3 +65,10 @@
 
 ### Q12. How will your PPAPP experience benefit your continuing work at UiTM PTAR?
 - **Direct Answer:** First, I now bring cross-standard fluency across both LCC and DDC/Sears workflows. Second, I gained hands-on bare-metal imaging, hardware retrofit, and network troubleshooting skills useful for PTAR counter terminals. Third, the Photo Sphere Viewer v5 spatial tour framework can be replicated directly to create an interactive virtual orientation tour for new UiTM PTAR students.
+
+### Q13. What published literature or external library benchmarks support your proposed best practices?
+- **Direct Answer:** Every recommendation aligns with established LIS standards and Malaysian library research cited in my report rather than ad-hoc opinion.
+- **Literature & Standards Anchors:**
+  - *Cataloging & Pre-Deployment Labs:* **Sinnasamy & Edzan (2015)** highlight the theory-to-practice gap in Malaysian LIS industrial training, supporting hands-on **Koha Community (2024)**, **MARC21 (Library of Congress, 2020)**, **RDA (ALA, 2013)**, and **Dewey (2011)** DDC 23rd ed. labs prior to deployment.
+  - *Workstation & Client KPI Governance:* **PPAPP (2023)** Client Charter KPIs (3-min loan, 10-min registration) require responsive Koha browser endpoints backed by routine IT security auditing.
+  - *Heritage Digitization & Spatial Discovery:* **IFLA/OAIS** planetary non-destructive preservation standards combined with **MARC21 tag 856** WebOPAC linking mirror standard national/state library digital repository practice.
