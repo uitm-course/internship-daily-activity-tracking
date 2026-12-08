@@ -48,7 +48,7 @@ First and foremost, the sincerest of praises and the deepest gratitude are offer
 
 The sincerest appreciation and the highest professional respect is shown to the leadership of **PPAPP**, especially to Director **Puan Norlina binti Ahmad**, for the approving of the institution and for the welcoming of me to the state library system. The special and heartfelt gratitude is also shown to my main host supervisor, **Cik Norma binti Abdullah @ Omar**, for the continuous guidance, operational knowledge, and constant support throughout the eight weeks of rotation.
 
-I am also extending my warmest gratitude to the mentors and supervisors from the department in PPAPP, which includes **Encik Syariful Nahar bin Mat Saad**, **Puan Hasliza binti Abd Majid** and **Encik Parmeswaran A L Balasubramaniam** (*Bahagian Pengurusan dan Pembangunan Koleksi*), **Encik Hairul Fikri bin Omar**, **Puan Asmah binti Ahmad**, **Encik Mohd Fadly bin Mohd Ismail**, **Encik Muhammad Amir Hafizi bin Zulkifly** and **Encik Zairul Iftarsani bin Zulkifle** (*Bahagian Teknologi Maklumat*), **Cik Ummil Khairiah binti Azhar**, **Puan Nuraisyah Hajjar binti Ismail**, **Puan Noor Hidayah binti Yusoff**, **Puan Sabariah binti Ayub**, **Puan Maziah binti Hashim**, **Puan Nurul Atikah binti Ismail** and **Encik Muhamad Yusri bin Yusof** (*Bahagian Perkhidmatan Perpustakaan dan Maklumat* and *Unit Promosi*), **Puan Azizah binti Zainon** (*Bahagian Perancangan dan Pembangunan*), as well as **Puan Rohana binti Ab. Rahman**, **Encik Mohd Syukor bin Abdullah Sani**, **Puan Hazrawaty binti Mustapha**, **Puan Nur Lailawati binti Abdullah**, **Encik Mohd Syarkawi bin Md. Nor**, **Puan Manja binti Awang**, **Encik Muhammad Hazwanuddin bin Abdul Halem**, **Puan Nuraida binti Musa** and **Puan Sabrina binti Abdul Rashid** (*Bahagian Rangkaian Perpustakaan*). The helpful guidance and sharing of professional knowledge of them has greatly enriched my learning in practice.
+I am also extending my warmest gratitude to the mentors and supervisors from the department in PPAPP, which includes **Encik Syariful Nahar bin Mat Saad**, **Puan Hasliza binti Abd Majid** and **Encik Parmeswaran A L Balasubramaniam** (*Bahagian Pengurusan dan Pembangunan Koleksi*), **Encik Hairul Fikri bin Omar**, **Puan Asmah binti Ahmad**, **Encik Mohd Fadly bin Mohd Ismail**, **Encik Muhammad Amir Hafizi bin Zulkifly** and **Encik Zairul Iftarsani bin Zulkifle** (*Bahagian Teknologi Maklumat*), **Cik Ummil Khairiah binti Azhar**, **Puan Nuraisyah Hajjar binti Ismail**, **Puan Noor Hidayah binti Yusoff**, **Puan Sabariah binti Ayub**, **Puan Maziah binti Hashim**, **Puan Nurul Atikah binti Ismail** and **Encik Muhamad Yusri bin Yusof** (*Bahagian Perkhidmatan Perpustakaan dan Maklumat* and *Unit Promosi*), **Puan Azizah binti Zainon** (*Bahagian Perancangan dan Pembangunan*), as well as all the officers in *Bahagian Rangkaian Perpustakaan*. The helpful guidance and sharing of professional knowledge of them has greatly enriched my learning in practice.
 
 From the **Faculty of Information Science**, **Universiti Teknologi MARA** Kedah Branch (Sungai Petani Campus), I am expressing my sincere gratitude to the Faculty Supervisor **Dr. Noryana binti Ahmad Khusaini** and the Faculty Coordinator **Puan Anis Faradella binti Abdul Malik**, for their valuable guidance in academics, helpful feedback, and constant assistance throughout the present semester. I am also thanking my fellow colleagues of IM144, **Rizq Syahmi bin Muhammad Fuad** and **Muhammad Aliff bin Md Khairani**, for their close collaboration in doing the regional branch deployments and the 360-degree virtual tour project. Lastly, I am giving my deepest love and gratitude to my dear family and colleagues in **Perpustakaan Tun Abdul Razak (PTAR)**, **UiTM** Cawangan Pulau Pinang, for their prayers and assistance, whereby they have been supporting my academic and professional journey.
 
@@ -58,7 +58,7 @@ From the **Faculty of Information Science**, **Universiti Teknologi MARA** Kedah
 
 This industrial training report is documenting my eight week professional fieldwork placement for the course IML310 (Library Fieldworks), which I was carrying out from 27 July 2026 to 18 September 2026 at the headquarters of **Perbadanan Perpustakaan Awam Pulau Pinang (PPAPP)** in Seberang Jaya, together with regional deployments in various state branches, such as Penanti, Bertam, Tasek Gelugor, Pekan Bagan Ajam, Jawi, Bukit Mertajam, AEON Mall Bukit Mertajam, Lounge @ KOMTAR and Daerah Timur Laut. The practical experience has enhanced my perspective of a public library. As a Senior Library Assistant with eighteen years of experience in the library of **Perpustakaan Tun Abdul Razak (PTAR)**, **UiTM** Cawangan Pulau Pinang, I was gaining direct experience in the management of statutory public libraries, community outreach and district branch networks.
 
-Furthermore, the report is giving an account of practical skills which were developed in the operating divisions of **PPAPP** and one digital innovation project. In the *Bahagian Pengurusan dan Pembangunan Koleksi*, the trainees were carrying out physical acquisition inspection and copying cataloguing inside the **Koha ILS**, using **MARC21** and **Dewey Decimal Classification**, whereas in the *Bahagian Teknologi Maklumat* (BTM) the duties were covering the upgrading of workstations, OS deployment and RJ45 network cabling. Next, the duties in the *Bahagian Perkhidmatan Perpustakaan dan Maklumat* and *Unit Promosi* were covering the front-line circulation counters, reference inquiries, inclusive special-education literacy sessions, and outreach programmes of the 69th National Day. The practical public service is building the trust of the community. Finally, the team of ours was writing an interactive 422 node **PPAPP Branch Network 360-Degree Virtual Tour** by using **Photo Sphere Viewer v5** and **Three.js** in seven library locations, which ended with the evaluation in live, together with the hand over of the full GitHub source code repository, for BPPK and BTM.
+Furthermore, the report is giving an account of practical skills which were developed in the operating divisions of **PPAPP** and one digital innovation project. In the *Bahagian Pengurusan dan Pembangunan Koleksi*, the trainees were carrying out physical acquisition inspection and copying cataloguing inside the **Koha ILS**, using **MARC21** and **Dewey Decimal Classification**, whereas in the *Bahagian Teknologi Maklumat* (BTM) the duties were covering the upgrading of workstations, OS deployment and RJ45 network cabling. Next, the duties in the *Bahagian Perkhidmatan Perpustakaan dan Maklumat* and *Unit Promosi* were covering the front-line circulation counters, reference inquiries, inclusive special-education literacy sessions, and outreach programmes of the 69th National Day. The practical public service is building the trust of the community. Finally, the team of ours was writing an interactive 422 node **PPAPP 360-Degree Virtual Tour** by using **Photo Sphere Viewer v5** and **Three.js** in seven library locations, which ended with the evaluation in live, together with the hand over of the full GitHub source code repository, for BPPK and BTM.
 
 In reflecting on the training outcomes, this study is comparing the academic **Library of Congress Classification** routines with the public Dewey Decimal Classification workflows, whilst demonstrating on how teamwork was solving the acquisition backlogs and counter inquiries. Reflection is building a lasting readiness. Therefore, the final chapter is recommending the upgrading of workstation SSD, historical reference digitisation and digital lobby kiosks for PPAPP, together with **Koha** laboratory practice and an increase of the duration of fieldwork for UiTM students.
 
@@ -184,11 +184,14 @@ In reflecting on the training outcomes, this study is comparing the academic **L
 - [REFERENCES](#references)
 - [APPENDICES](#appendices)
 - [APPENDIX A: Official Placement and Acceptance Letters](#appendix-a-official-placement-and-acceptance-letters)
-- [APPENDIX B: Sample MARC21 Bibliographic and Holdings Records in Koha ILS](#appendix-b-sample-marc21-bibliographic-and-holdings-records-in-koha-ils)
-  - [B.1 Official PPAPP Cataloging Manual - Panduan untuk Mengkatalog Bahan (Buku)](#b1-official-ppapp-cataloging-manual---panduan-untuk-mengkatalog-bahan-buku)
-- [APPENDIX C: Photographic Documentation of Technical and Community Activities](#appendix-c-photographic-documentation-of-technical-and-community-activities)
-- [APPENDIX D: Project Portfolio: PPAPP Branch Network 360-Degree Virtual Tour](#appendix-d-project-portfolio-ppapp-branch-network-360-degree-virtual-tour)
-- [APPENDIX E: Complete Signed Practical Training Logbook](#appendix-e-complete-signed-practical-training-logbook)
+- [APPENDIX B: Eight-Week Industrial Training Rotational Schedule](#appendix-b-eight-week-industrial-training-rotational-schedule)
+- [APPENDIX C: PPAPP Vision, Mission, Quality Policy and Client Charter](#appendix-c-ppapp-vision-mission-quality-policy-and-client-charter)
+- [APPENDIX D: Sample MARC21 Bibliographic and Holdings Records in Koha ILS](#appendix-d-sample-marc21-bibliographic-and-holdings-records-in-koha-ils)
+  - [D.1 Official PPAPP Cataloging Manual - Panduan untuk Mengkatalog Bahan (Buku)](#d1-official-ppapp-cataloging-manual---panduan-untuk-mengkatalog-bahan-buku)
+- [APPENDIX E: Photographic Documentation of Technical and Community Activities](#appendix-e-photographic-documentation-of-technical-and-community-activities)
+- [APPENDIX F: Project Portfolio: PPAPP 360-Degree Virtual Tour](#appendix-f-project-portfolio-ppapp-360-degree-virtual-tour)
+- [APPENDIX G: Daily Attendance Verification Records (TimeTec HR)](#appendix-g-daily-attendance-verification-records-timetec-hr)
+- [APPENDIX H: Practical Training Logbook](#appendix-h-practical-training-logbook)
 
 ---
 
@@ -201,10 +204,9 @@ In reflecting on the training outcomes, this study is comparing the academic **L
 - [Table 5: Summary of Learning Outcomes and Competencies Developed Across Departments](#table-5-summary-of-learning-outcomes-and-competencies-developed-across-departments)
 - [Table 6: Summary of Operational Challenges and Problem Solving](#table-6-summary-of-operational-challenges-and-problem-solving)
 - [Table 7: Summary of Actionable Recommendations for PPAPP](#table-7-summary-of-actionable-recommendations-for-ppapp)
-- [Table B.1: Sample Cataloged Titles Processed in Koha ILS](#table-b1-sample-cataloged-titles-processed-in-koha-ils)
-- [Table B.2: Standard MARC21 Fields Used at PPAPP](#table-b2-standard-marc21-fields-used-at-ppapp)
-- [Table D.1: PPAPP Branch Network 360-Degree Virtual Tour Technical Specifications](#table-d1-ppapp-branch-network-360-degree-virtual-tour-technical-specifications)
-- [Table E.1: Official Practical Training Logbook Attachment Summary](#table-e1-official-practical-training-logbook-attachment-summary)
+- [Table F.1: PPAPP 360-Degree Virtual Tour Technical Specifications](#table-f1-ppapp-360-degree-virtual-tour-technical-specifications)
+- [Table G.1: Daily Attendance Verification Summary (TimeTec HR, Weeks 1–8)](#table-g1-daily-attendance-verification-summary-timetec-hr-weeks-18)
+- [Table H.1: Official Practical Training Logbook Attachment Summary](#table-h1-official-practical-training-logbook-attachment-summary)
 
 ---
 
@@ -263,7 +265,7 @@ In reflecting on the training outcomes, this study is comparing the academic **L
 - [Figure 51: Equirectangular 360-Degree Camera Test Capture in the PPAPP Seberang Jaya Study Carrel](#figure-51-equirectangular-360-degree-camera-test-capture-in-the-ppapp-seberang-jaya-study-carrel)
 - [Figure 52: Projek Khas Camera Rig Equipment, Dual-Lens 360-Degree Optics, Eight-Step Workflow, and On-Site Blue Floor Tape Grid](#figure-52-projek-khas-camera-rig-equipment-dual-lens-360-degree-optics-eight-step-workflow-and-on-site-blue-floor-tape-grid)
 - [Figure 53: Fieldwork Panoramic Mapping and Branch Evidence Across Bertam, Jawi, Daerah Timur Laut, and Seberang Jaya HQ](#figure-53-fieldwork-panoramic-mapping-and-branch-evidence-across-bertam-jawi-daerah-timur-laut-and-seberang-jaya-hq)
-- [Figure 54: PPAPP 360-Degree Branch Network Virtual Tour QR Access Card](#figure-54-ppapp-360-degree-branch-network-virtual-tour-qr-access-card)
+- [Figure 54: PPAPP 360-Degree Virtual Tour QR Access Card](#figure-54-ppapp-360-degree-virtual-tour-qr-access-card)
 
 - [Figure 55: Day 38 Souvenir (Cenderahati) Presentation with Encik Syariful Nahar bin Mat Saad and Farewell Group Photography with All BTM Staff](#figure-55-day-38-souvenir-cenderahati-presentation-with-encik-syariful-nahar-bin-mat-saad-and-farewell-group-photography-with-all-btm-staff)
 
@@ -311,7 +313,7 @@ This introductory chapter is explaining the main background of my eight weeks of
 
 ## 1.1 Background of the Industrial Training Program
 
-Industrial training is a required practical course, in which students are going out of the classrooms following the final examination of Semester 4, to work in a real library, learning actual skills in the workplace for eight weeks prior to registration for Semester 5, for the completion of their report. All Diploma in Library Informatics students, under the curriculum code CDIM144, which is historically known as IM144, are undertaking this practical course prior to graduation. In the subject of Library Fieldworks (course code IML310), which is offering four credit hours according to the national guidelines of Malaysian Qualifications Agency, or MQA (2013), and the official student guide of the faculty from Universiti Teknologi MARA (2025), whereby, each credit is requiring two full weeks of active learning.
+Industrial training is a required practical course, in which students are going out of the classrooms following the final examination of Semester 4, to work in a real library, learning actual skills in the workplace for eight weeks prior to registration for Semester 5, for the completion of their report. All Diploma in Library Informatics students, under the curriculum code CDIM144, which is historically known as IM144, are undertaking this practical course prior to graduation. In the subject of Library Fieldworks (course code IML310), which is offering four credit hours according to the national guidelines of Malaysian Qualifications Agency (MQA, 2013), and the official student guide of the faculty from Universiti Teknologi MARA (2025), whereby, each credit is requiring two full weeks of active learning.
 
 I was completing my eight weeks of library training from 27 July 2026 to 18 September 2026, working at the main HQ building of **PPAPP** in Seberang Jaya, with deployments in the regional branches and outreach venues, as depicted in **Figure 1**. The library building is providing spacious reading halls. Although I have been serving for eighteen years as a Senior Library Assistant in **Perpustakaan Tun Abdul Razak (PTAR)**, **UiTM** Cawangan Pulau Pinang, entering into a state public library was helping me to be seeing how ordinary families, young children and seniors are borrowing books every single day.
 
@@ -428,7 +430,7 @@ Vision. To be the leading information gateway, which is guiding all children and
 
 Mission. Acquiring high quality reading materials in four main languages, providing welcoming service counters, sending out mobile units to the rural villages and encouraging all ages of citizens in developing a love for reading for the rest of their lives. New collections are being acquired for all the reader groups. Courteous staff are helping the customers to find information whilst operating during the daily hours.
 
-To be ensuring that the visitors are getting a fast and courteous service, PPAPP is enforcing strict service standards under its official Quality Policy and Customer Charter (Perbadanan Perpustakaan Awam Pulau Pinang, 2023) which was approved on 30 January 2023. The fast service standards are delighting the patrons of the library. These guidelines are guaranteeing that the process of registering a new library membership is only taking 10 minutes and the process of borrowing of books is only taking 3 minutes. PPAPP is also providing free book lending, study carrels, public computer stations, **Koha** **WebOPAC** discovery, eLib and u-Pustaka electronic resources, eBayar online payments and mobile reading outreach, in its physical and digital facilities.
+To be ensuring that the visitors are getting a fast and courteous service, PPAPP is enforcing strict service standards under its official Quality Policy and Client Charter (Perbadanan Perpustakaan Awam Pulau Pinang, 2023), which was approved on 30 January 2023. The fast service standards are delighting the patrons of the library. These guidelines are guaranteeing that the process of registering a new library membership is only taking 10 minutes and the process of borrowing of books is only taking 3 minutes. PPAPP is also providing free book lending, study carrels, public computer stations, **Koha** **WebOPAC** discovery, eLib and u-Pustaka electronic resources, eBayar online payments and mobile reading outreach, in its physical and digital facilities.
 
 ## 2.2 Organizational Structure
 
@@ -475,7 +477,7 @@ Under the supervision of **Puan Azariah binti Ahmad** (*Ketua Bahagian* / *Penol
 
 ### 2.3.6 Bahagian Rangkaian Perpustakaan
 
-Under Encik Ahmad Zaini Effandy, Mat Yusop, *Ketua Bahagian* / *Penolong Pustakawan*, *Gred S6*, of *Bahagian Rangkaian Perpustakaan*, is providing the regional branch library network across all the five administrative districts in Penang to help the citizens who are far away from Seberang Jaya. According to the official administrative publication (Perbadanan Perpustakaan Awam Pulau Pinang, 2024), transport vans are coming to the regional centres every week to bring new boxes of books from HQ to the regional branches, whereby the patrons are finding new books on the shelves each time they are visiting. In addition to the permanent branch facilities such as Penanti, Bertam and Pekan Bagan Ajam, the division is also sending mobile reading vehicles to the rural villages and primary schools for the ease of borrowing books by children. The vehicles are covering the large Mobile Library Bus and the MOBBY Van, which are transporting storybooks, educational games and digital tablets for the children.
+Under Encik Ahmad Zaini Effandy bin Mat Yusop, *Ketua Bahagian* / *Penolong Pustakawan*, *Gred S6*, of *Bahagian Rangkaian Perpustakaan*, is providing the regional branch library network across all the five administrative districts in Penang to help the citizens who are far away from Seberang Jaya. According to the official administrative publication (Perbadanan Perpustakaan Awam Pulau Pinang, 2024), transport vans are coming to the regional centres every week to bring new boxes of books from HQ to the regional branches, whereby the patrons are finding new books on the shelves each time they are visiting. In addition to the permanent branch facilities such as Penanti, Bertam and Pekan Bagan Ajam, the division is also sending mobile reading vehicles to the rural villages and primary schools for the ease of borrowing books by children. The vehicles are covering the large Mobile Library Bus and the MOBBY Van, which are transporting storybooks, educational games and digital tablets for the children.
 
 ## 2.4 Student’s Assigned Departments and Units
 
@@ -573,7 +575,7 @@ Through the counting of incoming book deliveries and recording of the batch data
 
 #### 3.2.2.1 Bibliographic Cataloging and Koha ILS Training
 
-On Wednesday, 29 July 2026 (Day 3), I was starting my work at 8.26 in the morning, on the transition to *Unit Pendokumentasian dan Teknikal*, under the guidance of Senior Library Assistant **Puan Hasliza binti Abd Majid**, for the learning of cataloging in the Koha integrated library system (Koha Community, 2024), until the end of my working time at 5.33 in the evening. The guidance of the senior staff is carefully giving me the official three pages internal manual, which is *Panduan untuk Mengkatalog Bahan (Buku)*, whereby the first page is presented in **Figure 8** and the whole guide is attached in **Appendix B**. The handbook is specifying the exact standards of formatting MARC 21 (Library of Congress, 2020) along with the rules of Resource Description and Access (American Library Association, 2013), from the leader field 000 to the item entry 950, which involves the content, media and carrier tags 336, 337 and 338, including the mandatory procedure of uploading the book cover pictures into Koha after the saving of each record. The consistency of tagging is maintaining a clean database. Under the direct guidance of her, I was doing the copy and original cataloging for the five new batches of books, as listed below.
+On Wednesday, 29 July 2026 (Day 3), I was starting my work at 8.26 in the morning, on the transition to *Unit Pendokumentasian dan Teknikal*, under the guidance of Senior Library Assistant **Puan Hasliza binti Abd Majid**, for the learning of cataloging in the Koha integrated library system (Koha Community, 2024), until the end of my working time at 5.33 in the evening. The guidance of the senior staff is carefully giving me the official three pages internal manual, which is *Panduan untuk Mengkatalog Bahan (Buku)*, whereby the first page is presented in **Figure 8** and the whole guide is attached in **Appendix D**. The handbook is specifying the exact standards of formatting MARC 21 (Library of Congress, 2020) along with the rules of Resource Description and Access (American Library Association, 2013), from the leader field 000 to the item entry 950, which involves the content, media and carrier tags 336, 337 and 338, including the mandatory procedure of uploading the book cover pictures into Koha after the saving of each record. The consistency of tagging is maintaining a clean database. Under the direct guidance of her, I was doing the copy and original cataloging for the five new batches of books, as listed below.
 
 1. *Bad Badger, A Love Story* by Maryrose Wood, local children fiction, under the call number K WOO.
 2. *101 Tentang Bangsa Melayu* by Izzuddin Al Jitrawiy under the **Dewey Decimal Classification** number 305.89923 IZZ (Dewey, 2011)
@@ -949,7 +951,7 @@ In the afternoon, our team was working on designing the official Integriti, Anti
 
 #### 3.2.8.2 Branch-Wide 360-Degree Field Capture, Photo Sphere Viewer v5 Development and Final Presentation (9 – 18 September 2026)
 
-From Wednesday, 9 September 2026, through to Friday, 18 September 2026 (Days 32 to 38 and our public holiday sprint), we, as a team of Rizq Syahmi bin Muhammad Fuad, Muhammad Aliff bin Md Khairani and I, were carrying out the continuous field photography, web programming and final delivery of the **PPAPP Branch Network 360-Degree Virtual Tour**, under Cik Norma binti Abdullah @ Omar (*Pustakawan*, *Gred S9*). Good habits were keeping our branch mapping to be accurate. We were installing our HUAWEI CV60 dual lens panoramic camera on a calibrated tripod at eye level, at each library site, whereby the blue automotive tape floor blueprint was guiding our shooting stops with X for the planned camera stations, / for the cleared nodes and \* (asterisk) for temporarily skipped angles, whilst the readers were remaining seated, as presented in **Figure 52**. The field trips were going very well.
+From Wednesday, 9 September 2026, through to Friday, 18 September 2026 (Days 32 to 38 and our public holiday sprint), we, as a team of Rizq Syahmi bin Muhammad Fuad, Muhammad Aliff bin Md Khairani and I, were carrying out the continuous field photography, web programming and final delivery of the **PPAPP 360-Degree Virtual Tour**, under Cik Norma binti Abdullah @ Omar (*Pustakawan*, *Gred S9*). Good habits were keeping our branch mapping to be accurate. We were installing our HUAWEI CV60 dual lens panoramic camera on a calibrated tripod at eye level, at each library site, whereby the blue automotive tape floor blueprint was guiding our shooting stops with X for the planned camera stations, / for the cleared nodes and \* (asterisk) for temporarily skipped angles, whilst the readers were remaining seated, as presented in **Figure 52**. The field trips were going very well.
 
 ![Figure 52: Projek Khas Camera Rig Equipment, Dual-Lens 360-Degree Optics, Eight-Step Workflow, and On-Site Blue Floor Tape Grid](../media/report-figures/projek-khas-equipment-rig-workflow.jpg)
 
@@ -981,11 +983,11 @@ For our web software architecture, the virtual tour application was avoiding the
 6. **PPAPP Lounge @ KOMTAR** - 12 interactive scene nodes
 7. **AEON Mall Bukit Mertajam** - 10 interactive scene nodes
 
-![Figure 54: PPAPP 360-Degree Branch Network Virtual Tour QR Access Card](../media/report-figures/ppapp_virtual_tour_card.png)
+![Figure 54: PPAPP 360-Degree Virtual Tour QR Access Card](../media/report-figures/ppapp_virtual_tour_card.png)
 
-*Figure 54: PPAPP 360-Degree Branch Network Virtual Tour QR Access Card*
+*Figure 54: PPAPP 360-Degree Virtual Tour QR Access Card*
 
-During the final two days at the headquarters, the team duties were moving cleanly from cross device testing to live evaluation and handing over of the repository. On Day 37 (Thursday, 17 September 2026, 8.55 AM to 6.00 PM), our team was checking up the navigation on desktop and smartphone browsers, while preparing for the live walkthrough of ours before Cik Norma binti Abdullah @ Omar in the meeting room. On Day 38 (Friday, 18 September 2026, 8.48 AM to 6.08 PM), as Cik Norma binti Abdullah @ Omar was not able to attend the presentation of ours because of other urgent matters, we, Rizq, Aliff and I, were presenting our live virtual tour walkthrough at 10.30 AM before Encik Syariful Nahar bin Mat Saad (*Pustakawan*, *Gred S10*) and the team of *Bahagian Teknologi Maklumat* (BTM). The evaluators were including Encik Hairul Fikri bin Omar, Puan Asmah binti Ahmad, Encik Zairul Iftarsani bin Zulkifle, Encik Johari bin Salleh, **Encik Mohd Fadly bin Mohd Ismail**, Encik Mohd Hafizal bin Khalid, Puan Irwani binti Ismail, Encik Riadinata Kursani bin Shozali and Encik Muhammad Amir Hafizi bin Zulkifly. Our demonstration to the IT team was warmly received. Immediately afterwards, we were giving the full access to the GitHub source code repository directly to PPAPP and Encik Zairul Iftarsani bin Zulkifle (*Juruteknik Komputer*, *Gred FT1*) whereby the internal staff of BTM are managing the updates of the scene by themselves after the end of our training.
+During the final two days at the headquarters, the team duties were moving cleanly from cross device testing to live evaluation and handing over of the repository. On Day 37 (Thursday, 17 September 2026, 8.55 AM to 6.00 PM), our team was checking up the navigation on desktop and smartphone browsers, while preparing for the live walkthrough of ours before Cik Norma binti Abdullah @ Omar in the meeting room. On Day 38 (Friday, 18 September 2026, 8.48 AM to 6.08 PM), as Cik Norma binti Abdullah @ Omar was not able to attend the presentation of ours because of other urgent matters, we, Rizq, Aliff and I, were presenting our live virtual tour walkthrough at 10.30 AM before Encik Syariful Nahar bin Mat Saad (*Pustakawan*, *Gred S10*) and the team of *Bahagian Teknologi Maklumat* (BTM). The evaluators were including Encik Hairul Fikri bin Omar, Puan Asmah binti Ahmad, Encik Zairul Iftarsani bin Zulkifle, Encik Johari bin Salleh, **Encik Mohd Fadly bin Mohd Ismail**, Encik Mohd Hafizal bin Khalid, Puan Irwani binti Ismail, Encik Riadinata Kursani bin Shozali and Encik Muhammad Amir Hafizi bin Zulkifly. Our demonstration to the IT team was warmly received. Immediately afterwards, we were giving the full access to the GitHub source code repository directly to PPAPP and Encik Zairul Iftarsani bin Zulkifle (*Juruteknik Komputer*, *Gred FT1*) whereby the internal staff of BTM are managing the updates of the scene by themselves after the end of our training, as shown in **Figure 55**.
 
 
 
@@ -1083,7 +1085,7 @@ In technical processing, the difference between the **Library of Congress Classi
 
 ### 4.3.1 Successful Projects
 
-The best achievement of the internship of mine was the planning, photographing and putting together of the **PPAPP Branch Network 360-Degree Virtual Tour**, together with the other fellow intern colleagues. Our final static web application is covering 422 interactive scene nodes and 594 custom markers in Seberang Jaya HQ and six regional branches, which are including Bertam, Jawi, Bukit Mertajam, AEON Mall Bukit Mertajam, PPAPP Lounge @ KOMTAR and Daerah Timur Laut. The live demonstrations are getting good commendations from **Encik Syariful Nahar bin Mat Saad** and *Bahagian Teknologi Maklumat* officers, after the full handover of the GitHub repository to **Encik Zairul Iftarsani bin Zulkifle**. Another achievement was the supporting of the 69th National Day literacy booths of Penang at Padang Kota Lama and UiTM Permatang Pauh, together with the hands-on workshops for children.
+The best achievement of the internship of mine was the planning, photographing and putting together of the **PPAPP 360-Degree Virtual Tour**, together with the other fellow intern colleagues. Our final static web application is covering 422 interactive scene nodes and 594 custom markers in Seberang Jaya HQ and six regional branches, which are including Bertam, Jawi, Bukit Mertajam, AEON Mall Bukit Mertajam, PPAPP Lounge @ KOMTAR and Daerah Timur Laut. The live demonstrations are getting good commendations from **Encik Syariful Nahar bin Mat Saad** and *Bahagian Teknologi Maklumat* officers, after the full handover of the GitHub repository to **Encik Zairul Iftarsani bin Zulkifle**. Another achievement was the supporting of the 69th National Day literacy booths of Penang at Padang Kota Lama and UiTM Permatang Pauh, together with the hands-on workshops for children.
 
 ### 4.3.2 Key Accomplishments
 
@@ -1166,7 +1168,7 @@ Together, the workstation SSD and Windows Defender remediation, expansion of Cop
 
 My eight weeks of industrial training in PPAPP, from 27 July to 18 September 2026, are marking a significant milestone in my academic studies and my eighteen year library career. Expanding professional horizons beyond the university campuses is happening through immersive public library fieldwork. Weekly rotation in the cataloging rooms, computer maintenance labs, frontline circulation counters, reference heritage archives, school outreach booths and PPAPP headquarters and regional branch libraries, were showing me about the delivering of inclusive access to readers of all generations by the public librarians. Clear standards are uniting the multi branch services in a clean way.
 
-A close comparison between the state public library services and my long term experience in **Perpustakaan Tun Abdul Razak** is increasing my respect for different user communities and collection mandates. Different models of public services are enhancing the professional judgment. My leadership in field photography and development for the 422-node **PPAPP Branch Network 360-Degree Virtual Tour**, across seven library locations, is proving the experienced library staff are bridging the MARC21 cataloging standards with modern web tools for the serving of communities in a creative way. Innovation is connecting the readers well.
+A close comparison between the state public library services and my long term experience in **Perpustakaan Tun Abdul Razak** is increasing my respect for different user communities and collection mandates. Different models of public services are enhancing the professional judgment. My leadership in field photography and development for the 422-node **PPAPP 360-Degree Virtual Tour**, across seven library locations, is proving the experienced library staff are bridging the MARC21 cataloging standards with modern web tools for the serving of communities in a creative way. Innovation is connecting the readers well.
 
 I am expressing my heartfelt gratitude to PPAPP Director **Puan Norlina binti Ahmad**, my main host supervisor **Cik Norma binti Abdullah @ Omar**, all the division mentors from PPAPP, Faculty Supervisor **Dr. Noryana binti Ahmad Khusaini**, Faculty Coordinator **Puan Anis Faradella binti Abdul Malik**, and the lecturers of the Faculty of Information Science, Universiti Teknologi MARA, for their consistent guidance during this placement. Mentors are encouraging a long term growth. With all these technical skills, insights of public engagement and lessons of leadership, we are improving my continuous service in university and community libraries, whereby I am continually applying this practical knowledge on a daily basis.
 
@@ -1202,7 +1204,7 @@ Universiti Teknologi MARA. (2025). *GUIDES IML310: Library fieldworks* (Version 
 
 ## APPENDIX A: Official Placement and Acceptance Letters
 
-This appendix documents the official university placement application and host institution acceptance letters confirming the student industrial training assignment at **Perbadanan Perpustakaan Awam Pulau Pinang (PPAPP)** from 27 July 2026 to 18 September 2026.
+Official university placement application and host institution acceptance letters confirming the student industrial training assignment at **Perbadanan Perpustakaan Awam Pulau Pinang (PPAPP)** from 27 July 2026 to 18 September 2026.
 
 ![Official PPAPP Acceptance Letter - Surat Akuan Penerimaan](../media/report-figures/appendix-a-surat-akuan-penerimaan.jpg)
 
@@ -1212,100 +1214,54 @@ This appendix documents the official university placement application and host i
 
 ---
 
-## APPENDIX B: Sample MARC21 Bibliographic and Holdings Records in Koha ILS
+## APPENDIX B: Eight-Week Industrial Training Rotational Schedule
 
-This appendix illustrates the bibliographic metadata structure and Koha ILS holdings parameters applied during technical processing in *Unit Pendokumentasian dan Teknikal*, as detailed in **Table B.1** and **Table B.2**.
+![Official PPAPP Practical Training Rotational Schedule](../media/report-figures/training-schedule.jpeg)
 
-### Table B.1: Sample Cataloged Titles Processed in Koha ILS
+---
 
-| Record No. | ISBN / Accession No. | Title & Author Statement | DDC Call No. & Sears Subject Heading | Processing & Branch Destination |
-| --- | --- | --- | --- | --- |
-| Title 01 | 978-1-4549-5345-6<br>Biblio 348230 (40975–40980) | *Bad Badger, A Love Story*<br>Maryrose Wood | K WOO<br>Children's stories, English | Cataloged in Koha ILS (6 copies); allocated to PUS, GT, JW, BT, BP and BM. |
-| Title 02 | 978-967-5140-38-9<br>31 copies | *101 Tentang Bangsa Melayu*<br>Izzuddin Al Jitrawiy | 305.89923 IZZ<br>Malays - Social life and customs | Cataloged in Koha ILS; allocated to HQ and regional branches. |
-| Title 03 | 978-983-52-2155-2<br>9 copies | *Guru Teknikal Berkualiti, Pemacu Transformasi TVET Negara*<br>Nur Shahirah Sini Mohd et al. | 607.1 NUR<br>Technical education - Malaysia | Cataloged in Koha ILS; allocated to HQ and district branches. |
-| Title 04 | 978-983-52-2016-6<br>18 copies | *Penubuhan Kerajaan di Malaysia, Konflik dan Penyelesaian*<br>Muhammad Fathi Yusof | 320.09595 MUH<br>Malaysia - Politics and government | Cataloged in Koha ILS; allocated to HQ and district branches. |
-| Title 05 | 978-967-446-469-1<br>12 copies | *Topeng Berdarah*<br>Saidee Nor Azam | F SAI<br>Malay fiction | Cataloged in Koha ILS; allocated to adult fiction collections. |
+## APPENDIX C: PPAPP Vision, Mission, Quality Policy and Client Charter
 
+The official corporate governance documents of **Perbadanan Perpustakaan Awam Pulau Pinang (PPAPP)** covering the state library corporation's Vision and Mission endorsed by Director **Puan Norlina binti Ahmad** (**Plate C.1**), the Quality Policy and Seven Measurable Quality Objectives dated 30 January 2023 (**Plate C.2**), and the **Client Charter** (*Piagam Pelanggan PPAPP*) specifying public service turnaround commitments (**Plate C.3**).
 
-### Table B.2: Standard MARC21 Fields Used at PPAPP
+![Official PPAPP Vision and Mission Statement](../media/report-figures/ppapp-visi-misi.jpg)
 
-| MARC21 Tag | Field Designation | Subfield Codes & PPAPP Data Encoding Convention |
-| --- | --- | --- |
-| 000 / 008 | Leader & Fixed-Length Data | Leader set to Full Level with `(i)`; field 008 specifies Date 1, country `my`, and language (`eng`, `may`, `chi`, `tam`). |
-| 020 | International Standard Book Number (ISBN) | `|a` 13-digit ISBN without hyphens (multiple 020 tags allowed per material). |
-| 040 | Cataloging Source | `|a` agency (`PPAPP`/`PNM`/`DLC`), `|b eng`, `|c` original agency, `|d PPAPP`, `|e rda`. |
-| 082 | Dewey Decimal Classification Number | Ind 2 (`0` for DLC only, `4` for non-DLC); `|a` DDC 23rd ed. number with Cutter code, `|2 23`. |
-| 090 | Local Call Number | Ind (`0, 0`); `|a` classification number matching tag `082`, `|b` 3-character author/Cutter code (with local prefixes such as `F` or `K`). |
-| 100 | Main Entry - Personal Name (Author) | Ind 1 (`0` direct order e.g. Malay names, `1` inverted Surname, Forename); `|c` title, `|d` dates, `|e author.` |
-| 245 | Title Statement | `|a` title proper, `|b` remainder of title (subtitle), `|c` statement of responsibility. |
-| 264 | Production, Publication, Distribution, Manufacture | Ind 2 (`1` publication `|a` place, `|b` publisher, `|c` year; `4` copyright `|c` year). |
-| 300 | Physical Description | `|a` pagination, `|b` illustrations, `|c` height in centimeters, `|e` accompanying material (e.g. `+ CD ROM`). |
-| 336 / 337 / 338 | RDA Content, Media & Carrier Types | `336`: `|a text |2 rdacontent`; `337`: `|a unmediated |2 rdamedia`; `338`: `|a volume |2 rdacarrier`. |
-| 490 / 830 | Series Statement & Added Entry | `490` (`Ind 1: 0`) series statement matching `830` (`Ind 2: 0`) series added entry. |
-| 600 / 650 / 651 | Subject Headings | `650` topical subject (`Ind 1/0` primary, `2/0` secondary; `|a` topic, `|v` form, `|x` general, `|z` place); `600` individual; `651` geographic. |
-| 700 / 710 | Added Entries (Personal & Corporate) | `700` secondary personal author (`Ind 0` direct, `1` inverted); `710` corporate or publisher name (`Ind 0`). |
-| 942 | Koha Classification & Item Type | `|2 Dewey Decimal Classification`, `|c` mandatory Koha item type (e.g. `Buku Pinjaman Dewasa`). |
-| 950 | Cataloger Audit Entry | Ind (`0, 0`); `|a` mandatory cataloger name. |
-| 952 | Koha Holdings and Item Data | Home/holding branch code (`PUS`, `GT`, `JW`, `BT`, `BP`, `BM`), accession barcode, call number, item type, loan status. |
+*Plate C.1: Official PPAPP Vision and Mission Statement (Visi & Misi PPAPP) Endorsed by Director Puan Norlina binti Ahmad*
 
-### B.1 Official PPAPP Cataloging Manual - Panduan untuk Mengkatalog Bahan (Buku)
+![Official PPAPP Quality Policy and Quality Objectives](../media/report-figures/ppapp-dasar-objektif-kualiti.jpg)
+
+*Plate C.2: Official PPAPP Quality Policy and Seven Measurable Quality Objectives (Dasar Kualiti & Objektif Kualiti, dated 30 January 2023)*
+
+![Official PPAPP Client Charter](../media/report-figures/ppapp-piagam-pelanggan.jpg)
+
+*Plate C.3: Official PPAPP Client Charter (Piagam Pelanggan PPAPP) Specifying Service Turnaround Standards*
+
+---
+
+## APPENDIX D: Sample MARC21 Bibliographic and Holdings Records in Koha ILS
+
+The bibliographic metadata structure and Koha ILS holdings parameters applied during technical processing in *Unit Pendokumentasian dan Teknikal*.
+
+### D.1 Official PPAPP Cataloging Manual - Panduan untuk Mengkatalog Bahan (Buku)
 
 The following three plates present the complete official internal cataloging guide used in *Unit Pendokumentasian dan Teknikal* for MARC21 and RDA data entry inside Koha ILS.
 
 ![PPAPP Cataloging Manual Page 1](../media/report-figures/ppapp-panduan-mengkatalog-manual.jpg)
-*Plate B.1: Panduan untuk Mengkatalog Bahan (Buku) - Page 1 (Leader, Control Fields 000–090, and Author Entry 100–110)*
+*Plate D.1: Panduan untuk Mengkatalog Bahan (Buku) - Page 1 (Leader, Control Fields 000–090, and Author Entry 100–110)*
 
 ![PPAPP Cataloging Manual Page 2](../media/report-figures/ppapp-panduan-mengkatalog-manual-page-2.jpg)
-*Plate B.2: Panduan untuk Mengkatalog Bahan (Buku) - Page 2 (Title, Imprint, Physical Description, RDA 336–338, and Series 490)*
+*Plate D.2: Panduan untuk Mengkatalog Bahan (Buku) - Page 2 (Title, Imprint, Physical Description, RDA 336–338, and Series 490)*
 
 ![PPAPP Cataloging Manual Page 3](../media/report-figures/ppapp-panduan-mengkatalog-manual-page-3.jpg)
-*Plate B.3: Panduan untuk Mengkatalog Bahan (Buku) - Page 3 (Notes, Subject Headings 600–651, Added Entries 700–950, and Koha Cover Image Upload Procedure)*
+*Plate D.3: Panduan untuk Mengkatalog Bahan (Buku) - Page 3 (Notes, Subject Headings 600–651, Added Entries 700–950, and Koha Cover Image Upload Procedure)*
 
 ---
 
-## APPENDIX C: Photographic Documentation of Technical and Community Activities
+## APPENDIX E: Photographic Documentation of Technical and Community Activities
 
 
 
-This appendix presents supplementary institutional documents, rotational schedules, participation certificates, promotional materials, and digital portal references that complement the 55 annotated figures already embedded inside Chapters 1 through 5 without repeating body photos.
-
-
-
-![Official PPAPP Practical Training Rotational Schedule](../media/report-figures/training-schedule.jpeg)
-
-*Plate C.1: Official PPAPP Eight-Week Industrial Training Rotational Schedule (Latihan Praktikal UiTM Siri 2, 27 July 2026 to 18 September 2026)*
-
-
-
-
-
-![Official PPAPP Vision and Mission Statement](../media/report-figures/ppapp-visi-misi.jpg)
-
-*Plate C.2: Official PPAPP Vision and Mission Statement (Visi & Misi PPAPP) Endorsed by Director Puan Norlina binti Ahmad*
-
-
-
-
-
-![Official PPAPP Quality Policy and Quality Objectives](../media/report-figures/ppapp-dasar-objektif-kualiti.jpg)
-
-*Plate C.3: Official PPAPP Quality Policy and Seven Measurable Quality Objectives (Dasar Kualiti & Objektif Kualiti, dated 30 January 2023)*
-
-
-
-
-
-![Official PPAPP Client Charter](../media/report-figures/ppapp-piagam-pelanggan.jpg)
-
-*Plate C.4: Official PPAPP Client Charter (Piagam Pelanggan PPAPP) Specifying Service Turnaround Standards*
-
-
-
-
-
-![Historic Penang Town Hall and Farquhar Street Library Site](../media/report-figures/farquhar-street-george-town.jpg)
-
-*Plate C.5: Historic Penang Town Hall Heritage Facade along Farquhar Street in George Town, Reflecting the Early Roots of Public Library History in Penang*
+Participation certificates and community event promotional materials.
 
 
 
@@ -1313,7 +1269,7 @@ This appendix presents supplementary institutional documents, rotational schedul
 
 ![Malaysia QuranHour 2026 Certificate of Participation](../media/report-figures/sijil-quranhour-2026.jpg)
 
-*Plate C.6: Official Malaysia #QuranHour 2026 Certificate of Participation (Sijil Penyertaan, 28 August 2026) Awarded to Muhamad Nasrul Bin Hussain*
+*Plate E.1: Official Malaysia #QuranHour 2026 Certificate of Participation (Sijil Penyertaan, 28 August 2026) Awarded to Muhamad Nasrul Bin Hussain*
 
 
 
@@ -1321,15 +1277,7 @@ This appendix presents supplementary institutional documents, rotational schedul
 
 ![Pertandingan Mewarna Kanak-Kanak Ambang Merdeka Promotional Poster](../media/report-figures/appendix-poster-mewarna-merdeka.jpg)
 
-*Plate C.7: Official Pertandingan Mewarna Kanak-Kanak Promotional Poster for Karnival Ambang Merdeka Sahabat MADANI at UiTM Permatang Pauh (29 August 2026)*
-
-
-
-
-
-![HUB DIGITAL PPAPP Electronic Databases Directory Display](../media/report-figures/appendix-hub-digital-ppapp.jpg)
-
-*Plate C.8: HUB DIGITAL @ PPAPP Electronic Databases and Digital Portal Directory Wall Display at PPAPP @ Bertam*
+*Plate E.2: Official Pertandingan Mewarna Kanak-Kanak Promotional Poster for Karnival Ambang Merdeka Sahabat MADANI at UiTM Permatang Pauh (29 August 2026)*
 
 
 
@@ -1337,15 +1285,15 @@ This appendix presents supplementary institutional documents, rotational schedul
 
 
 
-## APPENDIX D: Project Portfolio: PPAPP Branch Network 360-Degree Virtual Tour
+## APPENDIX F: Project Portfolio: PPAPP 360-Degree Virtual Tour
 
-This appendix presents the project documentation, technical specifications and deliverables for the **PPAPP Branch Network 360-Degree Virtual Tour**, developed as the culminating team project by **Muhamad Nasrul Bin Hussain** (Group Leader), **Rizq Syahmi bin Muhammad Fuad** and **Muhammad Aliff bin Md Khairani** during Weeks 7 and 8 (`8 – 18 September 2026`).
+Project documentation, technical specifications and deliverables for the **PPAPP 360-Degree Virtual Tour**, developed as the culminating team project by **Muhamad Nasrul Bin Hussain** (Group Leader), **Rizq Syahmi bin Muhammad Fuad** and **Muhammad Aliff bin Md Khairani** during Weeks 7 and 8 (`8 – 18 September 2026`).
 
-### Table D.1: PPAPP Branch Network 360-Degree Virtual Tour Technical Specifications
+### Table F.1: PPAPP 360-Degree Virtual Tour Technical Specifications
 
 | Project Parameter | Technical Specification & Deliverable Detail |
 | --- | --- |
-| Project Title | PPAPP Branch Network 360-Degree Virtual Tour (Lawatan Maya 360° Rangkaian Perpustakaan PPAPP) |
+| Project Title | PPAPP 360-Degree Virtual Tour |
 | Project Team & Role Distribution | • **Muhamad Nasrul Bin Hussain (Group Leader):** Core 360° web framework architecture (`Photo Sphere Viewer v5` & `Three.js`), shared **GitHub** repository setup, and **GitHub Pages** deployment.<br>• **Rizq Syahmi bin Muhammad Fuad:** On-site **HUAWEI CV60** `360°` panoramic photography capture across branches and project **storyboard** / spatial navigation sequence planning.<br>• **Muhammad Aliff bin Md Khairani:** **2D photography** for clickable hotspot cards (`<custom-marker>`) and visual **UI decoration** elements. |
 | Overall Project Supervisor | Cik Norma binti Abdullah @ Omar (Pustakawan, Gred S9) |
 | BTM Technical & Handover Panel | Encik Syariful Nahar bin Mat Saad (Pustakawan, Gred S10), Encik Hairul Fikri bin Omar (Penolong Pegawai Teknologi Maklumat, Gred FA5), Puan Asmah binti Ahmad (Ketua Bahagian / Penolong Pegawai Teknologi Maklumat, Gred FA6 TBK1), Encik Zairul Iftarsani bin Zulkifle (Juruteknik Komputer, Gred FT1) & All Bahagian Teknologi Maklumat (BTM) Staff |
@@ -1359,15 +1307,98 @@ This appendix presents the project documentation, technical specifications and d
 
 ---
 
-## APPENDIX E: Complete Signed Practical Training Logbook
+## APPENDIX G: Daily Attendance Verification Records (TimeTec HR)
+
+Eight-week daily digital attendance record captured via the **TimeTec HR** mobile application from **27 July 2026 to 18 September 2026**, summarized in **Table G.1** and visually evidenced in **Plate G.1** through **Plate G.8**.
+
+### Table G.1: Daily Attendance Verification Summary (TimeTec HR, Weeks 1–8)
+
+| Day & Date | Clock-In | Clock-Out | Location | Assigned Unit / Activity |
+| --- | --- | --- | --- | --- |
+| Day 1 (27/07/2026, Mon) | None (App Setup) | 05.32 PM | PUSAT (HQ) | Orientation & Unit Perolehan Koleksi |
+| Day 2 (28/07/2026, Tue) | 08.27 AM | 05.33 PM | PUSAT (HQ) | Unit Perolehan Koleksi (QA Inspection) |
+| Day 3 (29/07/2026, Wed) | 08.26 AM | 05.33 PM | PUSAT (HQ) | Unit Pendokumentasian dan Teknikal |
+| Day 4 (30/07/2026, Thu) | 08.26 AM | 05.45 PM | PUSAT (HQ) | Unit Pendokumentasian dan Teknikal (Koha) |
+| Day 5 (31/07/2026, Fri) | 08.26 AM | 05.31 PM | PUSAT (HQ) | Unit Pendokumentasian dan Teknikal (End-Processing) |
+| Day 6 (03/08/2026, Mon) | 08.26 AM | 05.32 PM | PUSAT (HQ) | Bahagian Teknologi Maklumat (EMS & Laptops) |
+| Day 7 (04/08/2026, Tue) | 08.25 AM | 05.38 PM | PUSAT (HQ) | BTM (Board Meeting AV & PC Maintenance) |
+| Day 8 (05/08/2026, Wed) | 08.21 AM | 06.03 PM | PUSAT (HQ) | BTM (Windows 11 Pro & Koha Provisioning) |
+| Day 9 (06/08/2026, Thu) | 08.23 AM | 05.58 PM | PUSAT (HQ) | BTM (Hardware Upgrades, Acronis & Cat6 Cabling) |
+| Day 10 (07/08/2026, Fri) | 08.26 AM | 06.00 PM | PUSAT (HQ) | BTM (PC Audit Toolkit & Legacy PC Prep) |
+| Day 11 (10/08/2026, Mon) | 08.41 AM | 05.45 PM | PUSAT (HQ) | Unit Sirkulasi (Closed-Day DDC 600 Shelf-Reading) |
+| Day 12 (11/08/2026, Tue) | 08.30 AM | 06.01 PM | PUSAT (HQ) | Unit Sirkulasi (Self-Check & Whytehouse Tour AV) |
+| Day 13 (12/08/2026, Wed) | 07.51 AM | 06.01 PM | LUAR / PUSAT | SK Permatang Pasir Outreach & HQ Book Drop |
+| Day 14 (13/08/2026, Thu) | 08.26 AM | 06.01 PM | PUSAT (HQ) | Unit Sirkulasi (Series Lending & Account Quotas) |
+| Day 15 (14/08/2026, Fri) | 08.29 AM | 06.01 PM | PUSAT (HQ) | Unit Rujukan (Clippings & Microfilm Archives) |
+| Day 16 (15/08/2026, Sat) | 08.53 AM | 06.00 PM | PUSAT (HQ) | Unit Sirkulasi & Perpustakaan Kanak-Kanak |
+| Day 17 (18/08/2026, Tue) | 08.59 AM | 06.01 PM | LUAR / SPT | Rumah Buku Check & PPAPP @ Penanti |
+| Day 18 (19/08/2026, Wed) | 08.00 AM | 06.01 PM | PUSAT / ALMA | SK Macang Bubok Outreach & AEON Mall Alma |
+| Day 19 (20/08/2026, Thu) | 08.57 AM | 06.01 PM | DTG | PPAPP @ Digital Tasek Gelugor |
+| Day 20 (21/08/2026, Fri) | 08.54 AM | 06.01 PM | PBA | PPAPP @ Pekan Bagan Ajam |
+| Day 21 (22/08/2026, Sat) | 08.56 AM | 06.04 PM | BT | PPAPP @ Bertam |
+| Public Holiday (25/08/2026, Tue) | - | - | - | Maulidur Rasul (No Duty Scheduled) |
+| Day 22 (26/08/2026, Wed) | 08.56 AM | 06.00 PM | PUSAT (HQ) | Unit Gerakan Literasi (PPKI Visit & Snoezelen) |
+| Day 23 (27/08/2026, Thu) | 08.50 AM | 06.01 PM | PUSAT (HQ) | UGL (AI-Assisted Merdeka Photo Booth Props) |
+| Day 24 (28/08/2026, Fri) | 08.55 AM | 06.00 PM | PUSAT (HQ) | Malaysia #QuranHour & Ambang Merdeka Prep |
+| Day 25 (29/08/2026, Sat) | 08.50 AM | 06.01 PM | LUAR | Karnival Ambang Merdeka @ UiTM Permatang Pauh |
+| Day 26 (30/08/2026, Sun) | 08.57 AM | 06.00 PM | PUSAT (HQ) | Perpustakaan Kanak-Kanak (Merdeka Programme) |
+| Day 27 (31/08/2026, Mon) | 05.53 AM | 03.00 PM | LUAR | Penang State 69th National Day @ Padang Kota Lama |
+| Day 28 (03/09/2026, Thu) | 08.56 AM | 06.07 PM | PUSAT (HQ) | Tadika Visit, E-Sport Zone & Koha Counter |
+| Day 29 (04/09/2026, Fri) | 08.53 AM | 06.03 PM | GT | PPAPP Lounge @ KOMTAR |
+| Day 30 (05/09/2026, Sat) | 08.43 AM | 06.05 PM | GT | PPAPP @ Daerah Timur Laut |
+| Day 31 (08/09/2026, Tue) | 08.56 AM | 06.00 PM | PUSAT (HQ) | Projek Khas (Proposal, Posters & Rig Calibration) |
+| Day 32 (09/09/2026, Wed) | 08.50 AM | 06.00 PM | BT | Projek Khas (PPAPP @ Bertam 360° Capture) |
+| Day 33 (10/09/2026, Thu) | 08.55 AM | 06.01 PM | JW | Projek Khas (PPAPP @ Jawi 360° Capture) |
+| Day 34 (11/09/2026, Fri) | 08.53 AM | 06.16 PM | BM / ALMA | Projek Khas (Bukit Mertajam & AEON Alma Capture) |
+| Day 35 (12/09/2026, Sat) | 08.45 AM | 06.01 PM | GT | Projek Khas (KOMTAR & Daerah Timur Laut Capture) |
+| Day 36 (15/09/2026, Tue) | 08.31 AM | 06.01 PM | PUSAT (HQ) | Projek Khas (Seberang Jaya HQ 360° Mapping) |
+| Day 37 (17/09/2026, Thu) | 08.55 AM | 06.00 PM | PUSAT (HQ) | Projek Khas (Cross-Browser Testing & Rehearsal) |
+| Day 38 (18/09/2026, Fri) | 08.48 AM | 06.08 PM | PUSAT (HQ) | Final Presentation & GitHub Source Handover to BTM |
+| **Total (Weeks 1–8)** | **38 Days** | **304 Hours** | **All** | **304 Total Documented Fieldwork & Project Hours** |
+
+![TimeTec HR Attendance Week 1](../media/report-figures/attendance-week-01.jpg)
+
+*Plate G.1: TimeTec HR Digital Attendance Records - Week 1 (27 - 31 July 2026, Days 1 - 5)*
+
+![TimeTec HR Attendance Week 2](../media/report-figures/attendance-week-02.jpg)
+
+*Plate G.2: TimeTec HR Digital Attendance Records - Week 2 (3 - 7 August 2026, Days 6 - 10)*
+
+![TimeTec HR Attendance Week 3](../media/report-figures/attendance-week-03.jpg)
+
+*Plate G.3: TimeTec HR Digital Attendance Records - Week 3 (10 - 15 August 2026, Days 11 - 16)*
+
+![TimeTec HR Attendance Week 4](../media/report-figures/attendance-week-04.jpg)
+
+*Plate G.4: TimeTec HR Digital Attendance Records - Week 4 (18 - 22 August 2026, Days 17 - 21)*
+
+![TimeTec HR Attendance Week 5](../media/report-figures/attendance-week-05.jpg)
+
+*Plate G.5: TimeTec HR Digital Attendance Records - Week 5 (26 - 30 August 2026, Days 22 - 26)*
+
+![TimeTec HR Attendance Week 6](../media/report-figures/attendance-week-06.jpg)
+
+*Plate G.6: TimeTec HR Digital Attendance Records - Week 6 (31 August - 5 September 2026, Days 27 - 30)*
+
+![TimeTec HR Attendance Week 7](../media/report-figures/attendance-week-07.jpg)
+
+*Plate G.7: TimeTec HR Digital Attendance Records - Week 7 (8 - 12 September 2026, Days 31 - 35)*
+
+![TimeTec HR Attendance Week 8](../media/report-figures/attendance-week-08.jpg)
+
+*Plate G.8: TimeTec HR Digital Attendance Records - Week 8 (15 - 18 September 2026, Days 36 - 38)*
+
+---
+
+## APPENDIX H: Practical Training Logbook
 
 
 
-This appendix is reserved for attaching the complete, signed eight-week **IML310** Practical Training Log Book covering **27 July 2026 to 18 September 2026** (`38` official working days / `304.0` hours plus `10.0` Malaysia Day coding sprint hours = `314.0` total hours across `43` scanned pages).
+This appendix is reserved for attaching the complete, signed eight-week **IML310** Practical Training Log Book covering **27 July 2026 to 18 September 2026** (`38` official working days / `304` hours across `43` scanned pages). Daily digital attendance timestamps and **TimeTec HR** verification screenshots are documented in **APPENDIX G** (**Table G.1** and **Plate G.1** through **Plate G.8**).
 
 
 
-### Table E.1: Official Practical Training Logbook Attachment Summary
+### Table H.1: Official Practical Training Logbook Attachment Summary
 
 | Attachment Field | Specification |
 | --- | --- |
@@ -1378,8 +1409,8 @@ This appendix is reserved for attaching the complete, signed eight-week **IML310
 | Primary Industry Supervisor | Cik Norma binti Abdullah @ Omar (Pustakawan, Gred S9) |
 | Scanned PDF Source | `D:\GitHub\uitm-course\IML310-backup\scanned_logbook\scanned-logbook.pdf` (`43 Pages`) |
 | Digital Logbook Source | `logbooks/IML310-Complete-Logbook-Muhamad-Nasrul.docx` |
-| Attachment Status | Companion signed and PPAPP-stamped PDF attachment (43 pages) appended immediately after this Appendix E divider sheet during final binding |
+| Attachment Status | Companion signed and PPAPP-stamped PDF attachment (43 pages) appended immediately after this Appendix H divider sheet during final binding |
 
 
 
-Note: The complete physically signed and PPAPP-stamped 43-page Practical Training Log Book covering 27 July 2026 to 18 September 2026 is compiled separately and appended immediately after this Appendix E divider sheet in the final bound submission.
+Note: The complete physically signed and PPAPP-stamped 43-page Practical Training Log Book covering 27 July 2026 to 18 September 2026 is compiled separately and appended immediately after this Appendix H divider sheet in the final bound submission.
