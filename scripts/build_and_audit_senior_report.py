@@ -852,21 +852,20 @@ def build_senior_report():
         "any entrance fees.\n"
     )
     md.append(
-        "This institution is carrying a rich history that was beginning in 1816 when British officers were opening the Prince of Wales Island Library "
-        "along Farquhar Street in George Town. It is older than two centuries. During those early colonial days, Farquhar Street was serving as the main "
-        "educational road on the island, situated right next to the historic Penang Free School building and St. George Church where community leaders "
-        "were keeping their earliest book collections.\n"
+        "This institution is carrying a rich history that was beginning in October 1816 when British officers were founding the Prince of Wales Island Library "
+        "in Penang before opening it to the public in January 1817. It is older than two centuries. While wartime losses left the earliest site "
+        "unconfirmed, this colonial subscription collection was serving as the earliest English language public library in Malaysia.\n"
     )
     md.append(
         "As more books were arriving over the decades, the library was shifting to several prominent heritage buildings around George Town to give the public "
         "better reading spaces. These new locations were helping the collection grow. From 1883 until 1905, the library was operating inside the beautiful "
-        "Victorian Penang Town Hall facing the green Esplanade field, before moving into premises near the Supreme Court on Light Street where it was serving "
-        "readers for nearly seventy years.\n"
+        "Victorian Penang Town Hall facing the green Esplanade field, before moving inside the upper wing of the Supreme Court building facing Farquhar Street and Light Street where it was serving "
+        "readers for sixty seven years.\n"
     )
     md.append(
         "In 1972, state leaders were moving the library into the newly built Dewan Sri Pinang near the coast. That was a big milestone for public readers. "
-        "Soon after that in 1973, Penang state leaders were passing the PPAPP Enactment, which was officially creating PPAPP "
-        "as a modern statutory body. Finally, administrators were building the large central HQ in Seberang Jaya so delivery vans are transporting books "
+        "Soon after that, Penang state leaders passed the PPAPP Enactment 1972, officially creating PPAPP "
+        "as a modern statutory body in January 1973 based at Dewan Sri Pinang until the 1990s. Finally, administrators relocated the large central HQ to Seberang Jaya so delivery vans are transporting books "
         "easily across all five districts on both island and mainland.\n"
     )
 

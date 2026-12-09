@@ -130,8 +130,8 @@
 ### Day 14: 13/08/2026 (Thursday)
 - **DATE:** `13/08/2026`
 - **EXACT NATURE OF WORK DONE:**  
-  On Thursday, I was working in the IT software lab developing the Luna Dashboard with Encik Hairul Fikri. We were writing database queries for pulling daily library facts, including gate visitor numbers, book checkout totals and computer usage. I was designing webpage cards and bar charts using HTML and CSS so managers can see daily library activity at a glance.
-- **SUPERVISORS REMARKS:** *(Verified & Signed - Encik Hairul Fikri Bin Omar / Official Chop)*
+  On Thursday morning, I was receiving new book delivery crates at Unit Sirkulasi & Rujukan sent down from Unit Pendokumentasian dan Teknikal. I was verifying barcode accession numbers in Koha and was attaching protective plastic covers to books. Next, I was arranging new fiction and non-fiction titles on display stands near the main entrance so readers notice fresh arrivals immediately.
+- **SUPERVISORS REMARKS:** *(Verified & Signed - Cik Ummil Khairiah binti Azhar / Official Chop)*
 
 ### Day 15: 14/08/2026 (Friday)
 - **DATE:** `14/08/2026`

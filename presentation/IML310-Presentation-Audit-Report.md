@@ -31,7 +31,7 @@
 - **Excellent Target (9–10/10):** *"Complete info with extra effort and creativity"*
 - **Audit Assessment:** **9.0 / 10 (Excellent)**
 - **Evidence Observed:**
-  - **Slide 3:** Covers 1816 Prince of Wales Island Library heritage, Penang Enactment No. 2 of 1972 (effective Jan 1973), Seberang Jaya HQ hours, Penang2030 vision, Koha ILS/WebOPAC/u-Pustaka/eBayar/Mobile Bus/MOBBY, and the 2023 Client Charter KPIs (3-minute loan, 10-minute registration) displayed as high-contrast Metro KPI tiles alongside HQ photography.
+  - **Slide 3:** Covers 1816–1817 Prince of Wales Island Library heritage, Penang Enactment No. 2 of 1972 (effective Jan 1973), Seberang Jaya HQ hours, Penang2030 vision, Koha ILS/WebOPAC/u-Pustaka/eBayar/Mobile Bus/MOBBY, and the 2023 Client Charter KPIs (3-minute loan, 10-minute registration) displayed as high-contrast Metro KPI tiles alongside HQ photography.
   - **Slide 4:** Covers Board Chairman YB Dato' Dr. Mohamad bin Abdul Hamid, Director Puan Norlina binti Ahmad, all six operating divisions (`BKP`, `BPPK`, `BPP`, `BTM`, `BPPM`, `Rangkaian`) with division heads, and the official `PPAPP_Organization_Chart_Combined.jpg`.
 - **Minor Gap:** None critical. Visually complete and accurate against Chapter 2 of the report.
 
@@ -96,7 +96,7 @@ Measured programmatically from `presentation/IML310-Presentation-Deck.pptx` and 
 
 - **Verified Accurate:**
   - Student details: Muhamad Nasrul Bin Hussain, `2024620964`, `KCDIM1445E`, `CDIM144`, 18 years at UiTM PTAR Pulau Pinang (since May 2008).
-  - Supervisors: Puan Norlina binti Ahmad (Director, Gred S12), Cik Norma binti Abdullah @ Omar (Gred S9), Dr. Noryana binti Ahmad Khusaini, Puan Anis Faradella binti Abdul Malik.
+  - Supervisors: Puan Norlina binti Ahmad (Director, Gred S12), Cik Norma binti Abdullah @ Omar (Gred S9), Dr. Noryana binti Ahmad Khusaini.
   - Placement dates: 27 July – 18 September 2026 (8 weeks), Penang Enactment No. 2 of 1972 (Jan 1973), Client Charter KPIs (3 min / 10 min).
   - Operational metrics: `1,300` inspected volumes (`BPPK.BRG.01/5`), `76` Koha copies, `72` microfilm reels, `195` pupils at SK Permatang Pasir.
   - Special Project metrics: `422` nodes (`5376 × 2688`), `594` custom markers, `7` locations (`HQ 151, DTL 101, Bertam 72, Jawi 57, BM 19, KOMTAR 12, AEON 10`), Photo Sphere Viewer v5 + Three.js ES Modules, GitHub handover to Encik Zairul Iftarsani.

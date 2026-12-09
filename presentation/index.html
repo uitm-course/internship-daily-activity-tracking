@@ -1,0 +1,1800 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IML310 Individual Presentation - Muhamad Nasrul Bin Hussain</title>
+  <!-- Metro UI CSS v4 & Metro Icon Font CDN + Self-Contained Offline Fallback -->
+  <link rel="stylesheet" href="https://cdn.korzh.com/metroui/v4/css/metro-all.min.css" />
+  <link rel="stylesheet" href="https://cdn.metroui.org.ua/current/icons.css" />
+  <style>
+    :root {
+      --metro-black: #111111;
+      --metro-dark: #1d1d1d;
+      --metro-light: #f4f4f4;
+      --metro-white: #ffffff;
+      --metro-ink: #222222;
+      --metro-muted: #666666;
+      --metro-border: #d6d6d6;
+      --metro-cobalt: #0050ef;
+      --metro-blue: #2d89ef;
+      --metro-cyan: #1ba1e2;
+      --metro-teal: #00aba9;
+      --metro-emerald: #008a00;
+      --metro-crimson: #a20025;
+      --metro-amber: #f0a30a;
+      --metro-orange: #fa6800;
+      --metro-indigo: #6a00ff;
+      --issue-bg: #fdf2f2;
+      --sol-bg: #f0faf0;
+      --amber-bg: #fff8e1;
+      --slide-w: 1280px;
+      --slide-h: 720px;
+    }
+
+    * { box-sizing: border-box; border-radius: 0 !important; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      background: #0a0a0a;
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+      overflow: hidden;
+      color: var(--metro-ink);
+    }
+
+    /* Viewport & 16:9 Stage Scaling */
+    .deck-viewport {
+      position: relative;
+      width: 100vw;
+      height: calc(100vh - 46px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      background: #0a0a0a;
+    }
+
+    .slide-stage {
+      width: var(--slide-w);
+      height: var(--slide-h);
+      position: relative;
+      transform-origin: center center;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.75);
+      background: var(--metro-light);
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+
+    .slide {
+      display: none;
+      width: 100%;
+      height: 100%;
+      position: relative;
+      flex-direction: column;
+    }
+    .slide.active { display: flex; }
+
+    /* Metro Chrome (Light Content Slides) */
+    .m-header {
+      height: 88px;
+      background: var(--metro-dark);
+      color: var(--metro-white);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 44px;
+      border-bottom: 6px solid var(--accent, var(--metro-cobalt));
+      flex-shrink: 0;
+    }
+    .m-header h1 {
+      margin: 0;
+      font-size: 27px;
+      font-weight: 700;
+      letter-spacing: -0.2px;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .m-badge {
+      background: var(--accent, var(--metro-cobalt));
+      color: #fff;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 11px 22px;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .m-tile-head {
+      padding: 10px 18px;
+      color: #fff;
+      font-size: 17px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .m-tile-head [class*="mif-"] {
+      font-size: 23px;
+      line-height: 1;
+    }
+    .mif-lead { margin-right: 6px; vertical-align: -1px; }
+
+    .m-body {
+      flex: 1;
+      min-height: 0;
+      padding: 24px 44px 18px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .m-footer {
+      height: 36px;
+      background: var(--metro-white);
+      border-top: 1px solid var(--metro-border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 44px 0 0;
+      font-size: 12px;
+      color: var(--metro-muted);
+      flex-shrink: 0;
+    }
+    .m-footer-left {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      height: 100%;
+    }
+    .m-footer-strip {
+      width: 16px;
+      height: 100%;
+      background: var(--accent, var(--metro-cobalt));
+    }
+    .m-footer-num {
+      font-weight: 700;
+      color: var(--metro-dark);
+    }
+    .dark-slide-num {
+      position: absolute;
+      right: 44px;
+      bottom: 12px;
+      font-size: 12px;
+      font-weight: 700;
+      color: #9ca3af;
+      letter-spacing: 0.4px;
+    }
+
+    /* Metro Tiles & Cards */
+    .m-tile {
+      background: var(--metro-white);
+      border: 1px solid var(--metro-border);
+      display: flex;
+      flex-direction: column;
+    }
+    .m-tile-body {
+      padding: 14px 18px;
+      flex: 1;
+    }
+    .m-accent-left {
+      border-left: 10px solid var(--accent, var(--metro-cobalt));
+    }
+
+    ul.m-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    ul.m-list li {
+      font-size: 16.5px;
+      line-height: 1.38;
+      color: var(--metro-ink);
+    }
+    ul.m-list li strong {
+      color: var(--lead-color, var(--metro-cobalt));
+    }
+    ul.m-list li::before {
+      content: "▪ ";
+      color: var(--lead-color, var(--metro-cobalt));
+      font-weight: 700;
+    }
+    ul.m-list.no-bullet li::before {
+      content: none;
+    }
+    .mission-icon {
+      width: 28px;
+      height: 28px;
+      background: var(--metro-teal);
+      color: #fff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      flex-shrink: 0;
+    }
+
+    /* Media Tile */
+    .m-photo-tile {
+      background: var(--metro-white);
+      border: 1px solid var(--metro-border);
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      min-height: 0;
+      overflow: hidden;
+    }
+    .m-photo-wrap {
+      flex: 1;
+      min-height: 0;
+      padding: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      background: #fff;
+    }
+    .m-photo-wrap img {
+      max-width: 100%;
+      max-height: 100%;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      display: block;
+    }
+    .m-photo-cap {
+      background: var(--cap-bg, var(--metro-dark));
+      color: #fff;
+      padding: 8px 14px;
+      font-size: 12.5px;
+      flex-shrink: 0;
+    }
+
+    /* Grid Layouts */
+    .grid-2 { display: grid; grid-template-rows: minmax(0, 1fr); gap: 22px; height: 100%; min-height: 0; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: minmax(0, 1fr); gap: 20px; height: 100%; min-height: 0; }
+    .grid-4x2 { display: grid; grid-template-columns: repeat(4, 1fr); grid-template-rows: repeat(2, minmax(0, 1fr)); gap: 18px; height: 100%; min-height: 0; }
+    .grid-2 > div, .grid-3 > div { min-height: 0; }
+
+    /* Dark Metro Start Slides (1, 8, 15) */
+    .slide-dark {
+      background: var(--metro-black);
+      color: #fff;
+      padding: 46px 64px;
+      position: relative;
+    }
+    .dark-rail-1 { position: absolute; left: 0; top: 0; bottom: 0; width: 20px; background: var(--rail-a, var(--metro-cyan)); }
+    .dark-rail-2 { position: absolute; left: 20px; top: 0; bottom: 0; width: 8px; background: var(--rail-b, var(--metro-cobalt)); }
+
+    /* Week Tile */
+    .week-tile {
+      display: flex;
+      flex-direction: column;
+      border: 2px solid var(--wk-col);
+      background: #fff;
+      min-height: 0;
+      height: 100%;
+    }
+    .week-tile-head {
+      background: var(--wk-col);
+      color: #fff;
+      padding: 10px 13px;
+      font-size: 14.5px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .week-tile-meta {
+      background: #f3f6fa;
+      border-bottom: 1px solid #d9e2ec;
+      padding: 5px 13px;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--wk-col);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      letter-spacing: 0.2px;
+    }
+    .week-tile-body {
+      flex: 1;
+      padding: 11px 13px;
+      font-size: 13.5px;
+      line-height: 1.35;
+      color: var(--metro-ink);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+    }
+    .week-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+    .week-list li {
+      position: relative;
+      padding-left: 15px;
+      font-size: 13.3px;
+      line-height: 1.34;
+    }
+    .week-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 6px;
+      width: 6px;
+      height: 6px;
+      background: var(--wk-col);
+    }
+    .photo-grid-2x2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      height: 100%;
+      min-height: 0;
+    }
+    .photo-grid-2x2 .m-photo-wrap {
+      padding: 0;
+    }
+    .photo-grid-2x2 .m-photo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+    .photo-grid-2x2 .m-photo-cap {
+      font-size: 11.5px;
+      padding: 6px 10px;
+      line-height: 1.25;
+    }
+
+    /* Issue Slide Layout */
+    .issue-grid {
+      display: grid;
+      grid-template-columns: 1.72fr 1fr;
+      gap: 22px;
+      height: 100%;
+    }
+    .issue-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+      height: 100%;
+    }
+    .issue-box {
+      background: var(--issue-bg);
+      border: 1.5px solid var(--metro-crimson);
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+    .sol-box {
+      background: var(--sol-bg);
+      border: 1.5px solid var(--metro-emerald);
+      flex: 1.05;
+      display: flex;
+      flex-direction: column;
+    }
+    .bench-bar {
+      background: var(--amber-bg);
+      border: 1.5px solid var(--metro-amber);
+      border-left: 14px solid var(--metro-amber);
+      padding: 10px 16px;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--metro-dark);
+    }
+
+    /* Rec Priority Rows (Slide 13) */
+    .rec-row {
+      display: grid;
+      grid-template-columns: 128px 1fr;
+      border: 1px solid var(--metro-border);
+      background: var(--metro-light);
+      min-height: 88px;
+    }
+    .rec-tag {
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 8px;
+      letter-spacing: 0.4px;
+    }
+    .rec-text { padding: 10px 14px; }
+    .rec-text h4 { margin: 0 0 4px; font-size: 15.5px; font-weight: 700; color: var(--metro-dark); }
+    .rec-text p { margin: 0; font-size: 13.5px; color: var(--metro-muted); line-height: 1.35; }
+
+    /* Bottom Control Bar */
+    .presenter-bar {
+      height: 46px;
+      background: #141414;
+      border-top: 1px solid #2b2b2b;
+      color: #ddd;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 20px;
+      font-size: 13px;
+    }
+    .p-btn {
+      background: #282828;
+      color: #fff;
+      border: 1px solid #3c3c3c;
+      padding: 6px 14px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .p-btn:hover { background: var(--metro-cobalt); border-color: var(--metro-cobalt); }
+    .p-btn.active { background: var(--metro-cyan); border-color: var(--metro-cyan); color: #111; }
+    .progress-track {
+      width: 220px;
+      height: 6px;
+      background: #2c2c2c;
+      overflow: hidden;
+    }
+    .progress-fill {
+      height: 100%;
+      background: var(--metro-cyan);
+      transition: width 0.2s ease;
+    }
+
+    /* Speaker Notes Drawer */
+    .notes-drawer {
+      display: none;
+      position: fixed;
+      bottom: 46px;
+      left: 0;
+      right: 0;
+      background: rgba(17, 17, 17, 0.96);
+      border-top: 3px solid var(--metro-cyan);
+      color: #f0f0f0;
+      padding: 16px 28px;
+      z-index: 40;
+      max-height: 220px;
+      overflow-y: auto;
+    }
+    .notes-drawer.open { display: block; }
+    .notes-drawer h4 { margin: 0 0 6px; color: var(--metro-cyan); font-size: 13px; text-transform: uppercase; }
+    .notes-drawer p { margin: 0; font-size: 15px; line-height: 1.5; }
+
+    /* Metro Overview Grid Modal */
+    .grid-modal {
+      display: none;
+      position: fixed;
+      inset: 0 0 46px 0;
+      background: rgba(12, 12, 12, 0.96);
+      z-index: 50;
+      padding: 28px 40px;
+      overflow-y: auto;
+    }
+    .grid-modal.open { display: block; }
+    .overview-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+      gap: 14px;
+      margin-top: 16px;
+    }
+    .ov-card {
+      background: #1d1d1d;
+      border: 2px solid #333;
+      border-left: 8px solid var(--metro-cobalt);
+      color: #fff;
+      padding: 14px;
+      cursor: pointer;
+    }
+    .ov-card:hover, .ov-card.current { border-color: var(--metro-cyan); background: #262626; }
+    .ov-num { font-size: 11px; font-weight: 700; color: var(--metro-cyan); text-transform: uppercase; }
+    .ov-title { font-size: 14px; font-weight: 600; margin-top: 6px; line-height: 1.3; }
+  </style>
+</head>
+<body>
+  <div class="deck-viewport" id="viewport">
+    <div class="slide-stage" id="stage">
+
+      <!-- SLIDE 1: TITLE SLIDE -->
+      <section class="slide slide-dark active" data-title="Title Slide" data-note="0:00-0:35 | Assalamualaikum and good morning/afternoon to Faculty Supervisor Dr. Noryana binti Ahmad Khusaini and panel evaluators. I am Muhamad Nasrul Bin Hussain (2024620964, KCDIM1445E). Today, 9 December 2026, I will present my 8-week IML310 industrial training across 6 divisions at Perbadanan Perpustakaan Awam Pulau Pinang (PPAPP), highlighting our 422-node 360-degree Virtual Tour and practical best-practice solutions for four library management issues.">
+        <div class="dark-rail-1"></div>
+        <div class="dark-rail-2"></div>
+        <div style="display:grid; grid-template-columns:1.85fr 1fr; gap:30px; height:100%;">
+          <div style="display:flex; flex-direction:column; justify-content:space-between; gap:12px;">
+            <div>
+              <div style="color:var(--metro-cyan); font-size:13.5px; font-weight:700; letter-spacing:0.6px;"><span class="mif-library mif-lead"></span>UiTM CAWANGAN KEDAH &nbsp;|&nbsp; FACULTY OF INFORMATION SCIENCE &nbsp;|&nbsp; CDIM144</div>
+              <h1 style="margin:12px 0 10px; font-size:42px; line-height:1.12; font-weight:700; color:#fff;">IML310: LIBRARY FIELDWORKS<br>INDIVIDUAL PRESENTATION</h1>
+              <p style="margin:0; font-size:20px; color:#d2e1f5; line-height:1.35;">Perbadanan Perpustakaan Awam Pulau Pinang (PPAPP)</p>
+            </div>
+            <div style="display:grid; grid-template-columns:repeat(2,1fr); gap:14px;">
+              <div style="background:var(--metro-cobalt); padding:12px 14px; text-align:center;"><div style="font-size:20px; font-weight:700; color:#fff;">9 Dec 2026</div><div style="font-size:12px; color:#dcebff; margin-top:2px;">Presentation Date</div></div>
+              <div style="background:var(--metro-cyan); padding:12px 14px; text-align:center;"><div style="font-size:20px; font-weight:700; color:#fff;">8 Weeks</div><div style="font-size:12px; color:#e8f7ff; margin-top:2px;">27 Jul – 18 Sept 2026</div></div>
+            </div>
+            <div style="background:var(--metro-dark); border-top:6px solid var(--metro-cobalt); padding:16px 22px;">
+              <ul class="m-list" style="--lead-color:var(--metro-cyan); gap:7px;">
+                <li style="color:#fff; font-size:15px;"><span class="mif-profile fg-cyan mif-lead"></span><strong>Presenter:</strong> Muhamad Nasrul Bin Hussain (ID: 2024620964 | KCDIM1445E)</li>
+                <li style="color:#fff; font-size:15px;"><span class="mif-books fg-cyan mif-lead"></span><strong>Programme:</strong> Diploma in Library Informatics (CDIM144) - Semester 5</li>
+                <li style="color:#fff; font-size:15px;"><span class="mif-calendar fg-cyan mif-lead"></span><strong>Placement:</strong> Perbadanan Perpustakaan Awam Pulau Pinang (HQ &amp; Branches)</li>
+                <li style="color:#fff; font-size:15px;"><span class="mif-user-check fg-cyan mif-lead"></span><strong>Host Supervisor:</strong> Cik Norma binti Abdullah @ Omar (Pustakawan, Gred S9)</li>
+                <li style="color:#fff; font-size:15px;"><span class="mif-organization fg-cyan mif-lead"></span><strong>Faculty Supervisor:</strong> Dr. Noryana binti Ahmad Khusaini &nbsp;|&nbsp; <strong>Date:</strong> 9 December 2026</li>
+              </ul>
+            </div>
+          </div>
+          <div style="display:flex; flex-direction:column; justify-content:center; gap:20px;">
+            <div style="background:#ffffff; border-top:6px solid var(--metro-cobalt); padding:14px 18px; display:flex; align-items:center; justify-content:space-around; gap:14px; height:124px;">
+              <img src="../media/branding/uitm_logo_extracted.png" alt="UiTM Logo" style="max-height:84px; max-width:54%; object-fit:contain;">
+              <div style="width:1px; height:76px; background:#d6d6d6;"></div>
+              <img src="../media/branding/ppapp_logo_extracted.png" alt="PPAPP Logo" style="max-height:90px; max-width:38%; object-fit:contain;">
+            </div>
+            <div class="m-photo-tile" style="height:355px; width:100%;">
+              <div class="m-photo-wrap"><img src="../media/report-figures/figure-1-1.jpg" alt="PPAPP HQ"></div>
+              <div class="m-photo-cap" style="--cap-bg:var(--metro-cobalt);">PPAPP Headquarters, Seberang Jaya</div>
+            </div>
+          </div>
+        </div>
+        <div class="dark-slide-num">1 / 29</div>
+      </section>
+
+      <!-- SLIDE 2: ORGANIZATION HISTORY TIMELINE (1816 - PRESENT) -->
+      <section class="slide" style="--accent:var(--metro-cyan);" data-title="Organization History Timeline (1816–Present)" data-note="0:35-1:15 | Trace PPAPP's heritage accurately: founded in October 1816 and opened in January 1817 as the Prince of Wales Island Library (early site unconfirmed due to wartime record losses), moving into the Victorian Penang Town Hall (1883-1905), then inside the Supreme Court building's upper wing facing Farquhar Street (1905-1972) for 67 years, relocating to Dewan Sri Pinang under Penang Enactment No. 2 of 1972 (effective January 1973) until the 1990s, and operating today from Seberang Jaya HQ across all five Penang districts under the updated Penang Public Library Corporation Enactment 2021 (passed 26 Nov 2021).">
+        <div class="m-header"><h1><span class="mif-history fg-cyan"></span>Organization History: Over Two Centuries (1816 – Present)</h1><div class="m-badge"><span class="mif-library"></span>Organization Background</div></div>
+        <div class="m-body">
+          <div class="grid-2" style="grid-template-columns:1.15fr 1fr;">
+            <div style="display:flex; flex-direction:column; gap:11px; justify-content:center;">
+              <div class="rec-row" style="min-height:84px; background:#fff; grid-template-columns:142px 1fr;">
+                <div class="rec-tag" style="background:var(--metro-cobalt); font-size:15px; white-space:nowrap;">1816 – 1817</div>
+                <div class="rec-text"><h4>Prince of Wales Island Library</h4><p>Malaysia's earliest English-language subscription library; founded Oct 1816 and opened Jan 1817 (early site unconfirmed).</p></div>
+              </div>
+              <div class="rec-row" style="min-height:84px; background:#fff; grid-template-columns:142px 1fr;">
+                <div class="rec-tag" style="background:var(--metro-cyan); font-size:15px; white-space:nowrap;">1883 – 1905</div>
+                <div class="rec-text"><h4>Victorian Penang Town Hall (Esplanade)</h4><p>Relocated into the civic Town Hall facing the Esplanade to accommodate growing public collections.</p></div>
+              </div>
+              <div class="rec-row" style="min-height:84px; background:#fff; grid-template-columns:142px 1fr;">
+                <div class="rec-tag" style="background:var(--metro-teal); font-size:15px; white-space:nowrap;">1905 – 1972</div>
+                <div class="rec-text"><h4>Supreme Court Building (Light St. / Farquhar St.)</h4><p>Operated inside the Supreme Court's upper wing facing Farquhar Street for 67 years prior to state incorporation.</p></div>
+              </div>
+              <div class="rec-row" style="min-height:84px; background:#fff; grid-template-columns:142px 1fr;">
+                <div class="rec-tag" style="background:var(--metro-emerald); font-size:15px; white-space:nowrap;">1972 – 1990s</div>
+                <div class="rec-text"><h4>Dewan Sri Pinang &amp; Enactment No. 2 of 1972</h4><p>Enactment passed 7 Aug 1972; PPAPP launched Jan 1973 as a State Statutory Body, based here until the 1990s.</p></div>
+              </div>
+              <div class="rec-row" style="min-height:84px; background:#fff; grid-template-columns:142px 1fr;">
+                <div class="rec-tag" style="background:var(--metro-indigo); font-size:15px; white-space:nowrap;">PRESENT</div>
+                <div class="rec-text"><h4>Seberang Jaya HQ (JKR 2118) &amp; 2021 Enactment</h4><p>Relocated 1990s; modernized under Enactment 2021 (Tue–Sun, 9.30 AM–6.00 PM; closed Mon &amp; PH) across 5 districts.</p></div>
+              </div>
+            </div>
+            <div style="display:grid; grid-template-columns:1fr 1fr; grid-template-rows:repeat(2, minmax(0, 1fr)); gap:12px; min-height:0;">
+              <div class="m-photo-tile"><div class="m-photo-wrap" style="padding:0;"><img src="../media/report-figures/penang-town-hall-historic-library.jpg" alt="Penang Town Hall" style="width:100%; height:100%; object-fit:cover;"></div><div class="m-photo-cap" style="--cap-bg:var(--metro-cyan); font-size:11.5px; padding:6px 10px;">Penang Town Hall (1883–1905)</div></div>
+              <div class="m-photo-tile"><div class="m-photo-wrap" style="padding:0;"><img src="../media/report-figures/farquhar-street-george-town.jpg" alt="Supreme Court Building facing Farquhar Street" style="width:100%; height:100%; object-fit:cover;"></div><div class="m-photo-cap" style="--cap-bg:var(--metro-teal); font-size:11.5px; padding:6px 10px;">Supreme Court Wing (1905–1972)</div></div>
+              <div class="m-photo-tile"><div class="m-photo-wrap" style="padding:0;"><img src="../media/report-figures/dewan-sri-pinang.jpg" alt="Dewan Sri Pinang" style="width:100%; height:100%; object-fit:cover;"></div><div class="m-photo-cap" style="--cap-bg:var(--metro-emerald); font-size:11.5px; padding:6px 10px;">Dewan Sri Pinang (1972–1990s)</div></div>
+              <div class="m-photo-tile"><div class="m-photo-wrap" style="padding:0;"><img src="../media/report-figures/figure-1-1.jpg" alt="Seberang Jaya HQ" style="width:100%; height:100%; object-fit:cover; object-position:15% center;"></div><div class="m-photo-cap" style="--cap-bg:var(--metro-indigo); font-size:11.5px; padding:6px 10px;">Seberang Jaya HQ (Present)</div></div>
+            </div>
+          </div>
+        </div>
+        <div class="m-footer"><div class="m-footer-left"><div class="m-footer-strip"></div><span>IML310 Library Fieldworks | Muhamad Nasrul Bin Hussain (2024620964) | UiTM Kedah - PPAPP</span></div><div class="m-footer-num">2 / 29</div></div>
+      </section>
+
+      <!-- SLIDE 3: VISION & MISSION -->
+      <section class="slide" style="--accent:var(--metro-cyan);" data-title="Vision & Mission (Visi & Misi)" data-note="1:15-1:45 | Present PPAPP's official Vision ('Leader in Building a Knowledgeable Society by the Year 2030') and all five Mission pillars: coordinating library and information service development, managing state collection excellence, strengthening service delivery systems, cultivating a knowledgeable and reading-cultured society, and disseminating information for lifelong learning, backed by continuous professional improvement.">
+        <div class="m-header"><h1><span class="mif-eye fg-cyan"></span>Vision &amp; Mission (Visi &amp; Misi PPAPP)</h1><div class="m-badge"><span class="mif-library"></span>Organization Background</div></div>
+        <div class="m-body">
+          <div class="grid-2" style="grid-template-columns:1.35fr 1fr;">
+            <div style="display:flex; flex-direction:column; gap:12px;">
+              <div class="m-tile">
+                <div class="m-tile-head" style="background:var(--metro-cobalt);"><span class="mif-eye"></span>Vision (Visi PPAPP)</div>
+                <div class="m-tile-body" style="padding:12px 18px; font-size:17px; line-height:1.38;">
+                  <strong>Leader in Building a Knowledgeable Society by the Year 2030</strong>
+                  <div style="font-size:13px; color:var(--metro-muted); margin-top:4px; font-style:italic;">(Peneraju Dalam Membina Masyarakat Berilmu Menjelang Tahun 2030)</div>
+                </div>
+              </div>
+              <div class="m-tile" style="flex:1; display:flex; flex-direction:column;">
+                <div class="m-tile-head" style="background:var(--metro-teal);"><span class="mif-compass"></span>Mission (Misi PPAPP)</div>
+                <div class="m-tile-body" style="padding:16px 20px; display:flex; flex-direction:column; justify-content:space-between;">
+                  <ul class="m-list no-bullet" style="--lead-color:var(--metro-teal); height:100%; justify-content:space-between; gap:8px;">
+                    <li style="font-size:15.5px; line-height:1.35; display:flex; align-items:center; gap:12px;"><span class="mission-icon"><span class="mif-library"></span></span><span><strong>Library Development:</strong> Coordinate library and information services development.</span></li>
+                    <li style="font-size:15.5px; line-height:1.35; display:flex; align-items:center; gap:12px;"><span class="mission-icon"><span class="mif-trophy"></span></span><span><strong>Collection Excellence:</strong> Manage state collection excellence.</span></li>
+                    <li style="font-size:15.5px; line-height:1.35; display:flex; align-items:center; gap:12px;"><span class="mission-icon"><span class="mif-cogs"></span></span><span><strong>Service Delivery:</strong> Strengthen library and information service delivery systems.</span></li>
+                    <li style="font-size:15.5px; line-height:1.35; display:flex; align-items:center; gap:12px;"><span class="mission-icon"><span class="mif-books"></span></span><span><strong>Reading Culture:</strong> Cultivate a knowledgeable and reading-cultured society.</span></li>
+                    <li style="font-size:15.5px; line-height:1.35; display:flex; align-items:center; gap:12px;"><span class="mission-icon"><span class="mif-earth"></span></span><span><strong>Lifelong Learning:</strong> Disseminate information for lifelong learning.</span></li>
+                  </ul>
+                </div>
+              </div>
+              <div class="m-tile m-accent-left" style="--accent:var(--metro-amber); background:var(--amber-bg);">
+                <div class="m-tile-body" style="padding:11px 16px; font-size:13.5px; line-height:1.4; color:var(--metro-dark);">
+                  <strong>Service Ethos:</strong> Prioritizing customer needs and market demands in a conducive environment through knowledgeable, skilled, and committed staff practising professional culture, participatory management, and continuous improvement.
+                </div>
+              </div>
+            </div>
+            <div class="m-photo-tile">
+              <div class="m-photo-wrap" style="padding:4px;"><img src="../media/report-figures/ppapp-visi-misi.jpg" alt="Visi & Misi PPAPP"></div>
+              <div class="m-photo-cap" style="--cap-bg:var(--metro-cobalt);">Official PPAPP Vision &amp; Mission Statement</div>
+            </div>
+          </div>
+        </div>
+        <div class="m-footer"><div class="m-footer-left"><div class="m-footer-strip"></div><span>IML310 Library Fieldworks | Muhamad Nasrul Bin Hussain (2024620964) | UiTM Kedah - PPAPP</span></div><div class="m-footer-num">3 / 29</div></div>
+      </section>
+
+      <!-- SLIDE 4: CLIENT CHARTER -->
+      <section class="slide" style="--accent:var(--metro-cyan);" data-title="Client Charter Commitments" data-note="1:45-2:15 | Present PPAPP's seven official Client Charter (Piagam Pelanggan) pledges: efficient, accurate, and friendly counter service; complete collections toward a State Information Excellence Centre; 10-minute registration; 3-minute borrowing; 3-minute returns; 15-minute reference assistance; and reading-culture programmes for Penang citizens.">
+        <div class="m-header"><h1><span class="mif-checkmark fg-cyan"></span>Client Charter Commitments (Piagam Pelanggan)</h1><div class="m-badge"><span class="mif-library"></span>Organization Background</div></div>
+        <div class="m-body">
+          <div class="grid-2" style="grid-template-columns:1.35fr 1fr;">
+            <div style="display:flex; flex-direction:column; gap:12px;">
+              <div class="m-tile" style="flex:1; display:flex; flex-direction:column;">
+                <div class="m-tile-head" style="background:var(--metro-teal);"><span class="mif-file-text"></span>Seven Official Service Pledges</div>
+                <div class="m-tile-body" style="padding:14px 18px; display:flex; flex-direction:column; justify-content:space-between;">
+                  <ul class="m-list no-bullet" style="--lead-color:var(--metro-teal); height:100%; justify-content:space-between; gap:6px;">
+                    <li style="font-size:14.5px; line-height:1.32; display:flex; align-items:center; gap:11px;"><span class="mission-icon" style="width:26px; height:26px;"><span class="mif-user-check"></span></span><span><strong>Service Quality:</strong> Deliver efficient, accurate, and friendly service.</span></li>
+                    <li style="font-size:14.5px; line-height:1.32; display:flex; align-items:center; gap:11px;"><span class="mission-icon" style="width:26px; height:26px;"><span class="mif-library"></span></span><span><strong>Excellence Centre:</strong> Provide complete collections toward a State Information Excellence Centre.</span></li>
+                    <li style="font-size:14.5px; line-height:1.32; display:flex; align-items:center; gap:11px;"><span class="mission-icon" style="width:26px; height:26px; background:var(--metro-cobalt);"><span class="mif-profile"></span></span><span><strong style="color:var(--metro-cobalt);">Registration (10 Min):</strong> Complete valid member applications within 10 minutes.</span></li>
+                    <li style="font-size:14.5px; line-height:1.32; display:flex; align-items:center; gap:11px;"><span class="mission-icon" style="width:26px; height:26px; background:var(--metro-emerald);"><span class="mif-books"></span></span><span><strong style="color:var(--metro-emerald);">Borrowing (3 Min):</strong> Process each member's reading material loan within 3 minutes.</span></li>
+                    <li style="font-size:14.5px; line-height:1.32; display:flex; align-items:center; gap:11px;"><span class="mission-icon" style="width:26px; height:26px; background:var(--metro-emerald);"><span class="mif-history"></span></span><span><strong style="color:var(--metro-emerald);">Returns (3 Min):</strong> Process each member's material return within 3 minutes.</span></li>
+                    <li style="font-size:14.5px; line-height:1.32; display:flex; align-items:center; gap:11px;"><span class="mission-icon" style="width:26px; height:26px; background:var(--metro-indigo);"><span class="mif-compass"></span></span><span><strong style="color:var(--metro-indigo);">Reference (15 Min):</strong> Locate materials and retrieve information within 15 minutes.</span></li>
+                    <li style="font-size:14.5px; line-height:1.32; display:flex; align-items:center; gap:11px;"><span class="mission-icon" style="width:26px; height:26px;"><span class="mif-star-full"></span></span><span><strong>Reading Programmes:</strong> Plan activities fostering reading among Penang citizens.</span></li>
+                  </ul>
+                </div>
+              </div>
+              <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:12px; height:142px; flex-shrink:0;">
+                <div style="background:var(--metro-cobalt); color:#fff; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:10px;"><span class="mif-profile" style="font-size:38px; line-height:1; margin-bottom:6px; opacity:0.95;"></span><div style="font-size:28px; font-weight:700; line-height:1.1;">10 Min</div><div style="font-size:12.5px; line-height:1.2; margin-top:4px;">Membership<br>Registration</div></div>
+                <div style="background:var(--metro-emerald); color:#fff; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:10px;"><span class="mif-books" style="font-size:38px; line-height:1; margin-bottom:6px; opacity:0.95;"></span><div style="font-size:28px; font-weight:700; line-height:1.1;">3 Min</div><div style="font-size:12.5px; line-height:1.2; margin-top:4px;">Borrowing &amp;<br>Returns</div></div>
+                <div style="background:var(--metro-indigo); color:#fff; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:10px;"><span class="mif-compass" style="font-size:38px; line-height:1; margin-bottom:6px; opacity:0.95;"></span><div style="font-size:28px; font-weight:700; line-height:1.1;">15 Min</div><div style="font-size:12.5px; line-height:1.2; margin-top:4px;">Reference<br>Assistance</div></div>
+              </div>
+            </div>
+            <div class="m-photo-tile">
+              <div class="m-photo-wrap" style="padding:4px;"><img src="../media/report-figures/ppapp-piagam-pelanggan.jpg" alt="Piagam Pelanggan PPAPP"></div>
+              <div class="m-photo-cap" style="--cap-bg:var(--metro-teal);">Official PPAPP Client Charter (Piagam Pelanggan)</div>
+            </div>
+          </div>
+        </div>
+        <div class="m-footer"><div class="m-footer-left"><div class="m-footer-strip"></div><span>IML310 Library Fieldworks | Muhamad Nasrul Bin Hussain (2024620964) | UiTM Kedah - PPAPP</span></div><div class="m-footer-num">4 / 29</div></div>
+      </section>
+
+      <!-- SLIDE 5: CORE SYSTEMS -->
+      <section class="slide" style="--accent:var(--metro-cyan);" data-title="Core Systems & Automation" data-note="2:15-2:40 | Highlight PPAPP's core library automation stack: Koha ILS running MARC21, RDA, DDC 23rd ed., and Sears Subject Headings; statewide WebOPAC discovery; RFID and barcode self-checkout kiosks (up to 6 items per 2-week loan); 24-hour Book Drop return chutes; electricity usage tokens; and cashless eBayar/DuitNow QR counter settlement.">
+        <div class="m-header"><h1><span class="mif-cogs fg-cyan"></span>Core Systems &amp; Self-Service Automation</h1><div class="m-badge"><span class="mif-library"></span>Organization Background</div></div>
+        <div class="m-body">
+          <div class="grid-2" style="grid-template-columns:1.25fr 1fr;">
+            <div style="display:flex; flex-direction:column; gap:14px;">
+              <div class="m-tile" style="flex:1; display:flex; flex-direction:column;">
+                <div class="m-tile-head" style="background:var(--metro-cobalt);"><span class="mif-database"></span>Koha ILS &amp; WebOPAC</div>
+                <div class="m-tile-body" style="padding:14px 18px; display:flex; flex-direction:column;">
+                  <ul class="m-list no-bullet" style="--lead-color:var(--metro-cobalt); height:100%; justify-content:space-between; gap:8px;">
+                    <li style="font-size:15px; line-height:1.35; display:flex; align-items:center; gap:11px;"><span class="mission-icon" style="background:var(--metro-cobalt);"><span class="mif-database"></span></span><span><strong>Cataloging:</strong> Open-source MARC21 &amp; RDA bibliographic database.</span></li>
+                    <li style="font-size:15px; line-height:1.35; display:flex; align-items:center; gap:11px;"><span class="mission-icon" style="background:var(--metro-cobalt);"><span class="mif-books"></span></span><span><strong>Classification:</strong> DDC 23rd edition &amp; Sears Subject Headings.</span></li>
+                    <li style="font-size:15px; line-height:1.35; display:flex; align-items:center; gap:11px;"><span class="mission-icon" style="background:var(--metro-cobalt);"><span class="mif-compass"></span></span><span><strong>Discovery:</strong> Statewide WebOPAC search &amp; telephone renewals.</span></li>
+                  </ul>
+                </div>
+              </div>
+              <div class="m-tile" style="flex:1; display:flex; flex-direction:column;">
+                <div class="m-tile-head" style="background:var(--metro-teal);"><span class="mif-laptop"></span>Self-Service, Book Drop &amp; Payments</div>
+                <div class="m-tile-body" style="padding:12px 18px; display:flex; flex-direction:column;">
+                  <ul class="m-list no-bullet" style="--lead-color:var(--metro-teal); height:100%; justify-content:space-between; gap:6px;">
+                    <li style="font-size:14.5px; line-height:1.32; display:flex; align-items:center; gap:11px;"><span class="mission-icon" style="width:26px; height:26px;"><span class="mif-laptop"></span></span><span><strong>Self-Checkout:</strong> RFID &amp; barcode kiosks (up to 6 items per 2-week loan).</span></li>
+                    <li style="font-size:14.5px; line-height:1.32; display:flex; align-items:center; gap:11px;"><span class="mission-icon" style="width:26px; height:26px;"><span class="mif-history"></span></span><span><strong>24-Hr Book Drop:</strong> After-hours outdoor book return chute at HQ.</span></li>
+                    <li style="font-size:14.5px; line-height:1.32; display:flex; align-items:center; gap:11px;"><span class="mission-icon" style="width:26px; height:26px;"><span class="mif-tag"></span></span><span><strong>Electricity Tokens:</strong> Barcoded power cards (1st hr free for members; RM1/hr after).</span></li>
+                    <li style="font-size:14.5px; line-height:1.32; display:flex; align-items:center; gap:11px;"><span class="mission-icon" style="width:26px; height:26px;"><span class="mif-checkmark"></span></span><span><strong>Cashless Fines:</strong> eBayar &amp; DuitNow QR counter integration.</span></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div style="display:flex; flex-direction:column; gap:12px;">
+              <div class="m-photo-tile" style="flex:1;"><div class="m-photo-wrap" style="padding:2px;"><img src="../media/report-figures/day12-self-checkout-policies.jpg" alt="Koha Self-Checkout Kiosks and Policies"></div><div class="m-photo-cap" style="--cap-bg:var(--metro-cobalt); font-size:11.5px; padding:6px 12px;">Koha WebOPAC, Self-Checkout Kiosk &amp; Fee Schedules</div></div>
+              <div class="m-photo-tile" style="flex:1;"><div class="m-photo-wrap" style="padding:2px;"><img src="../media/report-figures/day13-bookdrop-electric-token.jpg" alt="24-Hour Book Drop and Electricity Tokens"></div><div class="m-photo-cap" style="--cap-bg:var(--metro-teal); font-size:11.5px; padding:6px 12px;">24-Hour Book Drop Chute &amp; Electricity Service Tokens</div></div>
+            </div>
+          </div>
+        </div>
+        <div class="m-footer"><div class="m-footer-left"><div class="m-footer-strip"></div><span>IML310 Library Fieldworks | Muhamad Nasrul Bin Hussain (2024620964) | UiTM Kedah - PPAPP</span></div><div class="m-footer-num">5 / 29</div></div>
+      </section>
+
+      <!-- SLIDE 6: INTEGRATED PUBLIC SERVICES -->
+      <section class="slide" style="--accent:var(--metro-cyan);" data-title="Integrated Public Services" data-note="2:40-3:05 | Present PPAPP's integrated public and digital services: HUB DIGITAL @ PPAPP portals (eLib, u-Pustaka, OverDrive, Ookbee, Emerald, eLaw, WorldCat), interactive e-Sports/VR/PS5 youth zones, inclusive PPKI i-Play Toy Library and Snoezelen sensory rooms, and mobile outreach via the Mobile Library Bus and MOBBY Van across all 5 districts.">
+        <div class="m-header"><h1><span class="mif-earth fg-cyan"></span>Integrated Public &amp; Digital Services</h1><div class="m-badge"><span class="mif-library"></span>Organization Background</div></div>
+        <div class="m-body">
+          <div class="grid-2" style="grid-template-columns:1.25fr 1fr;">
+            <div style="display:flex; flex-direction:column; gap:14px;">
+              <div class="m-tile" style="flex:1; display:flex; flex-direction:column;">
+                <div class="m-tile-head" style="background:var(--metro-emerald);"><span class="mif-earth"></span>HUB DIGITAL @ PPAPP &amp; Youth Zones</div>
+                <div class="m-tile-body" style="padding:14px 18px; display:flex; flex-direction:column;">
+                  <ul class="m-list no-bullet" style="--lead-color:var(--metro-emerald); height:100%; justify-content:space-between; gap:8px;">
+                    <li style="font-size:15px; line-height:1.35; display:flex; align-items:center; gap:11px;"><span class="mission-icon" style="background:var(--metro-emerald);"><span class="mif-earth"></span></span><span><strong>E-Books &amp; Portals:</strong> eLib, u-Pustaka, OverDrive &amp; Ookbee.</span></li>
+                    <li style="font-size:15px; line-height:1.35; display:flex; align-items:center; gap:11px;"><span class="mission-icon" style="background:var(--metro-emerald);"><span class="mif-library"></span></span><span><strong>Research Databases:</strong> Emerald, eLaw, BLIS &amp; WorldCat.</span></li>
+                    <li style="font-size:15px; line-height:1.35; display:flex; align-items:center; gap:11px;"><span class="mission-icon" style="background:var(--metro-emerald);"><span class="mif-rocket"></span></span><span><strong>Interactive Youth Zones:</strong> ESPORT @ PPAPP (PS5, VR &amp; Simulators).</span></li>
+                  </ul>
+                </div>
+              </div>
+              <div class="m-tile" style="flex:1; display:flex; flex-direction:column;">
+                <div class="m-tile-head" style="background:var(--metro-orange);"><span class="mif-truck"></span>Mobile Reading Fleet &amp; Inclusive Services</div>
+                <div class="m-tile-body" style="padding:14px 18px; display:flex; flex-direction:column;">
+                  <ul class="m-list no-bullet" style="--lead-color:var(--metro-orange); height:100%; justify-content:space-between; gap:8px;">
+                    <li style="font-size:15px; line-height:1.35; display:flex; align-items:center; gap:11px;"><span class="mission-icon" style="background:var(--metro-orange);"><span class="mif-truck"></span></span><span><strong>Mobile Bus &amp; MOBBY:</strong> Rural village &amp; school outreach stops.</span></li>
+                    <li style="font-size:15px; line-height:1.35; display:flex; align-items:center; gap:11px;"><span class="mission-icon" style="background:var(--metro-orange);"><span class="mif-organization"></span></span><span><strong>Special Needs (PPKI):</strong> i-Play Toy Library &amp; Snoezelen sensory room.</span></li>
+                    <li style="font-size:15px; line-height:1.35; display:flex; align-items:center; gap:11px;"><span class="mission-icon" style="background:var(--metro-orange);"><span class="mif-star-full"></span></span><span><strong>Community Reach:</strong> Storytelling, crafts &amp; kits across 5 districts.</span></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div style="display:flex; flex-direction:column; gap:12px;">
+              <div class="m-photo-tile" style="flex:1;"><div class="m-photo-wrap" style="padding:0;"><img src="../media/report-figures/appendix-hub-digital-ppapp.jpg" alt="HUB DIGITAL @ PPAPP" style="width:100%; height:100%; object-fit:cover; object-position:center 40%; transform:scale(1.16); transform-origin:center 42%;"></div><div class="m-photo-cap" style="--cap-bg:var(--metro-emerald); font-size:11.5px; padding:6px 12px;">HUB DIGITAL @ PPAPP Electronic Databases</div></div>
+              <div class="m-photo-tile" style="flex:1;"><div class="m-photo-wrap" style="padding:2px;"><img src="../media/report-figures/day22-ppki-inclusive-sensory-visit.jpg" alt="PPKI i-Play Toy Library and Sensory Room"></div><div class="m-photo-cap" style="--cap-bg:var(--metro-orange); font-size:11.5px; padding:6px 12px;">PPKI Outreach, i-Play Toy Library &amp; Snoezelen Sensory Room</div></div>
+            </div>
+          </div>
+        </div>
+        <div class="m-footer"><div class="m-footer-left"><div class="m-footer-strip"></div><span>IML310 Library Fieldworks | Muhamad Nasrul Bin Hussain (2024620964) | UiTM Kedah - PPAPP</span></div><div class="m-footer-num">6 / 29</div></div>
+      </section>
+
+      <!-- SLIDE 7: VISION ALIGNMENT (PENANG2030) & QUALITY POLICY -->
+      <section class="slide" style="--accent:var(--metro-cyan);" data-title="Vision Alignment (Penang2030) & Quality Policy" data-note="3:05-3:30 | Connect PPAPP's operations to Penang2030 (a Clean, Green, Smart and Family-Oriented State) through free public entry and inclusive PPKI programmes, plus its 30 January 2023 Quality Policy & Seven Measurable Quality Objectives: balanced multilingual collection targets (45% Malay, 35% English, 10% Chinese, 10% Tamil), 14 working days technical processing turnaround, 30+ participants per reading programme, and 7 working days complaint resolution.">
+        <div class="m-header"><h1><span class="mif-rocket fg-cyan"></span>Vision Alignment (Penang2030) &amp; Quality Objectives</h1><div class="m-badge"><span class="mif-library"></span>Organization Background</div></div>
+        <div class="m-body">
+          <div class="grid-2" style="grid-template-columns:1.35fr 1fr;">
+            <div style="display:flex; flex-direction:column; gap:14px;">
+              <div class="m-tile m-accent-left" style="--accent:var(--metro-emerald);">
+                <div class="m-tile-body">
+                  <h3 style="margin:0 0 8px; font-size:18px; color:var(--metro-emerald);"><span class="mif-rocket mif-lead"></span>Penang2030 State Vision Alignment</h3>
+                  <p style="margin:0; font-size:15px; line-height:1.42; color:var(--metro-ink);">Advancing a <strong>Clean, Green, Smart &amp; Family-Oriented Penang</strong> through free public entry, inclusive PPKI sensory &amp; Toy Library programmes, and statewide digital literacy across all 5 districts.</p>
+                </div>
+              </div>
+              <div class="m-tile">
+                <div class="m-tile-head" style="background:var(--metro-cobalt); font-size:15px;"><span class="mif-books"></span>2023 Quality Policy: Balanced 4-Language Collection Mandate</div>
+                <div class="m-tile-body" style="display:grid; grid-template-columns:repeat(4,1fr); gap:10px; padding:12px;">
+                  <div style="background:var(--metro-cobalt); color:#fff; text-align:center; padding:12px 6px;"><div style="font-size:28px; font-weight:700;">45%</div><div style="font-size:12px;">Bahasa Melayu</div></div>
+                  <div style="background:var(--metro-cyan); color:#fff; text-align:center; padding:12px 6px;"><div style="font-size:28px; font-weight:700;">35%</div><div style="font-size:12px;">English</div></div>
+                  <div style="background:var(--metro-teal); color:#fff; text-align:center; padding:12px 6px;"><div style="font-size:28px; font-weight:700;">10%</div><div style="font-size:12px;">Chinese</div></div>
+                  <div style="background:var(--metro-indigo); color:#fff; text-align:center; padding:12px 6px;"><div style="font-size:28px; font-weight:700;">10%</div><div style="font-size:12px;">Tamil</div></div>
+                </div>
+              </div>
+              <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:12px; flex:1;">
+                <div style="background:var(--metro-dark); color:#fff; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:12px;"><span class="mif-cogs fg-amber" style="font-size:38px; line-height:1; margin-bottom:8px;"></span><div style="font-size:22px; font-weight:700; color:var(--metro-amber); line-height:1.15;">14 Working Days</div><div style="font-size:12px; margin-top:4px;">Collection Processing<br>Turnaround</div></div>
+                <div style="background:var(--metro-dark); color:#fff; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:12px;"><span class="mif-organization fg-cyan" style="font-size:38px; line-height:1; margin-bottom:8px;"></span><div style="font-size:24px; font-weight:700; color:var(--metro-cyan); line-height:1.15;">30+</div><div style="font-size:12px; margin-top:4px;">Participants per<br>Reading Programme</div></div>
+                <div style="background:var(--metro-dark); color:#fff; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:12px;"><span class="mif-checkmark fg-emerald" style="font-size:38px; line-height:1; margin-bottom:8px;"></span><div style="font-size:22px; font-weight:700; color:var(--metro-emerald); line-height:1.15;">7 Working Days</div><div style="font-size:12px; margin-top:4px;">Public Complaint<br>Resolution</div></div>
+              </div>
+            </div>
+            <div class="m-photo-tile">
+              <div class="m-photo-wrap" style="padding:4px;"><img src="../media/report-figures/ppapp-dasar-objektif-kualiti.jpg" alt="Dasar & Objektif Kualiti PPAPP"></div>
+              <div class="m-photo-cap" style="--cap-bg:var(--metro-emerald);">Quality Policy &amp; 7 Objectives (30 Jan 2023)</div>
+            </div>
+          </div>
+        </div>
+        <div class="m-footer"><div class="m-footer-left"><div class="m-footer-strip"></div><span>IML310 Library Fieldworks | Muhamad Nasrul Bin Hussain (2024620964) | UiTM Kedah - PPAPP</span></div><div class="m-footer-num">7 / 29</div></div>
+      </section>
+
+      <!-- SLIDE 8: GOVERNANCE & ORGANIZATION CHART -->
+      <section class="slide" style="--accent:var(--metro-cyan);" data-title="Governance & Organization Chart" data-note="3:25-3:45 | Explain PPAPP top governance under the Penang Public Library Corporation Enactment 2021 (passed 26 Nov 2021, replacing Enactment No. 2 of 1972) to modernize governance, digital library services, and Penang2030 alignment: Board Chairman YB Dato' Dr. Mohamad bin Abdul Hamid (DCM I), Deputy Chair YB Puan Heng Lee Lee, and Director Puan Norlina binti Ahmad (Gred S12), as displayed in the reconstructed official organizational chart.">
+        <div class="m-header"><h1><span class="mif-organization fg-cyan"></span>Governance &amp; Organizational Chart</h1><div class="m-badge"><span class="mif-library"></span>Organization Background</div></div>
+        <div class="m-body">
+          <div class="grid-2" style="grid-template-columns:385px 1fr; gap:18px;">
+            <div style="display:flex; flex-direction:column; gap:12px;">
+              <div class="m-tile" style="flex:1; background:var(--metro-dark); border:none; border-left:10px solid var(--metro-amber); color:#fff; display:flex; flex-direction:row; align-items:center; gap:14px; padding:12px 14px;">
+                <img src="../media/evidence/day-01/extracted_staff_pictures/YB%20DATO%20DR%20MOHAMAD%20BIN%20ABDUL%20HAMID.png" alt="YB Dato' Dr. Mohamad bin Abdul Hamid" style="width:68px; height:84px; object-fit:cover; object-position:top center; background:#fff; border:2px solid var(--metro-amber); flex-shrink:0;">
+                <div>
+                  <div style="font-size:11px; color:var(--metro-amber); font-weight:700; text-transform:uppercase; letter-spacing:0.5px;">Board Chairman</div>
+                  <div style="font-size:15px; font-weight:700; line-height:1.22; margin-top:3px;">YB Dato' Dr. Mohamad bin Abdul Hamid</div>
+                  <div style="font-size:12px; color:#cbd5e1; margin-top:4px;">Deputy Chief Minister I of Penang</div>
+                </div>
+              </div>
+              <div class="m-tile" style="flex:1; background:var(--metro-dark); border:none; border-left:10px solid var(--metro-cyan); color:#fff; display:flex; flex-direction:row; align-items:center; gap:14px; padding:12px 14px;">
+                <img src="../media/evidence/day-01/extracted_staff_pictures/YB%20HENG%20LEE%20LEE.jpg" alt="YB Puan Heng Lee Lee" style="width:68px; height:84px; object-fit:cover; object-position:top center; background:#fff; border:2px solid var(--metro-cyan); flex-shrink:0;">
+                <div>
+                  <div style="font-size:11px; color:var(--metro-cyan); font-weight:700; text-transform:uppercase; letter-spacing:0.5px;">Deputy Chairman</div>
+                  <div style="font-size:15px; font-weight:700; line-height:1.22; margin-top:3px;">YB Puan Heng Lee Lee</div>
+                  <div style="font-size:12px; color:#cbd5e1; margin-top:4px;">Board of Directors (Lembaga Pengarah)</div>
+                </div>
+              </div>
+              <div class="m-tile" style="flex:1; background:var(--metro-dark); border:none; border-left:10px solid var(--metro-emerald); color:#fff; display:flex; flex-direction:row; align-items:center; gap:14px; padding:12px 14px;">
+                <img src="../media/evidence/day-01/extracted_staff_pictures/PUAN%20NORLINA%20BINTI%20AHMAD.jpg" alt="Puan Norlina binti Ahmad" style="width:68px; height:84px; object-fit:cover; object-position:top center; background:#fff; border:2px solid var(--metro-emerald); flex-shrink:0;">
+                <div>
+                  <div style="font-size:11px; color:#4ade80; font-weight:700; text-transform:uppercase; letter-spacing:0.5px;">Director (Pengarah)</div>
+                  <div style="font-size:15px; font-weight:700; line-height:1.22; margin-top:3px;">Puan Norlina binti Ahmad</div>
+                  <div style="font-size:12px; color:#cbd5e1; margin-top:4px;">Executive Head &nbsp;|&nbsp; Gred S12 (S54)</div>
+                </div>
+              </div>
+              <div class="m-tile m-accent-left" style="--accent:var(--metro-cobalt); background:#fff; padding:10px 14px;">
+                <div style="font-size:12px; color:var(--metro-ink); line-height:1.38;"><strong>Statutory Mandate:</strong> Penang Public Library Corporation Enactment 2021 (passed 26 Nov 2021, replacing Enactment No. 2 of 1972) - modernizing governance, digital services, and Penang2030 alignment across <strong>6 operating divisions</strong> and 5 districts.</div>
+              </div>
+            </div>
+            <div class="m-photo-tile">
+              <div class="m-photo-wrap" style="padding:4px; background:#0d1b2a;"><img src="../media/report-figures/ppapp-org-chart.png" alt="PPAPP Vector Organizational Chart"></div>
+              <div class="m-photo-cap" style="--cap-bg:var(--metro-dark); font-size:12px; padding:6px 14px;">Official PPAPP Organizational Chart across Top Management &amp; Six Divisions</div>
+            </div>
+          </div>
+        </div>
+        <div class="m-footer"><div class="m-footer-left"><div class="m-footer-strip"></div><span>IML310 Library Fieldworks | Muhamad Nasrul Bin Hussain (2024620964) | UiTM Kedah - PPAPP</span></div><div class="m-footer-num">8 / 29</div></div>
+      </section>
+
+      <!-- SLIDE 9: SIX OPERATING DIVISIONS -->
+      <section class="slide" style="--accent:var(--metro-cyan);" data-title="Six Operating Divisions" data-note="3:45-4:15 | Walk through PPAPP's six operating divisions and their heads: BKP (Cik Norma), BPPK (Encik Syariful Nahar), BPP (Puan Azizah), BTM (Puan Asmah), BPPM (Puan Azariah), and Bahagian Rangkaian Perpustakaan (Encik Ahmad Zaini) serving all 5 Penang districts.">
+        <div class="m-header"><h1><span class="mif-apps fg-cyan"></span>Six Operating Divisions &amp; Division Leadership</h1><div class="m-badge"><span class="mif-library"></span>Organization Background</div></div>
+        <div class="m-body">
+          <div style="display:grid; grid-template-columns:repeat(3, 1fr); grid-template-rows:repeat(2, minmax(0, 1fr)); gap:16px; height:100%; min-height:0;">
+            <div class="m-tile" style="display:flex; flex-direction:column;">
+              <div class="m-tile-head" style="background:var(--metro-cobalt);"><span class="mif-file-text"></span>1. BKP (Management Services)</div>
+              <div class="m-tile-body" style="padding:12px 15px; display:flex; flex-direction:column; gap:8px;">
+                <div style="display:flex; align-items:center; gap:12px; border-bottom:1px solid #e5e7eb; padding-bottom:10px;">
+                  <img src="../media/evidence/day-01/extracted_staff_pictures/NORMA%20BINTI%20ABDULLAH%20%40%20OMAR.jpg" alt="Cik Norma binti Abdullah @ Omar" style="width:88px; height:112px; object-fit:cover; object-position:top center; border:2px solid var(--metro-cobalt); flex-shrink:0;">
+                  <div>
+                    <div style="font-size:12.5px; font-weight:700; color:var(--metro-cobalt); line-height:1.25;">Bahagian Khidmat Pengurusan</div>
+                    <div style="font-size:14.5px; color:var(--metro-dark); font-weight:700; margin-top:4px; line-height:1.22;">Cik Norma binti Abdullah @ Omar</div>
+                    <div style="font-size:12.5px; color:var(--metro-muted); margin-top:3px;">Pustakawan, Gred S9</div>
+                  </div>
+                </div>
+                <ul class="m-list" style="--lead-color:var(--metro-cobalt); gap:5px; flex:1; justify-content:center;">
+                  <li style="font-size:13.2px; line-height:1.3;"><strong>Units:</strong> Pentadbiran &amp; Sumber Manusia; Kewangan.</li>
+                  <li style="font-size:13.2px; line-height:1.3;"><strong>Scope:</strong> HR, finance, procurement &amp; HQ facilities.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="m-tile" style="display:flex; flex-direction:column;">
+              <div class="m-tile-head" style="background:var(--metro-blue);"><span class="mif-books"></span>2. BPPK (Collection Dev.)</div>
+              <div class="m-tile-body" style="padding:12px 15px; display:flex; flex-direction:column; gap:8px;">
+                <div style="display:flex; align-items:center; gap:12px; border-bottom:1px solid #e5e7eb; padding-bottom:10px;">
+                  <img src="../media/evidence/day-01/extracted_staff_pictures/SYARIFUL%20NAHAR%20BIN%20MAT%20SAAD.jpg" alt="En. Syariful Nahar bin Mat Saad" style="width:88px; height:112px; object-fit:cover; object-position:top center; border:2px solid var(--metro-blue); flex-shrink:0;">
+                  <div>
+                    <div style="font-size:12.5px; font-weight:700; color:var(--metro-blue); line-height:1.25;">Bahagian Pengurusan &amp; Pembangunan Koleksi</div>
+                    <div style="font-size:14.5px; color:var(--metro-dark); font-weight:700; margin-top:4px; line-height:1.22;">En. Syariful Nahar bin Mat Saad</div>
+                    <div style="font-size:12.5px; color:var(--metro-muted); margin-top:3px;">Pustakawan Kanan, Gred S10</div>
+                  </div>
+                </div>
+                <ul class="m-list" style="--lead-color:var(--metro-blue); gap:5px; flex:1; justify-content:center;">
+                  <li style="font-size:13.2px; line-height:1.3;"><strong>Units:</strong> Perolehan Koleksi; Pendokumentasian &amp; Teknikal.</li>
+                  <li style="font-size:13.2px; line-height:1.3;"><strong>Scope:</strong> Acquisition, Koha MARC21/DDC &amp; end-processing.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="m-tile" style="display:flex; flex-direction:column;">
+              <div class="m-tile-head" style="background:var(--metro-teal);"><span class="mif-equalizer"></span>3. BPP (Planning &amp; Dev.)</div>
+              <div class="m-tile-body" style="padding:12px 15px; display:flex; flex-direction:column; gap:8px;">
+                <div style="display:flex; align-items:center; gap:12px; border-bottom:1px solid #e5e7eb; padding-bottom:10px;">
+                  <img src="../media/evidence/day-01/extracted_staff_pictures/AZIZAH%20BINTI%20ZAINON.jpg" alt="Pn. Azizah binti Zainon" style="width:88px; height:112px; object-fit:cover; object-position:top center; border:2px solid var(--metro-teal); flex-shrink:0;">
+                  <div>
+                    <div style="font-size:12.5px; font-weight:700; color:var(--metro-teal); line-height:1.25;">Bahagian Perancangan &amp; Pembangunan</div>
+                    <div style="font-size:14.5px; color:var(--metro-dark); font-weight:700; margin-top:4px; line-height:1.22;">Pn. Azizah binti Zainon</div>
+                    <div style="font-size:12.5px; color:var(--metro-muted); margin-top:3px;">Pustakawan Kanan, Gred S10</div>
+                  </div>
+                </div>
+                <ul class="m-list" style="--lead-color:var(--metro-teal); gap:5px; flex:1; justify-content:center;">
+                  <li style="font-size:13.2px; line-height:1.3;"><strong>Unit:</strong> Penyelidikan &amp; Perancangan Strategik.</li>
+                  <li style="font-size:13.2px; line-height:1.3;"><strong>Scope:</strong> Research, MS ISO quality &amp; state outreach.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="m-tile" style="display:flex; flex-direction:column;">
+              <div class="m-tile-head" style="background:var(--metro-emerald);"><span class="mif-wrench"></span>4. BTM (Information Tech.)</div>
+              <div class="m-tile-body" style="padding:12px 15px; display:flex; flex-direction:column; gap:8px;">
+                <div style="display:flex; align-items:center; gap:12px; border-bottom:1px solid #e5e7eb; padding-bottom:10px;">
+                  <img src="../media/evidence/day-01/extracted_staff_pictures/ASMAH%20BINTI%20AHMAD.jpg" alt="Pn. Asmah binti Ahmad" style="width:88px; height:112px; object-fit:cover; object-position:top center; border:2px solid var(--metro-emerald); flex-shrink:0;">
+                  <div>
+                    <div style="font-size:12.5px; font-weight:700; color:var(--metro-emerald); line-height:1.25;">Bahagian Teknologi Maklumat</div>
+                    <div style="font-size:14.5px; color:var(--metro-dark); font-weight:700; margin-top:4px; line-height:1.22;">Pn. Asmah binti Ahmad</div>
+                    <div style="font-size:12.5px; color:var(--metro-muted); margin-top:3px;">Pen. Pegawai TM, Gred FA6</div>
+                  </div>
+                </div>
+                <ul class="m-list" style="--lead-color:var(--metro-emerald); gap:5px; flex:1; justify-content:center;">
+                  <li style="font-size:13.2px; line-height:1.3;"><strong>Unit:</strong> Sistem &amp; Aplikasi (Koha ILS).</li>
+                  <li style="font-size:13.2px; line-height:1.3;"><strong>Scope:</strong> Servers, workstation imaging, network &amp; AV.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="m-tile" style="display:flex; flex-direction:column;">
+              <div class="m-tile-head" style="background:var(--metro-orange);"><span class="mif-library"></span>5. BPPM (Library Services)</div>
+              <div class="m-tile-body" style="padding:12px 15px; display:flex; flex-direction:column; gap:8px;">
+                <div style="display:flex; align-items:center; gap:12px; border-bottom:1px solid #e5e7eb; padding-bottom:10px;">
+                  <img src="../media/evidence/day-01/extracted_staff_pictures/AZARIAH%20BINTI%20AHMAD.jpg" alt="Pn. Azariah binti Ahmad" style="width:88px; height:112px; object-fit:cover; object-position:top center; border:2px solid var(--metro-orange); flex-shrink:0;">
+                  <div>
+                    <div style="font-size:12.5px; font-weight:700; color:var(--metro-orange); line-height:1.25;">Bahagian Perkhidmatan Perpustakaan &amp; Maklumat</div>
+                    <div style="font-size:14.5px; color:var(--metro-dark); font-weight:700; margin-top:4px; line-height:1.22;">Pn. Azariah binti Ahmad</div>
+                    <div style="font-size:12.5px; color:var(--metro-muted); margin-top:3px;">Pen. Pustakawan Kanan, Gred S6</div>
+                  </div>
+                </div>
+                <ul class="m-list" style="--lead-color:var(--metro-orange); gap:5px; flex:1; justify-content:center;">
+                  <li style="font-size:13.2px; line-height:1.3;"><strong>Units:</strong> Sirkulasi &amp; Rujukan; Gerakan Literasi.</li>
+                  <li style="font-size:13.2px; line-height:1.3;"><strong>Scope:</strong> Frontline loans, reference, archives &amp; PPKI.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="m-tile" style="display:flex; flex-direction:column;">
+              <div class="m-tile-head" style="background:var(--metro-indigo);"><span class="mif-truck"></span>6. Rangkaian (Branch Network)</div>
+              <div class="m-tile-body" style="padding:12px 15px; display:flex; flex-direction:column; gap:8px;">
+                <div style="display:flex; align-items:center; gap:12px; border-bottom:1px solid #e5e7eb; padding-bottom:10px;">
+                  <img src="../media/evidence/day-01/extracted_staff_pictures/AHMAD%20ZAINI%20EFFANDY%20BIN%20MAT%20YUSOP.jpg" alt="En. Ahmad Zaini Effandy bin Mat Yusop" style="width:88px; height:112px; object-fit:cover; object-position:top center; border:2px solid var(--metro-indigo); flex-shrink:0;">
+                  <div>
+                    <div style="font-size:12.5px; font-weight:700; color:var(--metro-indigo); line-height:1.25;">Bahagian Rangkaian Perpustakaan</div>
+                    <div style="font-size:14.5px; color:var(--metro-dark); font-weight:700; margin-top:4px; line-height:1.22;">En. Ahmad Zaini Effandy bin Mat Yusop</div>
+                    <div style="font-size:12.5px; color:var(--metro-muted); margin-top:3px;">Pen. Pustakawan Kanan, Gred S6</div>
+                  </div>
+                </div>
+                <ul class="m-list" style="--lead-color:var(--metro-indigo); gap:5px; flex:1; justify-content:center;">
+                  <li style="font-size:13.2px; line-height:1.3;"><strong>Unit:</strong> Penyelarasan Cawangan Daerah.</li>
+                  <li style="font-size:13.2px; line-height:1.3;"><strong>Scope:</strong> 5-district branches, Mobile Bus &amp; MOBBY Van.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="m-footer"><div class="m-footer-left"><div class="m-footer-strip"></div><span>IML310 Library Fieldworks | Muhamad Nasrul Bin Hussain (2024620964) | UiTM Kedah - PPAPP</span></div><div class="m-footer-num">9 / 29</div></div>
+      </section>
+
+      <!-- SLIDE 10: FIVE-DISTRICT BRANCH NETWORK -->
+      <section class="slide" style="--accent:var(--metro-cyan);" data-title="Five-District Branch Network" data-note="4:10-4:35 | Walk through PPAPP's statewide branch footprint managed by Bahagian Rangkaian Perpustakaan across all five Penang districts: 54 state-listed static outlets per PPAPP's official directory (1 HQ, 5 District, 5 Town/Mall/Digital, and 43 State Perpustakaan Desa, rising to 49 with PNM Siber Ilmu units), plus 12 Mobile Library units (11 buses and MOBBY Van).">
+        <div class="m-header"><h1><span class="mif-earth fg-cyan"></span>Statewide Five-District Branch Network</h1><div class="m-badge"><span class="mif-library"></span>Organization Background</div></div>
+        <div class="m-body">
+          <div style="display:grid; grid-template-columns:repeat(3, 1fr); grid-template-rows:repeat(2, minmax(0, 1fr)); gap:16px; height:100%; min-height:0;">
+            <div class="m-tile" style="display:flex; flex-direction:column;">
+              <div class="m-tile-head" style="background:var(--metro-cobalt); padding:9px 12px; font-size:14px;"><span class="mif-library"></span><span>1. Seberang Perai Utara (SPU)</span><span style="margin-left:auto; background:rgba(0,0,0,0.28); border:1px solid rgba(255,255,255,0.38); padding:2px 8px; font-size:11.5px; font-weight:700; white-space:nowrap;">13 Libraries</span></div>
+              <div class="m-tile-body" style="padding:12px 15px;">
+                <ul class="m-list no-bullet" style="--lead-color:var(--metro-teal); justify-content:flex-start; gap:11px;">
+                  <li style="font-size:13.5px; line-height:1.33; display:flex; align-items:flex-start; gap:9px;"><span class="mission-icon" style="width:22px; height:22px; font-size:11px; background:var(--metro-cobalt); margin-top:1px;"><span class="mif-star-full"></span></span><span><strong style="color:var(--metro-cobalt);">District Library (1):</strong> Cawangan Bertam (Kepala Batas).</span></li>
+                  <li style="font-size:13.5px; line-height:1.33; display:flex; align-items:flex-start; gap:9px;"><span class="mission-icon" style="width:22px; height:22px; font-size:11px; background:var(--metro-cobalt); margin-top:1px;"><span class="mif-books"></span></span><span><strong style="color:var(--metro-cobalt);">Town &amp; Digital (2):</strong> Pekan Bagan Ajam &amp; PPAPP@Digital Tasek Gelugor (+ Penaga &amp; PDL Butterworth).</span></li>
+                  <li style="font-size:13.5px; line-height:1.33; display:flex; align-items:flex-start; gap:9px;"><span class="mission-icon" style="width:22px; height:22px; font-size:11px; background:var(--metro-cobalt); margin-top:1px;"><span class="mif-home"></span></span><span><strong style="color:var(--metro-cobalt);">Perpustakaan Desa (10):</strong> Rumah Ilmu Teluk Air Tawar, Pinang Tunggal, Kg Tok Bedu, Kota Aur &amp; 6 more.</span></li>
+                </ul>
+              </div>
+            </div>
+            <div class="m-tile" style="display:flex; flex-direction:column;">
+              <div class="m-tile-head" style="background:var(--metro-teal); padding:9px 12px; font-size:14px;"><span class="mif-library"></span><span>2. Seberang Perai Tengah (SPT)</span><span style="margin-left:auto; background:rgba(0,0,0,0.28); border:1px solid rgba(255,255,255,0.38); padding:2px 8px; font-size:11.5px; font-weight:700; white-space:nowrap;">15 Libraries</span></div>
+              <div class="m-tile-body" style="padding:12px 15px;">
+                <ul class="m-list no-bullet" style="--lead-color:var(--metro-teal); justify-content:flex-start; gap:10px;">
+                  <li style="font-size:13.5px; line-height:1.32; display:flex; align-items:flex-start; gap:9px;"><span class="mission-icon" style="width:22px; height:22px; font-size:11px; margin-top:1px;"><span class="mif-star-full"></span></span><span><strong>State HQ &amp; District (2):</strong> Seberang Jaya HQ (JKR 2118) &amp; Cawangan Bukit Mertajam.</span></li>
+                  <li style="font-size:13.5px; line-height:1.32; display:flex; align-items:flex-start; gap:9px;"><span class="mission-icon" style="width:22px; height:22px; font-size:11px; margin-top:1px;"><span class="mif-books"></span></span><span><strong>Mall Library (1):</strong> AEON Mall Bukit Mertajam (Alma).</span></li>
+                  <li style="font-size:13.5px; line-height:1.32; display:flex; align-items:flex-start; gap:9px;"><span class="mission-icon" style="width:22px; height:22px; font-size:11px; margin-top:1px;"><span class="mif-home"></span></span><span><strong>Perpustakaan Desa (12):</strong> Penanti, Rumah Buku Seberang Jaya, Bukit Teh, Machang Bubok, Berapit, Alma, Juru &amp; 5 more.</span></li>
+                </ul>
+              </div>
+            </div>
+            <div class="m-tile" style="display:flex; flex-direction:column;">
+              <div class="m-tile-head" style="background:var(--metro-emerald); padding:9px 12px; font-size:14px;"><span class="mif-library"></span><span>3. Seberang Perai Selatan (SPS)</span><span style="margin-left:auto; background:rgba(0,0,0,0.28); border:1px solid rgba(255,255,255,0.38); padding:2px 8px; font-size:11.5px; font-weight:700; white-space:nowrap;">11 Libraries</span></div>
+              <div class="m-tile-body" style="padding:12px 15px;">
+                <ul class="m-list no-bullet" style="--lead-color:var(--metro-teal); justify-content:flex-start; gap:11px;">
+                  <li style="font-size:13.5px; line-height:1.33; display:flex; align-items:flex-start; gap:9px;"><span class="mission-icon" style="width:22px; height:22px; font-size:11px; background:var(--metro-emerald); margin-top:1px;"><span class="mif-star-full"></span></span><span><strong style="color:var(--metro-emerald);">District Library (1):</strong> Cawangan Jawi (Sungai Bakap).</span></li>
+                  <li style="font-size:13.5px; line-height:1.33; display:flex; align-items:flex-start; gap:9px;"><span class="mission-icon" style="width:22px; height:22px; font-size:11px; background:var(--metro-emerald); margin-top:1px;"><span class="mif-books"></span></span><span><strong style="color:var(--metro-emerald);">Town Library (1):</strong> Pekan Simpang Ampat.</span></li>
+                  <li style="font-size:13.5px; line-height:1.33; display:flex; align-items:flex-start; gap:9px;"><span class="mission-icon" style="width:22px; height:22px; font-size:11px; background:var(--metro-emerald); margin-top:1px;"><span class="mif-home"></span></span><span><strong style="color:var(--metro-emerald);">Perpustakaan Desa (9):</strong> Sg. Kechil, Changkat, Sungai Duri, Sungai Bakau, Bukit Tambun, Lima Kongsi &amp; 3 more.</span></li>
+                </ul>
+              </div>
+            </div>
+            <div class="m-tile" style="display:flex; flex-direction:column;">
+              <div class="m-tile-head" style="background:var(--metro-orange); padding:9px 12px; font-size:14px;"><span class="mif-earth"></span><span>4. Daerah Timur Laut (DTL - Island)</span><span style="margin-left:auto; background:rgba(0,0,0,0.28); border:1px solid rgba(255,255,255,0.38); padding:2px 8px; font-size:11.5px; font-weight:700; white-space:nowrap;">8 Libraries</span></div>
+              <div class="m-tile-body" style="padding:12px 15px;">
+                <ul class="m-list no-bullet" style="--lead-color:var(--metro-teal); justify-content:flex-start; gap:11px;">
+                  <li style="font-size:13.5px; line-height:1.33; display:flex; align-items:flex-start; gap:9px;"><span class="mission-icon" style="width:22px; height:22px; font-size:11px; background:var(--metro-orange); margin-top:1px;"><span class="mif-star-full"></span></span><span><strong style="color:var(--metro-orange);">District Library (1):</strong> Cawangan George Town (Jalan Scotland).</span></li>
+                  <li style="font-size:13.5px; line-height:1.33; display:flex; align-items:flex-start; gap:9px;"><span class="mission-icon" style="width:22px; height:22px; font-size:11px; background:var(--metro-orange); margin-top:1px;"><span class="mif-laptop"></span></span><span><strong style="color:var(--metro-orange);">City Mall Hub (1):</strong> PPAPP Lounge @ KOMTAR (Pickatale &amp; digital reading).</span></li>
+                  <li style="font-size:13.5px; line-height:1.33; display:flex; align-items:flex-start; gap:9px;"><span class="mission-icon" style="width:22px; height:22px; font-size:11px; background:var(--metro-orange); margin-top:1px;"><span class="mif-home"></span></span><span><strong style="color:var(--metro-orange);">Perpustakaan Desa (6):</strong> Kampung Rawa, Jalan Kedah, Gat Lebuh Macallum, Harmoni, Batu Uban, Wakaf Hj. Gayah.</span></li>
+                </ul>
+              </div>
+            </div>
+            <div class="m-tile" style="display:flex; flex-direction:column;">
+              <div class="m-tile-head" style="background:var(--metro-indigo); padding:9px 12px; font-size:14px;"><span class="mif-earth"></span><span>5. Daerah Barat Daya (DBD - Island)</span><span style="margin-left:auto; background:rgba(0,0,0,0.28); border:1px solid rgba(255,255,255,0.38); padding:2px 8px; font-size:11.5px; font-weight:700; white-space:nowrap;">7 Libraries</span></div>
+              <div class="m-tile-body" style="padding:12px 15px;">
+                <ul class="m-list no-bullet" style="--lead-color:var(--metro-teal); justify-content:flex-start; gap:11px;">
+                  <li style="font-size:13.5px; line-height:1.33; display:flex; align-items:flex-start; gap:9px;"><span class="mission-icon" style="width:22px; height:22px; font-size:11px; background:var(--metro-indigo); margin-top:1px;"><span class="mif-star-full"></span></span><span><strong style="color:var(--metro-indigo);">District Library (1):</strong> Cawangan Balik Pulau (Jalan Balik Pulau).</span></li>
+                  <li style="font-size:13.5px; line-height:1.33; display:flex; align-items:flex-start; gap:9px;"><span class="mission-icon" style="width:22px; height:22px; font-size:11px; background:var(--metro-indigo); margin-top:1px;"><span class="mif-home"></span></span><span><strong style="color:var(--metro-indigo);">Perpustakaan Desa (6):</strong> Teluk Tempoyak, Bukit Gedung, Sungai Ara, Permatang Pasir, Pulau Betong &amp; Pantai Acheh.</span></li>
+                </ul>
+              </div>
+            </div>
+            <div class="m-tile" style="background:var(--metro-dark); border:none; border-left:10px solid var(--metro-cyan); color:#fff; display:flex; flex-direction:column; justify-content:space-between; padding:14px 16px;">
+              <div>
+                <div style="font-size:15.5px; font-weight:700; color:var(--metro-cyan); display:flex; align-items:center; gap:9px;"><span class="mif-truck" style="font-size:21px;"></span>Statewide Rural &amp; Mobile Reach</div>
+                <div style="font-size:12px; color:#cbd5e1; margin-top:4px; font-weight:600;">54 Static Outlets (1 HQ + 5 District + 5 Town/Mall/Digital + 43 Desa)</div>
+              </div>
+              <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px;">
+                <div style="background:#262626; padding:10px 8px; text-align:center; border-top:4px solid var(--metro-emerald);"><div style="font-size:28px; font-weight:700; color:#4ade80;">43</div><div style="font-size:11.5px; color:#cbd5e1; margin-top:2px;">State Desa<br>(49 incl. PNM)</div></div>
+                <div style="background:#262626; padding:10px 8px; text-align:center; border-top:4px solid var(--metro-amber);"><div style="font-size:28px; font-weight:700; color:var(--metro-amber);">12</div><div style="font-size:11.5px; color:#cbd5e1; margin-top:2px;">Mobile Library Units<br>(11 Buses + MOBBY)</div></div>
+              </div>
+              <div style="font-size:12px; color:#d7e1ee; line-height:1.35;">Weekly HQ book-box rotation plus mobile school and village outreach across mainland and island Penang.</div>
+            </div>
+          </div>
+        </div>
+        <div class="m-footer"><div class="m-footer-left"><div class="m-footer-strip"></div><span>IML310 Library Fieldworks | Muhamad Nasrul Bin Hussain (2024620964) | UiTM Kedah - PPAPP</span></div><div class="m-footer-num">10 / 29</div></div>
+      </section>
+
+      <!-- SLIDE 11: 8-WEEK ROTATIONAL SCHEDULE -->
+      <section class="slide" style="--accent:var(--metro-cobalt);" data-title="Eight-Week Rotational Journey" data-note="4:35-5:15 | Walk briskly through the 8-week rotation across 38 active days (accounting for Maulidur Rasul and Malaysia Day public holidays): Weeks 1-2 covered back-office BPPK cataloging (1,300 QA vols, 76 Koha copies) and BTM IT infrastructure; Weeks 3-6 covered BPPM HQ circulation/reference, Children's Library, 5 regional branches, PPKI Snoezelen literacy, #QuranHour, UiTM Permatang Pauh, and 69th National Day outreach; Weeks 7-8 focused on leading the 360-degree Virtual Tour project across 7 locations, Day 38 Final Presentation, and handing over the GitHub repo.">
+        <div class="m-header"><h1><span class="mif-calendar fg-cyan"></span>Eight-Week Rotational Journey (27 July - 18 Sept 2026)</h1><div class="m-badge"><span class="mif-cogs"></span>Tasks &amp; Project</div></div>
+        <div class="m-body">
+          <div class="grid-4x2">
+            <div class="week-tile" style="--wk-col:var(--metro-cobalt);">
+              <div class="week-tile-head"><span class="mif-books"></span>WEEK 1 | BPPK</div>
+              <div class="week-tile-meta"><span>27 - 31 Jul 2026</span><span>Days 1 - 5</span></div>
+              <div class="week-tile-body"><ul class="week-list">
+                <li>HQ onboarding &amp; <strong>1,300-vol QA</strong> (BPPK.BRG.01/5).</li>
+                <li><strong>76 Koha copies</strong> cataloged (5 titles, MARC21/DDC).</li>
+                <li>RFID tagging, 2.5cm spine labels &amp; branch dispatch.</li>
+              </ul></div>
+            </div>
+            <div class="week-tile" style="--wk-col:var(--metro-cyan);">
+              <div class="week-tile-head"><span class="mif-wrench"></span>WEEK 2 | BTM (IT)</div>
+              <div class="week-tile-meta"><span>3 - 7 Aug 2026</span><span>Days 6 - 10</span></div>
+              <div class="week-tile-body"><ul class="week-list">
+                <li>Server EMS monitoring &amp; Boardroom AV standby.</li>
+                <li><strong>Win 11 Pro</strong> / Acronis imaging, SSD &amp; RAM upgrades.</li>
+                <li>Cat6 LAN cabling &amp; workstation security audits.</li>
+              </ul></div>
+            </div>
+            <div class="week-tile" style="--wk-col:var(--metro-teal);">
+              <div class="week-tile-head"><span class="mif-library"></span>WEEK 3 | BPPM</div>
+              <div class="week-tile-meta"><span>10 - 15 Aug 2026</span><span>Days 11 - 16</span></div>
+              <div class="week-tile-body"><ul class="week-list">
+                <li>Circulation (3-min loans, Book Drop, DDC 600).</li>
+                <li>Reference <strong>72-reel</strong> microfilm &amp; SK Permatang Pasir.</li>
+                <li>Children's Library &amp; weekend counter duties.</li>
+              </ul></div>
+            </div>
+            <div class="week-tile" style="--wk-col:var(--metro-emerald);">
+              <div class="week-tile-head"><span class="mif-truck"></span>WEEK 4 | Rangkaian</div>
+              <div class="week-tile-meta"><span>18 - 22 Aug 2026</span><span>Days 17 - 21</span></div>
+              <div class="week-tile-body"><ul class="week-list">
+                <li>Rural &amp; digital stops: <strong>Penanti</strong> &amp; <strong>Tasek Gelugor</strong>.</li>
+                <li>Branch counters: <strong>AEON BM</strong>, <strong>Bagan Ajam</strong> &amp; <strong>Bertam</strong>.</li>
+                <li>School outreach &amp; quiz at <strong>SK Macang Bubok</strong>.</li>
+              </ul></div>
+            </div>
+            <div class="week-tile" style="--wk-col:var(--metro-indigo);">
+              <div class="week-tile-head"><span class="mif-organization"></span>WEEK 5 | Literasi &amp; Promosi</div>
+              <div class="week-tile-meta"><span>26 - 30 Aug 2026</span><span>Days 22 - 26</span></div>
+              <div class="week-tile-body"><ul class="week-list">
+                <li><strong>PPKI SK Bandar Baru Perda</strong> (Snoezelen room).</li>
+                <li><strong>Gemini AI</strong> Merdeka booth props &amp; Children's craft.</li>
+                <li><strong>#QuranHour</strong> &amp; <strong>Karnival Merdeka @ UiTM</strong>.</li>
+              </ul></div>
+            </div>
+            <div class="week-tile" style="--wk-col:var(--metro-orange);">
+              <div class="week-tile-head"><span class="mif-earth"></span>WEEK 6 | Outreach &amp; Branch</div>
+              <div class="week-tile-meta"><span>31 Aug - 5 Sept 2026</span><span>Days 27 - 30</span></div>
+              <div class="week-tile-body"><ul class="week-list">
+                <li><strong>69th National Day</strong> Pavilion @ Padang Kota Lama.</li>
+                <li><strong>Tadika Konstantinopel (45 kids)</strong> &amp; BPPK labels.</li>
+                <li><strong>KOMTAR (Pickatale)</strong> &amp; <strong>DTL (Jalan Scotland)</strong>.</li>
+              </ul></div>
+            </div>
+            <div class="week-tile" style="--wk-col:var(--metro-crimson);">
+              <div class="week-tile-head"><span class="mif-camera"></span>WEEK 7 | Projek Khas</div>
+              <div class="week-tile-meta"><span>8 - 12 Sept 2026</span><span>Days 31 - 35</span></div>
+              <div class="week-tile-body"><ul class="week-list">
+                <li><strong>360° Virtual Tour</strong> plan &amp; integrity posters.</li>
+                <li>Tripod &amp; blue-tape privacy capture workflow.</li>
+                <li><strong>6-branch shoot:</strong> Bertam, Jawi, BM, Alma, KOMTAR, DTL.</li>
+              </ul></div>
+            </div>
+            <div class="week-tile" style="--wk-col:var(--metro-amber);">
+              <div class="week-tile-head" style="font-size:13px; letter-spacing:-0.2px; white-space:nowrap;"><span class="mif-rocket"></span>WEEK 8 | Projek Khas &amp; Final Presentation</div>
+              <div class="week-tile-meta"><span>15 - 18 Sept 2026</span><span>Days 36 - 38</span></div>
+              <div class="week-tile-body"><ul class="week-list">
+                <li><strong>Seberang Jaya HQ (151 nodes)</strong> panoramic capture.</li>
+                <li><strong>16 Sept Malaysia Day sprint</strong> @ Butterworth Digital Library.</li>
+                <li>Cross-device QA, <strong>Day 38</strong> demo &amp; <strong>GitHub</strong> handover.</li>
+              </ul></div>
+            </div>
+          </div>
+        </div>
+        <div class="m-footer"><div class="m-footer-left"><div class="m-footer-strip"></div><span>IML310 Library Fieldworks | Muhamad Nasrul Bin Hussain (2024620964) | UiTM Kedah - PPAPP</span></div><div class="m-footer-num">11 / 29</div></div>
+      </section>
+
+      <!-- SLIDE 12: WEEK 1 EVIDENCE -->
+      <section class="slide" style="--accent:var(--metro-cobalt); --wk-col:var(--metro-cobalt);" data-title="Week 1 Evidence: BPPK" data-note="4:50-5:10 | Week 1 photo evidence at BPPK: Day 1 HQ onboarding at Seberang Jaya, inspecting 1,300 new acquisitions via BPPK.BRG.01/5 for printing defects, cataloging 76 copies across 5 titles in Koha ILS, and completing RFID tagging plus branch pigeonhole dispatch.">
+        <div class="m-header"><h1><span class="mif-books fg-cyan"></span>Week 1 Fieldwork Evidence: BPPK (27 - 31 July 2026)</h1><div class="m-badge"><span class="mif-cogs"></span>Tasks &amp; Project</div></div>
+        <div class="m-body">
+          <div class="grid-2" style="grid-template-columns:380px 1fr; gap:18px;">
+            <div style="display:flex; flex-direction:column; gap:12px; min-height:0;">
+              <div class="week-tile" style="flex:1;">
+                <div class="week-tile-head"><span class="mif-books"></span>WEEK 1 | Acquisition &amp; Technical</div>
+                <div class="week-tile-meta"><span>27 - 31 July 2026</span><span>Days 1 - 5 | HQ</span></div>
+                <div class="week-tile-body">
+                  <ul class="week-list">
+                    <li><strong>Units:</strong> Unit Perolehan Koleksi &amp; Unit Pendokumentasian dan Teknikal.</li>
+                    <li><strong>Acquisition QA:</strong> Audited <strong>1,300 new volumes</strong> (Form BPPK.BRG.01/5) for uncut pages &amp; binding flaws.</li>
+                    <li><strong>Koha Cataloging:</strong> Cataloged <strong>76 copies</strong> (5 titles) with MARC21/RDA, Sears headings &amp; DDC notation.</li>
+                    <li><strong>End Processing:</strong> Applied RFID tags, 2.5cm spine labels, property stamps &amp; sorted branch consignments.</li>
+                  </ul>
+                </div>
+              </div>
+              <div style="background:var(--metro-dark); border-left:8px solid var(--metro-cobalt); padding:10px 13px; color:#e2e8f0; font-size:12.5px; line-height:1.35;">
+                <strong style="color:var(--metro-cyan);">Takeaway:</strong> Mastered end-to-end PPAPP acquisition QA and strict 14-working-day cataloging turnaround in Koha.
+              </div>
+            </div>
+            <div class="photo-grid-2x2">
+              <div class="m-photo-tile"><div class="m-photo-wrap"><img src="../media/report-figures/reporting-for-duty.jpg" alt="Day 1 Reporting"></div><div class="m-photo-cap" style="--cap-bg:var(--metro-cobalt);">Day 1 reporting &amp; onboarding at PPAPP Seberang Jaya HQ</div></div>
+              <div class="m-photo-tile"><div class="m-photo-wrap"><img src="../media/evidence/day-02/IMG_20260728_093221.jpg" alt="1300-Vol QA"></div><div class="m-photo-cap" style="--cap-bg:var(--metro-cobalt);">1,300-volume physical QA check for print &amp; binding defects</div></div>
+              <div class="m-photo-tile"><div class="m-photo-wrap"><img src="../media/report-figures/koha-cataloguing-interface.png" alt="Koha Cataloging"></div><div class="m-photo-cap" style="--cap-bg:var(--metro-cobalt);">Koha ILS MARC21/RDA cataloging (76 copies across 5 titles)</div></div>
+              <div class="m-photo-tile"><div class="m-photo-wrap"><img src="../media/evidence/day-05/IMG_20260731_160330.jpg" alt="Branch Consignment"></div><div class="m-photo-cap" style="--cap-bg:var(--metro-cobalt);">RFID prep, 2.5cm spine labels &amp; branch dispatch packs</div></div>
+            </div>
+          </div>
+        </div>
+        <div class="m-footer"><div class="m-footer-left"><div class="m-footer-strip"></div><span>IML310 Library Fieldworks | Muhamad Nasrul Bin Hussain (2024620964) | UiTM Kedah - PPAPP</span></div><div class="m-footer-num">12 / 29</div></div>
+      </section>
+
+      <!-- SLIDE 13: WEEK 2 EVIDENCE -->
+      <section class="slide" style="--accent:var(--metro-cyan); --wk-col:var(--metro-cyan);" data-title="Week 2 Evidence: BTM (IT)" data-note="5:10-5:30 | Week 2 photo evidence at BTM IT Division: server room EMS temperature and UPS monitoring, Main Auditorium laptop and AV standby, workstation PSU/SSD/RAM hardware upgrades, Acronis Win 11 Pro bare-metal cloning, Cat6 LAN crimping, and PC Audit Toolkit compliance.">
+        <div class="m-header"><h1><span class="mif-wrench fg-cyan"></span>Week 2 Fieldwork Evidence: BTM IT (3 - 7 Aug 2026)</h1><div class="m-badge"><span class="mif-cogs"></span>Tasks &amp; Project</div></div>
+        <div class="m-body">
+          <div class="grid-2" style="grid-template-columns:380px 1fr; gap:18px;">
+            <div style="display:flex; flex-direction:column; gap:12px; min-height:0;">
+              <div class="week-tile" style="flex:1;">
+                <div class="week-tile-head"><span class="mif-wrench"></span>WEEK 2 | IT Infrastructure</div>
+                <div class="week-tile-meta"><span>3 - 7 August 2026</span><span>Days 6 - 10 | HQ</span></div>
+                <div class="week-tile-body">
+                  <ul class="week-list">
+                    <li><strong>Division:</strong> Bahagian Teknologi Maklumat (BTM Software &amp; Hardware Lab).</li>
+                    <li><strong>Hardware &amp; OS:</strong> Installed 4GB RAM, ADATA SU650 SSDs &amp; imaged <strong>Win 11 Pro</strong> via Acronis PE.</li>
+                    <li><strong>Network &amp; Security:</strong> Crimped ANSI/TIA-568B Cat6 LAN cables &amp; ran PC Audit Toolkit checks.</li>
+                    <li><strong>Operations:</strong> Monitored Server Room EMS/UPS panels &amp; supported Main Auditorium Boardroom AV.</li>
+                  </ul>
+                </div>
+              </div>
+              <div style="background:var(--metro-dark); border-left:8px solid var(--metro-cyan); padding:10px 13px; color:#e2e8f0; font-size:12.5px; line-height:1.35;">
+                <strong style="color:var(--metro-cyan);">Takeaway:</strong> Built hands-on fluency in library workstation lifecycle support, structured cabling, and IT audit controls.
+              </div>
+            </div>
+            <div class="photo-grid-2x2">
+              <div class="m-photo-tile"><div class="m-photo-wrap"><img src="../media/evidence/day-06/IMG_20260803_093745.jpg" alt="Server EMS"></div><div class="m-photo-cap" style="--cap-bg:var(--metro-cyan);">Server Room EMS temperature &amp; UPS monitoring panel</div></div>
+              <div class="m-photo-tile"><div class="m-photo-wrap"><img src="../media/evidence/day-07/IMG_20260804_094317.jpg" alt="Auditorium AV"></div><div class="m-photo-cap" style="--cap-bg:var(--metro-cyan);">Main Auditorium laptop deployment &amp; meeting AV standby</div></div>
+              <div class="m-photo-tile"><div class="m-photo-wrap"><img src="../media/evidence/day-09/IMG_20260806_090626.jpg" alt="Hardware Upgrade"></div><div class="m-photo-cap" style="--cap-bg:var(--metro-cyan);">Desktop PSU troubleshooting, SSD &amp; 4GB RAM upgrades</div></div>
+              <div class="m-photo-tile"><div class="m-photo-wrap"><img src="../media/evidence/day-09/IMG_20260806_104446.jpg" alt="Acronis PE"></div><div class="m-photo-cap" style="--cap-bg:var(--metro-cyan);">Acronis True Image PE &amp; Windows 11 Pro cloning</div></div>
+            </div>
+          </div>
+        </div>
+        <div class="m-footer"><div class="m-footer-left"><div class="m-footer-strip"></div><span>IML310 Library Fieldworks | Muhamad Nasrul Bin Hussain (2024620964) | UiTM Kedah - PPAPP</span></div><div class="m-footer-num">13 / 29</div></div>
+      </section>
+
+      <!-- SLIDE 14: WEEK 3 EVIDENCE -->
+      <section class="slide" style="--accent:var(--metro-teal); --wk-col:var(--metro-teal);" data-title="Week 3 Evidence: BPPM" data-note="5:30-5:50 | Week 3 photo evidence at BPPM HQ: frontline circulation counter (3-min loan KPI, Book Drop, overdue reminders), SK Permatang Pasir school outreach booth (195 pupils), Reference 72-reel microfilm cabinet check and CopiBook scanner, and weekend Children's Library storytelling.">
+        <div class="m-header"><h1><span class="mif-library fg-cyan"></span>Week 3 Fieldwork Evidence: BPPM (10 - 15 Aug 2026)</h1><div class="m-badge"><span class="mif-cogs"></span>Tasks &amp; Project</div></div>
+        <div class="m-body">
+          <div class="grid-2" style="grid-template-columns:380px 1fr; gap:18px;">
+            <div style="display:flex; flex-direction:column; gap:12px; min-height:0;">
+              <div class="week-tile" style="flex:1;">
+                <div class="week-tile-head"><span class="mif-library"></span>WEEK 3 | Patron Services (HQ)</div>
+                <div class="week-tile-meta"><span>10 - 15 August 2026</span><span>Days 11 - 16 | HQ &amp; School</span></div>
+                <div class="week-tile-body">
+                  <ul class="week-list">
+                    <li><strong>Units:</strong> Unit Sirkulasi &amp; Rujukan, Perpustakaan Kanak-Kanak &amp; Unit Promosi.</li>
+                    <li><strong>Circulation:</strong> Handled 3-min Koha checkouts, Book Drop clearing, DDC 600 &amp; new-arrival displays.</li>
+                    <li><strong>Reference Archive:</strong> Verified <strong>72 microfilm reels</strong>, indexed news clippings (BRG.02/5) &amp; CopiBook scan.</li>
+                    <li><strong>Outreach &amp; Youth:</strong> Facilitated SK Permatang Pasir outreach &amp; weekend Children's reading circle.</li>
+                  </ul>
+                </div>
+              </div>
+              <div style="background:var(--metro-dark); border-left:8px solid var(--metro-teal); padding:10px 13px; color:#e2e8f0; font-size:12.5px; line-height:1.35;">
+                <strong style="color:var(--metro-cyan);">Takeaway:</strong> Experienced full-spectrum public services from 3-minute Client Charter desks to rare heritage preservation.
+              </div>
+            </div>
+            <div class="photo-grid-2x2">
+              <div class="m-photo-tile"><div class="m-photo-wrap"><img src="../media/evidence/day-12/IMG_20260811_093046.jpg" alt="Circulation Desk"></div><div class="m-photo-cap" style="--cap-bg:var(--metro-teal);">Unit Sirkulasi &amp; Rujukan Koha front-desk counter</div></div>
+              <div class="m-photo-tile"><div class="m-photo-wrap"><img src="../media/evidence/day-13/IMG_20260812_090322.jpg" alt="SK Permatang Pasir"></div><div class="m-photo-cap" style="--cap-bg:var(--metro-teal);">SK Permatang Pasir school outreach &amp; quiz station</div></div>
+              <div class="m-photo-tile"><div class="m-photo-wrap"><img src="../media/evidence/day-15/IMG_20260814_160546.jpg" alt="Microfilm Archive"></div><div class="m-photo-cap" style="--cap-bg:var(--metro-teal);">Reference 72-reel microfilm drawer verification</div></div>
+              <div class="m-photo-tile"><div class="m-photo-wrap"><img src="../media/evidence/day-16/IMG_20260815_110454.jpg" alt="Childrens Circle"></div><div class="m-photo-cap" style="--cap-bg:var(--metro-teal);">Weekend Children's Library storytelling &amp; reading circle</div></div>
+            </div>
+          </div>
+        </div>
+        <div class="m-footer"><div class="m-footer-left"><div class="m-footer-strip"></div><span>IML310 Library Fieldworks | Muhamad Nasrul Bin Hussain (2024620964) | UiTM Kedah - PPAPP</span></div><div class="m-footer-num">14 / 29</div></div>
+      </section>
+
+      <!-- SLIDE 15: WEEK 4 EVIDENCE -->
+      <section class="slide" style="--accent:var(--metro-emerald); --wk-col:var(--metro-emerald);" data-title="Week 4 Evidence: Rangkaian" data-note="5:50-6:10 | Week 4 photo evidence across Bahagian Rangkaian Perpustakaan: Penanti village library community cleanup and internet inspection, SK Macang Bubok Info Hunt plus AEON Mall Alma counter, Perpustakaan Digital Tasek Gelugor bulk shelving, Pekan Bagan Ajam counter, and Cawangan Bertam district operations.">
+        <div class="m-header"><h1><span class="mif-truck fg-cyan"></span>Week 4 Fieldwork Evidence: Branch Network (18 - 22 Aug 2026)</h1><div class="m-badge"><span class="mif-cogs"></span>Tasks &amp; Project</div></div>
+        <div class="m-body">
+          <div class="grid-2" style="grid-template-columns:380px 1fr; gap:18px;">
+            <div style="display:flex; flex-direction:column; gap:12px; min-height:0;">
+              <div class="week-tile" style="flex:1;">
+                <div class="week-tile-head"><span class="mif-truck"></span>WEEK 4 | Rangkaian Branches</div>
+                <div class="week-tile-meta"><span>18 - 22 August 2026</span><span>Days 17 - 21 | 5 Branches</span></div>
+                <div class="week-tile-body">
+                  <ul class="week-list">
+                    <li><strong>Sites:</strong> Penanti, AEON Mall BM, Digital Tasek Gelugor, Bagan Ajam, Bertam &amp; SK Macang Bubok.</li>
+                    <li><strong>Rural &amp; School:</strong> Community gotong-royong &amp; workstations at Penanti; Info Hunt at SK Macang Bubok.</li>
+                    <li><strong>Mall &amp; Digital:</strong> Front-desk Koha service at AEON Alma; bulk collection shelving at PDTG.</li>
+                    <li><strong>Town &amp; District:</strong> Educational toy audit at Bagan Ajam; local history &amp; counter ops at Bertam.</li>
+                  </ul>
+                </div>
+              </div>
+              <div style="background:var(--metro-dark); border-left:8px solid var(--metro-emerald); padding:10px 13px; color:#e2e8f0; font-size:12.5px; line-height:1.35;">
+                <strong style="color:var(--metro-cyan);">Takeaway:</strong> Saw firsthand how rural village hubs, mall corners, digital centers, and district libraries adapt to local users.
+              </div>
+            </div>
+            <div class="photo-grid-2x2">
+              <div class="m-photo-tile"><div class="m-photo-wrap"><img src="../media/evidence/day-17/IMG_20260818_112047.jpg" alt="Penanti Branch"></div><div class="m-photo-cap" style="--cap-bg:var(--metro-emerald);">PPAPP @ Penanti village library counter &amp; community support</div></div>
+              <div class="m-photo-tile"><div class="m-photo-wrap"><img src="../media/evidence/day-19/IMG_20260820_090131.jpg" alt="Digital Tasek Gelugor"></div><div class="m-photo-cap" style="--cap-bg:var(--metro-emerald);">Perpustakaan Digital Tasek Gelugor interior &amp; shelving</div></div>
+              <div class="m-photo-tile"><div class="m-photo-wrap"><img src="../media/evidence/day-20/IMG_20260821_122158.jpg" alt="Bagan Ajam"></div><div class="m-photo-cap" style="--cap-bg:var(--metro-emerald);">Pekan Bagan Ajam counter duties &amp; patron service</div></div>
+              <div class="m-photo-tile"><div class="m-photo-wrap"><img src="../media/evidence/day-21/IMG_20260822_094318.jpg" alt="Cawangan Bertam"></div><div class="m-photo-cap" style="--cap-bg:var(--metro-emerald);">Cawangan Bertam district library gallery &amp; reading hall</div></div>
+            </div>
+          </div>
+        </div>
+        <div class="m-footer"><div class="m-footer-left"><div class="m-footer-strip"></div><span>IML310 Library Fieldworks | Muhamad Nasrul Bin Hussain (2024620964) | UiTM Kedah - PPAPP</span></div><div class="m-footer-num">15 / 29</div></div>
+      </section>
+
+      <!-- SLIDE 16: WEEK 5 EVIDENCE -->
+      <section class="slide" style="--accent:var(--metro-indigo); --wk-col:var(--metro-indigo);" data-title="Week 5 Evidence: Literasi & Promosi" data-note="6:10-6:30 | Week 5 photo evidence under Unit Gerakan Literasi and Promosi: PPKI SK Bandar Baru Perda multi-sensory Snoezelen workshop, Gemini AI National Day booth prop production, State Malaysia #QuranHour ceremony, Karnival Ambang Merdeka @ UiTM Permatang Pauh, and Sunday Children's Library Merdeka crafts.">
+        <div class="m-header"><h1><span class="mif-organization fg-cyan"></span>Week 5 Fieldwork Evidence: Literacy &amp; Promo (26 - 30 Aug 2026)</h1><div class="m-badge"><span class="mif-cogs"></span>Tasks &amp; Project</div></div>
+        <div class="m-body">
+          <div class="grid-2" style="grid-template-columns:380px 1fr; gap:18px;">
+            <div style="display:flex; flex-direction:column; gap:12px; min-height:0;">
+              <div class="week-tile" style="flex:1;">
+                <div class="week-tile-head"><span class="mif-organization"></span>WEEK 5 | Inclusive &amp; Outreach</div>
+                <div class="week-tile-meta"><span>26 - 30 August 2026</span><span>Days 22 - 26 | HQ &amp; UiTM</span></div>
+                <div class="week-tile-body">
+                  <ul class="week-list">
+                    <li><strong>Units:</strong> Unit Gerakan Literasi (UGL), Unit Promosi &amp; Perpustakaan Kanak-Kanak.</li>
+                    <li><strong>Inclusive Service:</strong> Guided <strong>PPKI SK Bandar Baru Perda</strong> pupils in the multi-sensory Snoezelen room.</li>
+                    <li><strong>Creative Outreach:</strong> Designed <strong>Gemini AI</strong> Merdeka photo props; attended <strong>Malaysia #QuranHour</strong>.</li>
+                    <li><strong>Weekend Carnival:</strong> Co-managed <strong>Karnival Ambang Merdeka @ UiTM</strong> &amp; Children's paper crafts.</li>
+                  </ul>
+                </div>
+              </div>
+              <div style="background:var(--metro-dark); border-left:8px solid var(--metro-indigo); padding:10px 13px; color:#e2e8f0; font-size:12.5px; line-height:1.35;">
+                <strong style="color:var(--metro-cyan);">Takeaway:</strong> Inclusive library rooms and festival carnivals actively lower barriers for special-needs and youth communities.
+              </div>
+            </div>
+            <div class="photo-grid-2x2">
+              <div class="m-photo-tile"><div class="m-photo-wrap"><img src="../media/evidence/day-22/IMG_20260826_110119.jpg" alt="Snoezelen PPKI"></div><div class="m-photo-cap" style="--cap-bg:var(--metro-indigo);">PPKI SK Bandar Baru Perda multi-sensory Snoezelen session</div></div>
+              <div class="m-photo-tile"><div class="m-photo-wrap"><img src="../media/evidence/day-24/IMG_20260828_092122.jpg" alt="QuranHour"></div><div class="m-photo-cap" style="--cap-bg:var(--metro-indigo);">State Malaysia #QuranHour ceremony at HQ Main Auditorium</div></div>
+              <div class="m-photo-tile"><div class="m-photo-wrap"><img src="../media/evidence/day-25/IMG_20260829_100402.jpg" alt="UiTM Merdeka"></div><div class="m-photo-cap" style="--cap-bg:var(--metro-indigo);">Karnival Ambang Merdeka booth @ UiTM Permatang Pauh</div></div>
+              <div class="m-photo-tile"><div class="m-photo-wrap"><img src="../media/evidence/day-26/IMG_20260830_110732.jpg" alt="Childrens Merdeka Craft"></div><div class="m-photo-cap" style="--cap-bg:var(--metro-indigo);">Sunday Children's Library Merdeka paper-hat craft &amp; reading</div></div>
+            </div>
+          </div>
+        </div>
+        <div class="m-footer"><div class="m-footer-left"><div class="m-footer-strip"></div><span>IML310 Library Fieldworks | Muhamad Nasrul Bin Hussain (2024620964) | UiTM Kedah - PPAPP</span></div><div class="m-footer-num">16 / 29</div></div>
+      </section>
+
+      <!-- SLIDE 17: WEEK 6 EVIDENCE -->
+      <section class="slide" style="--accent:var(--metro-orange); --wk-col:var(--metro-orange);" data-title="Week 6 Evidence: Outreach & Branch" data-note="6:30-6:50 | Week 6 photo evidence: 69th National Day state pavilion at Padang Kota Lama (06.00 AM setup), hosting 45 Tadika Kota Konstantinopel children at HQ Children's Library alongside BPPK processing, Pickatale digital content promotion at PPAPP Lounge @ KOMTAR, and Saturday operations at Cawangan Daerah Timur Laut (Jalan Scotland).">
+        <div class="m-header"><h1><span class="mif-earth fg-cyan"></span>Week 6 Fieldwork Evidence: State Outreach &amp; Island (31 Aug - 5 Sept)</h1><div class="m-badge"><span class="mif-cogs"></span>Tasks &amp; Project</div></div>
+        <div class="m-body">
+          <div class="grid-2" style="grid-template-columns:380px 1fr; gap:18px;">
+            <div style="display:flex; flex-direction:column; gap:12px; min-height:0;">
+              <div class="week-tile" style="flex:1;">
+                <div class="week-tile-head"><span class="mif-earth"></span>WEEK 6 | Padang Kota &amp; Island</div>
+                <div class="week-tile-meta"><span>31 Aug - 5 Sept 2026</span><span>Days 27 - 30 | State &amp; GT</span></div>
+                <div class="week-tile-body">
+                  <ul class="week-list">
+                    <li><strong>Locations:</strong> Padang Kota Lama, HQ Children's/BPPK, KOMTAR &amp; Cawangan DTL.</li>
+                    <li><strong>National Day:</strong> Staffed PPAPP state pavilion at <strong>Padang Kota Lama</strong> (06.00 AM setup &amp; signups).</li>
+                    <li><strong>Early Literacy:</strong> Welcomed <strong>45 kindergarteners</strong> (Tadika Konstantinopel) &amp; BPPK labels.</li>
+                    <li><strong>Island Branches:</strong> Promoted Pickatale e-books at <strong>KOMTAR</strong>; shelved &amp; worked at <strong>DTL</strong>.</li>
+                  </ul>
+                </div>
+              </div>
+              <div style="background:var(--metro-dark); border-left:8px solid var(--metro-orange); padding:10px 13px; color:#e2e8f0; font-size:12.5px; line-height:1.35;">
+                <strong style="color:var(--metro-cyan);">Takeaway:</strong> Combined large-scale public visibility on Penang Island with urban commercial &amp; heritage branch workflows.
+              </div>
+            </div>
+            <div class="photo-grid-2x2">
+              <div class="m-photo-tile"><div class="m-photo-wrap"><img src="../media/evidence/day-27/IMG_20260831_065700.jpg" alt="Padang Kota"></div><div class="m-photo-cap" style="--cap-bg:var(--metro-orange);">69th National Day PPAPP Pavilion @ Padang Kota Lama</div></div>
+              <div class="m-photo-tile"><div class="m-photo-wrap"><img src="../media/evidence/day-28/IMG_20260903_111441.jpg" alt="Tadika Visit"></div><div class="m-photo-cap" style="--cap-bg:var(--metro-orange);">Tadika Kota Konstantinopel (45 kids) HQ library session</div></div>
+              <div class="m-photo-tile"><div class="m-photo-wrap"><img src="../media/evidence/day-29/IMG_20260904_092215.jpg" alt="KOMTAR Lounge"></div><div class="m-photo-cap" style="--cap-bg:var(--metro-orange);">PPAPP Lounge @ KOMTAR Pickatale &amp; iMac digital station</div></div>
+              <div class="m-photo-tile"><div class="m-photo-wrap"><img src="../media/evidence/day-30/IMG_20260905_095317.jpg" alt="Cawangan DTL"></div><div class="m-photo-cap" style="--cap-bg:var(--metro-orange);">Cawangan Daerah Timur Laut (Jalan Scotland) main foyer</div></div>
+            </div>
+          </div>
+        </div>
+        <div class="m-footer"><div class="m-footer-left"><div class="m-footer-strip"></div><span>IML310 Library Fieldworks | Muhamad Nasrul Bin Hussain (2024620964) | UiTM Kedah - PPAPP</span></div><div class="m-footer-num">17 / 29</div></div>
+      </section>
+
+      <!-- SLIDE 18: WEEK 7 EVIDENCE -->
+      <section class="slide" style="--accent:var(--metro-crimson); --wk-col:var(--metro-crimson);" data-title="Week 7 Evidence: Projek Khas" data-note="6:50-7:10 | Week 7 photo evidence for Projek Khas initiation: Day 31 proposal & HUAWEI CV60 camera calibration test in HQ study carrels alongside integrity/anti-drug posters, followed by systematic 360-degree panoramic capture across 6 branches (Bertam, Jawi, Bukit Mertajam, AEON Mall Alma, KOMTAR, and DTL George Town).">
+        <div class="m-header"><h1><span class="mif-camera fg-cyan"></span>Week 7 Fieldwork Evidence: Projek Khas Capture (8 - 12 Sept 2026)</h1><div class="m-badge"><span class="mif-cogs"></span>Tasks &amp; Project</div></div>
+        <div class="m-body">
+          <div class="grid-2" style="grid-template-columns:380px 1fr; gap:18px;">
+            <div style="display:flex; flex-direction:column; gap:12px; min-height:0;">
+              <div class="week-tile" style="flex:1;">
+                <div class="week-tile-head"><span class="mif-camera"></span>WEEK 7 | 6-Branch 360° Shoot</div>
+                <div class="week-tile-meta"><span>8 - 12 Sept 2026</span><span>Days 31 - 35 | 6 Branches</span></div>
+                <div class="week-tile-body">
+                  <ul class="week-list">
+                    <li><strong>Scope:</strong> Group Leader directing team capture across 6 Penang library locations.</li>
+                    <li><strong>Day 31 Kickoff:</strong> Approved <strong>360° Virtual Tour</strong> proposal, CV60 camera test &amp; integrity posters.</li>
+                    <li><strong>Field Protocol:</strong> Standardized tripod height, level checks &amp; blue-tape privacy node system.</li>
+                    <li><strong>Mainland Shoot:</strong> Mapped <strong>Bertam</strong> (72), <strong>Jawi</strong> (57), <strong>Bukit Mertajam</strong> (19) &amp; <strong>AEON Alma</strong> (10).</li>
+                    <li><strong>Island Shoot:</strong> Mapped <strong>KOMTAR</strong> (12) &amp; <strong>Cawangan DTL George Town</strong> (101 nodes).</li>
+                  </ul>
+                </div>
+              </div>
+              <div style="background:var(--metro-dark); border-left:8px solid var(--metro-crimson); padding:10px 13px; color:#e2e8f0; font-size:12.5px; line-height:1.35;">
+                <strong style="color:var(--metro-cyan);">Takeaway:</strong> Disciplined node naming &amp; floor marking kept 271 branch panoramas organized without rework.
+              </div>
+            </div>
+            <div class="photo-grid-2x2">
+              <div class="m-photo-tile"><div class="m-photo-wrap"><img src="../media/evidence/day-31/IMG-20260908-WA0004.jpg" alt="Carrel Test"></div><div class="m-photo-cap" style="--cap-bg:var(--metro-crimson);">Day 31 HQ study carrel 360° camera calibration test</div></div>
+              <div class="m-photo-tile"><div class="m-photo-wrap"><img src="../media/evidence/day-32/IMG_20260909_095006_429.jpg" alt="Bertam 360"></div><div class="m-photo-cap" style="--cap-bg:var(--metro-crimson);">Cawangan Bertam exterior 360° equirectangular shoot</div></div>
+              <div class="m-photo-tile"><div class="m-photo-wrap"><img src="../media/evidence/day-33/IMG_20260910_152818.jpg" alt="Jawi Shoot"></div><div class="m-photo-cap" style="--cap-bg:var(--metro-crimson);">Cawangan Jawi fieldwork arrival &amp; branch navigation shoot</div></div>
+              <div class="m-photo-tile"><div class="m-photo-wrap"><img src="../media/evidence/day-35/IMG_20260912_145213.jpg" alt="DTL Shoot"></div><div class="m-photo-cap" style="--cap-bg:var(--metro-crimson);">Cawangan George Town / DTL atrium &amp; mezzanine capture</div></div>
+            </div>
+          </div>
+        </div>
+        <div class="m-footer"><div class="m-footer-left"><div class="m-footer-strip"></div><span>IML310 Library Fieldworks | Muhamad Nasrul Bin Hussain (2024620964) | UiTM Kedah - PPAPP</span></div><div class="m-footer-num">18 / 29</div></div>
+      </section>
+
+      <!-- SLIDE 19: WEEK 8 EVIDENCE -->
+      <section class="slide" style="--accent:var(--metro-amber); --wk-col:var(--metro-amber);" data-title="Week 8 Evidence: Final Presentation" data-note="7:10-7:30 | Week 8 photo evidence concluding the internship: capturing 151 panoramic nodes across Seberang Jaya HQ, running a 10-hour 16 September Malaysia Day coding and backlog sprint at Butterworth Digital Library (BDL), compiling the technical manual and running cross-device QA testing, delivering the Day 38 Final Presentation before the BTM panel, and handing over the GitHub repository.">
+        <div class="m-header"><h1><span class="mif-rocket fg-cyan"></span>Week 8 Fieldwork Evidence: HQ, BDL Sprint &amp; Final (15 - 18 Sept)</h1><div class="m-badge"><span class="mif-cogs"></span>Tasks &amp; Project</div></div>
+        <div class="m-body">
+          <div class="grid-2" style="grid-template-columns:380px 1fr; gap:18px;">
+            <div style="display:flex; flex-direction:column; gap:12px; min-height:0;">
+              <div class="week-tile" style="flex:1;">
+                <div class="week-tile-head" style="font-size:13.5px; letter-spacing:-0.1px;"><span class="mif-rocket"></span>WEEK 8 | Projek Khas &amp; Final</div>
+                <div class="week-tile-meta"><span>15 - 18 Sept 2026</span><span>HQ &amp; Butterworth Digital Library</span></div>
+                <div class="week-tile-body">
+                  <ul class="week-list">
+                    <li><strong>Locations:</strong> Seberang Jaya HQ &amp; Butterworth Digital Library (Bagan Luar).</li>
+                    <li><strong>HQ Capture:</strong> Mapped <strong>151 HQ panoramic nodes</strong>, completing 422 nodes across 7 locations.</li>
+                    <li><strong>16 Sept Sprint:</strong> 10-hr Malaysia Day stitching, hotspot &amp; GitHub sprint at <strong>BDL</strong>.</li>
+                    <li><strong>Day 38 Handover:</strong> Cross-device QA, SOP manual, Final Presentation &amp; <strong>GitHub</strong> transfer.</li>
+                  </ul>
+                </div>
+              </div>
+              <div style="background:var(--metro-dark); border-left:8px solid var(--metro-amber); padding:10px 13px; color:#e2e8f0; font-size:12.5px; line-height:1.35;">
+                <strong style="color:var(--metro-cyan);">Takeaway:</strong> Combining HQ capture with the 16 Sept BDL sprint delivered a production-ready web tour for PPAPP.
+              </div>
+            </div>
+            <div class="photo-grid-2x2" style="grid-template-rows:1.05fr 1fr;">
+              <div class="m-photo-tile" style="grid-column:1 / -1;"><div class="m-photo-wrap"><img src="../media/report-figures/butterworth-digital-library.jpg" alt="Butterworth Digital Library" style="object-position:center 45%;"></div><div class="m-photo-cap" style="--cap-bg:#b86e00;">16 Sept Malaysia Day 10-hr sprint @ Butterworth Digital Library (BDL, Bagan Luar)</div></div>
+              <div class="m-photo-tile"><div class="m-photo-wrap"><img src="../media/evidence/day-38/WhatsApp Image 2026-11-29 at 2.17.22 PM.jpeg" alt="Souvenir Handover"></div><div class="m-photo-cap" style="--cap-bg:#b86e00;">Cenderahati handover during Day 38 closing session</div></div>
+              <div class="m-photo-tile"><div class="m-photo-wrap"><img src="../media/evidence/day-38/WhatsApp Image 2026-11-29 at 2.17.19 PM.jpeg" alt="BTM Farewell"></div><div class="m-photo-cap" style="--cap-bg:#b86e00;">Day 38 closing ceremony &amp; farewell with PPAPP BTM staff</div></div>
+            </div>
+          </div>
+        </div>
+        <div class="m-footer"><div class="m-footer-left"><div class="m-footer-strip"></div><span>IML310 Library Fieldworks | Muhamad Nasrul Bin Hussain (2024620964) | UiTM Kedah - PPAPP</span></div><div class="m-footer-num">19 / 29</div></div>
+      </section>
+
+      <!-- SLIDE 20: CORE DELIVERABLES -->
+      <section class="slide" style="--accent:var(--metro-cobalt);" data-title="Core Departmental Deliverables" data-note="7:30-8:15 | Emphasize measurable cross-departmental outputs rather than generic duties: 1,300 volumes QA-checked via BPPK.BRG.01/5 and 76 copies cataloged in Koha at BPPK; ADATA SU650 SSD and 4GB RAM upgrades, Acronis bare-metal Win 11 imaging, Cat6 crimping and PC Audit Toolkit security audits (ISO 27001 score 84) in BTM; 72-reel microfilm audit, 3-minute circulation KPI, CK 741.5 comics, 195 SK Permatang Pasir pupils, and Padang Kota Lama National Day outreach in BPPM.">
+        <div class="m-header"><h1><span class="mif-equalizer fg-cyan"></span>Core Departmental Deliverables &amp; Operational Metrics</h1><div class="m-badge"><span class="mif-cogs"></span>Tasks &amp; Project</div></div>
+        <div class="m-body">
+          <div class="grid-3">
+            <div style="display:flex; flex-direction:column; gap:12px; height:100%; min-height:0;">
+              <div class="m-tile" style="flex:0 0 auto;">
+                <div class="m-tile-head" style="background:var(--metro-cobalt); padding:9px 14px;"><span class="mif-books"></span>BPPK: Acquisition &amp; Cataloging</div>
+                <div class="m-tile-body" style="padding:11px 14px;">
+                  <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:10px;">
+                    <div style="background:#eff6ff; border-top:3px solid var(--metro-cobalt); padding:6px 8px; text-align:center;"><div style="font-size:21px; font-weight:700; color:var(--metro-cobalt); line-height:1.05;">1,300</div><div style="font-size:11px; font-weight:700; color:#334155;">Vols Physical QA</div></div>
+                    <div style="background:#eff6ff; border-top:3px solid var(--metro-cobalt); padding:6px 8px; text-align:center;"><div style="font-size:21px; font-weight:700; color:var(--metro-cobalt); line-height:1.05;">76</div><div style="font-size:11px; font-weight:700; color:#334155;">Koha MARC Copies</div></div>
+                  </div>
+                  <ul class="m-list no-bullet" style="--lead-color:var(--metro-cobalt); gap:7px;">
+                    <li style="font-size:13.5px; line-height:1.3; display:flex; align-items:flex-start; gap:8px;"><span class="mission-icon" style="width:20px; height:20px; font-size:10px; background:var(--metro-cobalt); margin-top:1px;"><span class="mif-checkmark"></span></span><span><strong>BPPK.BRG.01/5:</strong> Print defect check &amp; slips.</span></li>
+                    <li style="font-size:13.5px; line-height:1.3; display:flex; align-items:flex-start; gap:8px;"><span class="mission-icon" style="width:20px; height:20px; font-size:10px; background:var(--metro-cobalt); margin-top:1px;"><span class="mif-books"></span></span><span><strong>MARC21/RDA:</strong> Sears headings &amp; DDC numbers.</span></li>
+                    <li style="font-size:13.5px; line-height:1.3; display:flex; align-items:flex-start; gap:8px;"><span class="mission-icon" style="width:20px; height:20px; font-size:10px; background:var(--metro-cobalt); margin-top:1px;"><span class="mif-tag"></span></span><span><strong>Processing:</strong> RFID strips, 2.5cm labels &amp; dispatch.</span></li>
+                  </ul>
+                </div>
+              </div>
+              <div class="m-photo-tile" style="flex:1; min-height:0;"><div class="m-photo-wrap" style="padding:0;"><img src="../media/report-figures/cleared-book-trolley-input-sheets.jpg" alt="Processed Book Trolley" style="width:100%; height:100%; object-fit:cover;"></div><div class="m-photo-cap" style="--cap-bg:var(--metro-cobalt); font-size:11.5px; padding:6px 12px;">Processed BPPK book trolley &amp; cataloguing input slips</div></div>
+            </div>
+            <div style="display:flex; flex-direction:column; gap:12px; height:100%; min-height:0;">
+              <div class="m-tile" style="flex:0 0 auto;">
+                <div class="m-tile-head" style="background:var(--metro-emerald); padding:9px 14px;"><span class="mif-wrench"></span>BTM: IT, Hardware &amp; Security</div>
+                <div class="m-tile-body" style="padding:11px 14px;">
+                  <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:10px;">
+                    <div style="background:#ecfdf5; border-top:3px solid var(--metro-emerald); padding:6px 8px; text-align:center;"><div style="font-size:21px; font-weight:700; color:var(--metro-emerald); line-height:1.05;">SSD+RAM</div><div style="font-size:11px; font-weight:700; color:#334155;">PC Refit &amp; Win 11</div></div>
+                    <div style="background:#ecfdf5; border-top:3px solid var(--metro-emerald); padding:6px 8px; text-align:center;"><div style="font-size:21px; font-weight:700; color:var(--metro-emerald); line-height:1.05;">Score 84</div><div style="font-size:11px; font-weight:700; color:#334155;">PC Audit Toolkit</div></div>
+                  </div>
+                  <ul class="m-list no-bullet" style="--lead-color:var(--metro-emerald); gap:7px;">
+                    <li style="font-size:13.5px; line-height:1.3; display:flex; align-items:flex-start; gap:8px;"><span class="mission-icon" style="width:20px; height:20px; font-size:10px; background:var(--metro-emerald); margin-top:1px;"><span class="mif-cogs"></span></span><span><strong>Hardware:</strong> 4GB RAM &amp; ADATA SU650 SSDs.</span></li>
+                    <li style="font-size:13.5px; line-height:1.3; display:flex; align-items:flex-start; gap:8px;"><span class="mission-icon" style="width:20px; height:20px; font-size:10px; background:var(--metro-emerald); margin-top:1px;"><span class="mif-laptop"></span></span><span><strong>OS &amp; LAN:</strong> Win 11 Pro, Acronis PE &amp; Cat6 cabling.</span></li>
+                    <li style="font-size:13.5px; line-height:1.3; display:flex; align-items:flex-start; gap:8px;"><span class="mission-icon" style="width:20px; height:20px; font-size:10px; background:var(--metro-emerald); margin-top:1px;"><span class="mif-security"></span></span><span><strong>Audits:</strong> Server EMS, AV &amp; ISO 27001 checks.</span></li>
+                  </ul>
+                </div>
+              </div>
+              <div class="m-photo-tile" style="flex:1; min-height:0;"><div class="m-photo-wrap" style="padding:0;"><img src="../media/evidence/day-09/IMG_20260806_162424.jpg" alt="PC Audit Toolkit" style="width:100%; height:100%; object-fit:cover;"></div><div class="m-photo-cap" style="--cap-bg:var(--metro-emerald); font-size:11.5px; padding:6px 12px;">Live PPAPP PC Audit Toolkit (ISO/IEC 27001 score 84)</div></div>
+            </div>
+            <div style="display:flex; flex-direction:column; gap:12px; height:100%; min-height:0;">
+              <div class="m-tile" style="flex:0 0 auto;">
+                <div class="m-tile-head" style="background:var(--metro-orange); padding:9px 14px;"><span class="mif-organization"></span>BPPM &amp; State Outreach</div>
+                <div class="m-tile-body" style="padding:11px 14px;">
+                  <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:10px;">
+                    <div style="background:#fff7ed; border-top:3px solid var(--metro-orange); padding:6px 8px; text-align:center;"><div style="font-size:21px; font-weight:700; color:var(--metro-orange); line-height:1.05;">3m | 72</div><div style="font-size:11px; font-weight:700; color:#334155;">Loans &amp; Microfilm</div></div>
+                    <div style="background:#fff7ed; border-top:3px solid var(--metro-orange); padding:6px 8px; text-align:center;"><div style="font-size:21px; font-weight:700; color:var(--metro-orange); line-height:1.05;">195</div><div style="font-size:11px; font-weight:700; color:#334155;">SK Permatang Pasir</div></div>
+                  </div>
+                  <ul class="m-list no-bullet" style="--lead-color:var(--metro-orange); gap:7px;">
+                    <li style="font-size:13.5px; line-height:1.3; display:flex; align-items:flex-start; gap:8px;"><span class="mission-icon" style="width:20px; height:20px; font-size:10px; background:var(--metro-orange); margin-top:1px;"><span class="mif-history"></span></span><span><strong>Circulation:</strong> 3-min loans, Book Drop &amp; CK 741.5.</span></li>
+                    <li style="font-size:13.5px; line-height:1.3; display:flex; align-items:flex-start; gap:8px;"><span class="mission-icon" style="width:20px; height:20px; font-size:10px; background:var(--metro-orange); margin-top:1px;"><span class="mif-film"></span></span><span><strong>Reference:</strong> 72 microfilm reels &amp; BRG.02/5 files.</span></li>
+                    <li style="font-size:13.5px; line-height:1.3; display:flex; align-items:flex-start; gap:8px;"><span class="mission-icon" style="width:20px; height:20px; font-size:10px; background:var(--metro-orange); margin-top:1px;"><span class="mif-bubbles"></span></span><span><strong>Outreach:</strong> 195 pupils, UiTM &amp; Padang Kota Lama.</span></li>
+                  </ul>
+                </div>
+              </div>
+              <div class="m-photo-tile" style="flex:1; min-height:0;"><div class="m-photo-wrap" style="padding:0;"><img src="../media/evidence/day-27/IMG_20260831_080436.jpg" alt="Padang Kota Outreach" style="width:100%; height:100%; object-fit:cover; object-position:center 25%;"></div><div class="m-photo-cap" style="--cap-bg:var(--metro-orange); font-size:11.5px; padding:6px 12px;">69th National Day engagement, Padang Kota Lama</div></div>
+            </div>
+          </div>
+        </div>
+        <div class="m-footer"><div class="m-footer-left"><div class="m-footer-strip"></div><span>IML310 Library Fieldworks | Muhamad Nasrul Bin Hussain (2024620964) | UiTM Kedah - PPAPP</span></div><div class="m-footer-num">20 / 29</div></div>
+      </section>
+
+      <!-- SLIDE 13: SPECIAL PROJECT -->
+      <section class="slide" style="--accent:var(--metro-cobalt);" data-title="Special Project: 360° Virtual Tour" data-note="6:15-7:25 | Highlight your role as Group Leader & Web Architect with Rizq Syahmi and Muhammad Aliff. Explain why we chose Photo Sphere Viewer v5 + Three.js ES Modules without heavy bundlers (easy maintenance by BTM on IIS/Apache/GitHub Pages). Mention 422 nodes (5376x2688 panoramas), 594 markers, 7 branches, the asterisk privacy rule, and Day 38 live demo + GitHub handover to Encik Zairul Iftarsani.">
+        <div class="m-header"><h1><span class="mif-camera fg-cyan"></span>Special Project: PPAPP 360-Degree Virtual Tour</h1><div class="m-badge"><span class="mif-cogs"></span>Tasks &amp; Project</div></div>
+        <div class="m-body">
+          <div class="grid-2" style="grid-template-columns:1.7fr 1fr;">
+            <div style="display:flex; flex-direction:column; gap:16px;">
+              <div style="display:grid; grid-template-columns:repeat(4,1fr); gap:14px; height:108px;">
+                <div style="background:var(--metro-cobalt); color:#fff; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center;"><span class="mif-camera" style="font-size:18px; opacity:0.85;"></span><div style="font-size:30px; font-weight:700; line-height:1.05;">422</div><div style="font-size:11.5px;">Interactive Nodes</div></div>
+                <div style="background:var(--metro-cyan); color:#fff; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center;"><span class="mif-compass" style="font-size:18px; opacity:0.85;"></span><div style="font-size:30px; font-weight:700; line-height:1.05;">594</div><div style="font-size:11.5px;">Custom Markers</div></div>
+                <div style="background:var(--metro-emerald); color:#fff; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center;"><span class="mif-library" style="font-size:18px; opacity:0.85;"></span><div style="font-size:30px; font-weight:700; line-height:1.05;">7</div><div style="font-size:11.5px;">Penang Locations</div></div>
+                <div style="background:var(--metro-amber); color:#fff; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center;"><span class="mif-rocket" style="font-size:18px; opacity:0.85;"></span><div style="font-size:30px; font-weight:700; line-height:1.05;">0</div><div style="font-size:11.5px;">Build Bundlers</div></div>
+              </div>
+              <div class="m-tile m-accent-left" style="flex:1;">
+                <div class="m-tile-body">
+                  <h3 style="margin:0 0 12px; font-size:19px; color:var(--metro-dark);">Architecture, Field Protocol &amp; Sustainable Handover</h3>
+                  <ul class="m-list" style="--lead-color:var(--metro-cobalt); gap:12px;">
+                    <li><strong>Architecture:</strong> Photo Sphere Viewer v5 + Three.js ES Modules (&lt;custom-marker&gt;).</li>
+                    <li><strong>Zero Bundlers:</strong> Runs natively on GitHub Pages, Apache, or Windows IIS.</li>
+                    <li><strong>Privacy Grid:</strong> Blue floor tape (X planned, / cleared, * occupied skipped).</li>
+                    <li><strong>7 Locations:</strong> HQ (151), DTL (101), Bertam (72), Jawi (57), BM (19), KOMTAR (12), AEON (10).</li>
+                    <li><strong>Handover:</strong> Led by Nasrul with Rizq &amp; Aliff; GitHub transferred to BTM.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div style="display:flex; flex-direction:column; gap:14px;">
+              <div class="m-photo-tile" style="flex:1;"><div class="m-photo-wrap"><img src="../media/report-figures/projek-khas-equipment-rig-workflow.jpg" alt="Rig Workflow"></div><div class="m-photo-cap">HUAWEI CV60 rig &amp; blue tape mapping workflow</div></div>
+              <div class="m-photo-tile" style="flex:1;"><div class="m-photo-wrap"><img src="../media/report-figures/ppapp_virtual_tour_card.png" alt="QR Card"></div><div class="m-photo-cap" style="--cap-bg:var(--metro-cobalt);">QR access card - Live on GitHub Pages</div></div>
+            </div>
+          </div>
+        </div>
+        <div class="m-footer"><div class="m-footer-left"><div class="m-footer-strip"></div><span>IML310 Library Fieldworks | Muhamad Nasrul Bin Hussain (2024620964) | UiTM Kedah - PPAPP</span></div><div class="m-footer-num">21 / 29</div></div>
+      </section>
+
+      <!-- SLIDE 14: ISSUES OVERVIEW -->
+      <section class="slide slide-dark" data-title="Issues in Library Management Overview" data-note="7:25-7:55 | Transition clearly into the 50% core section of the CLO3 rubric. Emphasize that these four issues are grounded in direct field observation at PPAPP, and each will be paired with a practical, standards-driven best practice solution.">
+        <div style="position:absolute; top:0; left:0; right:0; height:10px; background:var(--metro-crimson);"></div>
+        <div style="display:flex; flex-direction:column; height:100%; justify-content:space-between;">
+          <div>
+            <div style="display:inline-flex; align-items:center; gap:8px; background:var(--metro-crimson); color:#fff; font-size:13px; font-weight:700; padding:10px 22px; letter-spacing:0.6px;"><span class="mif-warning"></span>CLO3 CORE FOCUS</div>
+            <h1 style="margin:18px 0 8px; font-size:38px; font-weight:700; color:#fff;">Issues in Library Management &amp; Proposed Best Practices</h1>
+            <p style="margin:0; font-size:18px; color:#cdd7e1;">Critical analysis of four real operational challenges observed across PPAPP headquarters and regional branches</p>
+          </div>
+          <div style="display:grid; grid-template-columns:1fr 1fr; grid-template-rows:1fr 1fr; gap:22px; height:400px;">
+            <div style="background:var(--metro-dark); border-left:14px solid var(--metro-crimson); padding:22px 26px;">
+              <div style="color:var(--metro-crimson); font-size:13px; font-weight:700;"><span class="mif-books mif-lead"></span>ISSUE 1 &nbsp;|&nbsp; TECHNICAL SERVICES</div>
+              <h3 style="margin:8px 0; font-size:21px; color:#fff;">Cataloging Notation Shift &amp; End-Processing Bottlenecks</h3>
+              <p style="margin:0; font-size:14.5px; color:#d7e1ee;">LCC-to-DDC mapping risk + solo sequential RFID/barcode delays across 1,300+ volumes.</p>
+            </div>
+            <div style="background:var(--metro-dark); border-left:14px solid var(--metro-cobalt); padding:22px 26px;">
+              <div style="color:var(--metro-cyan); font-size:13px; font-weight:700;"><span class="mif-security mif-lead"></span>ISSUE 2 &nbsp;|&nbsp; ICT &amp; SECURITY</div>
+              <h3 style="margin:8px 0; font-size:21px; color:#fff;">Legacy Workstation Latency &amp; Endpoint Security Gaps</h3>
+              <p style="margin:0; font-size:14.5px; color:#d7e1ee;">Mechanical HDD lag threatening 3-min KPI + disabled Windows Defender alerts.</p>
+            </div>
+            <div style="background:var(--metro-dark); border-left:14px solid var(--metro-teal); padding:22px 26px;">
+              <div style="color:var(--metro-teal); font-size:13px; font-weight:700;"><span class="mif-history mif-lead"></span>ISSUE 3 &nbsp;|&nbsp; REFERENCE &amp; ARCHIVES</div>
+              <h3 style="margin:8px 0; font-size:21px; color:#fff;">Heritage Physical Wear vs. Remote Access Barriers</h3>
+              <p style="margin:0; font-size:14.5px; color:#d7e1ee;">Rare Penang monographs, clippings &amp; 72 microfilm reels limited to physical retrieval.</p>
+            </div>
+            <div style="background:var(--metro-dark); border-left:14px solid var(--metro-orange); padding:22px 26px;">
+              <div style="color:var(--metro-orange); font-size:13px; font-weight:700;"><span class="mif-earth mif-lead"></span>ISSUE 4 &nbsp;|&nbsp; OUTREACH &amp; POLICY</div>
+              <h3 style="margin:8px 0; font-size:21px; color:#fff;">Spatial Discovery, Outreach Prep &amp; Intern Payment Boundaries</h3>
+              <p style="margin:0; font-size:14.5px; color:#d7e1ee;">Unseen branch layouts, manual carnival design &amp; cash/DuitNow QR counter friction.</p>
+            </div>
+          </div>
+        </div>
+        <div class="dark-slide-num">22 / 29</div>
+      </section>
+
+      <!-- SLIDE 15: ISSUE 1 -->
+      <section class="slide" style="--accent:var(--metro-crimson);" data-title="Issue 1: Cataloging & Processing" data-note="7:55-9:55 | Detail Issue 1: Transitioning from 18 years of LCC at PTAR to DDC 23rd ed. at PPAPP (comics, juvenile collections), plus solo sequential end-processing delays across 1,300 volumes. Anchor best practices in Dewey (2011), Library of Congress (2020) MARC21 tag 090 verification, cellular assembly-line task division under Encik Parmeswaran, and Sinnasamy & Edzan (2015) on bridging LIS classroom theory with hands-on Koha/DDC pre-deployment labs.">
+        <div class="m-header"><h1><span class="mif-books fg-red"></span>Issue 1: Cataloging Notation Shift &amp; Processing Bottlenecks</h1><div class="m-badge"><span class="mif-warning"></span>Issues &amp; Best Practices</div></div>
+        <div class="m-body">
+          <div class="issue-grid">
+            <div class="issue-stack">
+              <div class="issue-box">
+                <div class="m-tile-head" style="background:var(--metro-crimson); font-size:15px;"><span class="mif-warning"></span>OBSERVED ISSUE: LCC-to-DDC Adaptation &amp; Sequential Batch Delays</div>
+                <div class="m-tile-body"><ul class="m-list" style="--lead-color:var(--metro-crimson);">
+                  <li><strong>Notation Gap:</strong> Academic LCC background meets unfamiliar public DDC 23rd ed. mapping.</li>
+                  <li><strong>Discovery Risk:</strong> Tag 090 Cutter errors risk 'invisible books' in Koha WebOPAC.</li>
+                  <li><strong>Physical Stall:</strong> Solo RFID, barcode, wrapping &amp; labeling delays 1,300-vol batches.</li>
+                </ul></div>
+              </div>
+              <div class="sol-box">
+                <div class="m-tile-head" style="background:var(--metro-emerald); font-size:15px;"><span class="mif-checkmark"></span>PROPOSED BEST PRACTICE: Dual Authority &amp; Cellular Assembly Workflow</div>
+                <div class="m-tile-body"><ul class="m-list" style="--lead-color:var(--metro-emerald);">
+                  <li><strong>Authority Control:</strong> Apply Dewey (2011) + LC (2020) MARC21 &amp; <em>Panduan Mengkatalog</em> check.</li>
+                  <li><strong>Station Splitting:</strong> Run parallel RFID, barcoding, wrapping &amp; pigeonhole sorting stations.</li>
+                  <li><strong>Pre-Placement Labs:</strong> Embed Koha/DDC labs early (Sinnasamy &amp; Edzan, 2015).</li>
+                </ul></div>
+              </div>
+              <div class="bench-bar"><span class="mif-trophy fg-amber mif-lead"></span>Benchmark: Dewey (2011), LC (2020) &amp; Sinnasamy &amp; Edzan (2015) &nbsp;|&nbsp; 0 errors across 76 copies.</div>
+            </div>
+            <div class="m-photo-tile"><div class="m-photo-wrap"><img src="../media/report-figures/physical-end-processing-rfid-labeling.jpg" alt="RFID Processing"></div><div class="m-photo-cap">BPPK sequential RFID, barcoding &amp; spine labeling station</div></div>
+          </div>
+        </div>
+        <div class="m-footer"><div class="m-footer-left"><div class="m-footer-strip"></div><span>IML310 Library Fieldworks | Muhamad Nasrul Bin Hussain (2024620964) | UiTM Kedah - PPAPP</span></div><div class="m-footer-num">23 / 29</div></div>
+      </section>
+
+      <!-- SLIDE 16: ISSUE 2 -->
+      <section class="slide" style="--accent:var(--metro-crimson);" data-title="Issue 2: Workstation Latency & Security" data-note="9:55-11:50 | Detail Issue 2: Observed HDD slowness on legacy Dell/Acer PCs and disabled Windows Defender alerts during Week 2 BTM audits. Best practices: targeted ADATA SU650 SSD + RAM retrofits at a fraction of full-PC replacement cost, Acronis PE golden images for reliable Koha Community (2024) browser terminals, and monthly MS ISO-tracked PC Audit Toolkit checks to uphold PPAPP (2023) Client Charter KPIs.">
+        <div class="m-header"><h1><span class="mif-security fg-red"></span>Issue 2: Legacy Workstation Latency &amp; Security Gaps</h1><div class="m-badge"><span class="mif-warning"></span>Issues &amp; Best Practices</div></div>
+        <div class="m-body">
+          <div class="issue-grid">
+            <div class="issue-stack">
+              <div class="issue-box">
+                <div class="m-tile-head" style="background:var(--metro-crimson); font-size:15px;"><span class="mif-warning"></span>OBSERVED ISSUE: Mechanical HDD Lag &amp; Disabled Endpoint Protection</div>
+                <div class="m-tile-body"><ul class="m-list" style="--lead-color:var(--metro-crimson);">
+                  <li><strong>Hardware Lag:</strong> Legacy Dell/Acer HDD towers slow Koha circulation &amp; public OPAC.</li>
+                  <li><strong>KPI Threat:</strong> Boot delays threaten PPAPP's 3-min loan &amp; 10-min registration KPIs.</li>
+                  <li><strong>Security Risk:</strong> Counter audits detected disabled Windows Defender alerts.</li>
+                </ul></div>
+              </div>
+              <div class="sol-box">
+                <div class="m-tile-head" style="background:var(--metro-emerald); font-size:15px;"><span class="mif-checkmark"></span>PROPOSED BEST PRACTICE: SSD/RAM Lifecycle Retrofits &amp; Monthly Audits</div>
+                <div class="m-tile-body"><ul class="m-list" style="--lead-color:var(--metro-emerald);">
+                  <li><strong>Targeted Retrofits:</strong> Migrate HDDs to 240/480GB SSDs + 4–8GB RAM at fraction of new-PC cost.</li>
+                  <li><strong>Golden Imaging:</strong> Standardize Win 11 Pro &amp; Acronis PE images for Koha (2024) endpoints.</li>
+                  <li><strong>Routine Audits:</strong> Log monthly PPAPP PC Audit Toolkit checks in MS ISO records.</li>
+                </ul></div>
+              </div>
+              <div class="bench-bar"><span class="mif-trophy fg-amber mif-lead"></span>Benchmark: Koha Community (2024) &amp; PPAPP (2023) Client Charter &nbsp;|&nbsp; Extends fleet life safely.</div>
+            </div>
+            <div class="m-photo-tile"><div class="m-photo-wrap"><img src="../media/report-figures/day09-cabling-security-audit.jpg" alt="BTM Audit"></div><div class="m-photo-cap">BTM security audit &amp; Cat6 continuity verification</div></div>
+          </div>
+        </div>
+        <div class="m-footer"><div class="m-footer-left"><div class="m-footer-strip"></div><span>IML310 Library Fieldworks | Muhamad Nasrul Bin Hussain (2024620964) | UiTM Kedah - PPAPP</span></div><div class="m-footer-num">24 / 29</div></div>
+      </section>
+
+      <!-- SLIDE 17: ISSUE 3 -->
+      <section class="slide" style="--accent:var(--metro-crimson);" data-title="Issue 3: Heritage Wear vs. Remote Access" data-note="11:50-13:45 | Detail Issue 3: In Unit Rujukan, 72 microfilm reels, Berita Harian clippings, and rare Penang books face physical wear and limited remote visibility. Best practice: systematic CopiBook planetary scanning (preserving spines per IFLA/OAIS standards), MARC21 tag 856 linking (Library of Congress, 2020) in Koha WebOPAC, and copyright-compliant tiers.">
+        <div class="m-header"><h1><span class="mif-history fg-red"></span>Issue 3: Heritage Collection Wear vs. Remote Discovery</h1><div class="m-badge"><span class="mif-warning"></span>Issues &amp; Best Practices</div></div>
+        <div class="m-body">
+          <div class="issue-grid">
+            <div class="issue-stack">
+              <div class="issue-box">
+                <div class="m-tile-head" style="background:var(--metro-crimson); font-size:15px;"><span class="mif-warning"></span>OBSERVED ISSUE: Physical Handling Degradation &amp; Location-Bound Access</div>
+                <div class="m-tile-body"><ul class="m-list" style="--lead-color:var(--metro-crimson);">
+                  <li><strong>Fragile Holdings:</strong> Rare Penang books, BRG.02/5 clippings &amp; 72 microfilm reels.</li>
+                  <li><strong>Wear &amp; Tear:</strong> Repeated manual retrieval stresses fragile bindings and newsprint.</li>
+                  <li><strong>Access Barrier:</strong> Remote researchers outside Seberang Jaya cannot preview records.</li>
+                </ul></div>
+              </div>
+              <div class="sol-box">
+                <div class="m-tile-head" style="background:var(--metro-emerald); font-size:15px;"><span class="mif-checkmark"></span>PROPOSED BEST PRACTICE: Planetary Scanning &amp; WebOPAC Tag 856 Links</div>
+                <div class="m-tile-body"><ul class="m-list" style="--lead-color:var(--metro-emerald);">
+                  <li><strong>Planetary Scan:</strong> Use Level 2 CopiBook overhead scanner under IFLA/OAIS standards.</li>
+                  <li><strong>OPAC Linking:</strong> Connect Dublin Core / MARC21 tag 856 surrogates inside Koha WebOPAC.</li>
+                  <li><strong>Copyright Tiers:</strong> Open remote access for public domain; intranet-only for clippings.</li>
+                </ul></div>
+              </div>
+              <div class="bench-bar"><span class="mif-trophy fg-amber mif-lead"></span>Benchmark: IFLA/OAIS Preservation &amp; Library of Congress (2020) MARC21 Tag 856 linking.</div>
+            </div>
+            <div class="m-photo-tile"><div class="m-photo-wrap"><img src="../media/report-figures/day15-microfilm-copibook-archive.jpg" alt="CopiBook Microfilm"></div><div class="m-photo-cap">CopiBook overhead scanner &amp; 72-reel microfilm archive at HQ</div></div>
+          </div>
+        </div>
+        <div class="m-footer"><div class="m-footer-left"><div class="m-footer-strip"></div><span>IML310 Library Fieldworks | Muhamad Nasrul Bin Hussain (2024620964) | UiTM Kedah - PPAPP</span></div><div class="m-footer-num">25 / 29</div></div>
+      </section>
+
+      <!-- SLIDE 18: ISSUE 4 -->
+      <section class="slide" style="--accent:var(--metro-crimson);" data-title="Issue 4: Branch Discovery, Outreach & Boundaries" data-note="13:45-15:35 | Detail Issue 4: Three linked frontline gaps - patrons unable to preview branches, repetitive carnival design prep, and counter cash/DuitNow QR boundary friction. Best practices aligned with IFLA public library accessibility and PPAPP (2023) governance: link our 422-node Virtual Tour onto WebOPAC/touchscreens, package reusable Gemini/Pickatale kits, and issue a Day-1 Intern Handbook.">
+        <div class="m-header"><h1><span class="mif-earth fg-red"></span>Issue 4: Branch Discovery, Outreach Prep &amp; Intern Boundaries</h1><div class="m-badge"><span class="mif-warning"></span>Issues &amp; Best Practices</div></div>
+        <div class="m-body">
+          <div class="issue-grid">
+            <div class="issue-stack">
+              <div class="issue-box">
+                <div class="m-tile-head" style="background:var(--metro-crimson); font-size:15px;"><span class="mif-warning"></span>OBSERVED ISSUE: Spatial Unfamiliarity, Manual Design Prep &amp; Counter Limits</div>
+                <div class="m-tile-body"><ul class="m-list" style="--lead-color:var(--metro-crimson);">
+                  <li><strong>Spatial Blindness:</strong> Remote families &amp; PPKI teachers cannot preview branches beforehand.</li>
+                  <li><strong>Manual Prep Load:</strong> Staff rebuild recurring carnival visuals and guides from scratch.</li>
+                  <li><strong>Payment Friction:</strong> Counters risk confusion over intern cash/DuitNow QR prohibitions.</li>
+                </ul></div>
+              </div>
+              <div class="sol-box">
+                <div class="m-tile-head" style="background:var(--metro-emerald); font-size:15px;"><span class="mif-checkmark"></span>PROPOSED BEST PRACTICE: 360° Tour Portal, AI Toolkits &amp; Day-1 Handbook</div>
+                <div class="m-tile-body"><ul class="m-list" style="--lead-color:var(--metro-emerald);">
+                  <li><strong>Portal &amp; Kiosks:</strong> Embed 422-node Virtual Tour on WebOPAC &amp; touchscreens (IFLA access).</li>
+                  <li><strong>Outreach Kits:</strong> Standardize reusable Google Gemini prompts &amp; Pickatale guides.</li>
+                  <li><strong>Boundary Protocol:</strong> Issue Day-1 Intern Handbook separating Koha checks from cash handoff.</li>
+                </ul></div>
+              </div>
+              <div class="bench-bar"><span class="mif-trophy fg-amber mif-lead"></span>Benchmark: IFLA Public Library Accessibility &amp; PPAPP (2023) Governance &nbsp;|&nbsp; Zero-cost rollout.</div>
+            </div>
+            <div class="m-photo-tile"><div class="m-photo-wrap"><img src="../media/report-figures/day32-36-virtual-tour-branch-mapping.jpg" alt="Branch Mapping"></div><div class="m-photo-cap">Branch-wide 360° mapping across Bertam, Jawi, DTL &amp; HQ</div></div>
+          </div>
+        </div>
+        <div class="m-footer"><div class="m-footer-left"><div class="m-footer-strip"></div><span>IML310 Library Fieldworks | Muhamad Nasrul Bin Hussain (2024620964) | UiTM Kedah - PPAPP</span></div><div class="m-footer-num">26 / 29</div></div>
+      </section>
+
+      <!-- SLIDE 19: RECOMMENDATIONS -->
+      <section class="slide" style="--accent:var(--metro-emerald);" data-title="Actionable Recommendations" data-note="15:35-16:25 | Highlight prioritization clearly: PPAPP can execute the Virtual Tour WebOPAC embed, outreach kits, and Day-1 Intern Handbook immediately at zero extra budget, followed by SSD/RAM retrofits and CopiBook digitization. For UiTM CDIM144, pre-deployment Koha/DDC labs (Sinnasamy & Edzan, 2015), 10-week duration, and travel stipends strengthen student readiness.">
+        <div class="m-header"><h1><span class="mif-rocket fg-emerald"></span>Actionable Recommendations for PPAPP &amp; UiTM</h1><div class="m-badge"><span class="mif-checkmark"></span>Conclusion &amp; Recs</div></div>
+        <div class="m-body">
+          <div class="grid-2" style="grid-template-columns:1fr 1fr;">
+            <div class="m-tile">
+              <div class="m-tile-head" style="background:var(--metro-cobalt);"><span class="mif-library"></span>For Host Organization (PPAPP)</div>
+              <div class="m-tile-body" style="display:flex; flex-direction:column; gap:14px; justify-content:center;">
+                <div class="rec-row"><div class="rec-tag" style="background:var(--metro-emerald); flex-direction:column; gap:4px;"><span class="mif-rocket mif-lg"></span>ZERO COST</div><div class="rec-text"><h4>3. Publish 360° Tour &amp; Outreach Kits</h4><p>Link Virtual Tour on WebOPAC + reuse Gemini/Pickatale templates.</p></div></div>
+                <div class="rec-row"><div class="rec-tag" style="background:var(--metro-teal); flex-direction:column; gap:4px;"><span class="mif-file-text mif-lg"></span>POLICY</div><div class="rec-text"><h4>4. Day-1 Intern Orientation Handbook</h4><p>Clarify division contacts &amp; strict cash/DuitNow QR limits.</p></div></div>
+                <div class="rec-row"><div class="rec-tag" style="background:var(--metro-cobalt); flex-direction:column; gap:4px;"><span class="mif-wrench mif-lg"></span>LOW CAPEX</div><div class="rec-text"><h4>1. SSD/RAM Retrofits &amp; PC Audits</h4><p>Upgrade remaining HDDs (240/480GB) + monthly audit logs.</p></div></div>
+                <div class="rec-row"><div class="rec-tag" style="background:var(--metro-orange); flex-direction:column; gap:4px;"><span class="mif-camera mif-lg"></span>MEDIUM CAPEX</div><div class="rec-text"><h4>2. CopiBook Digitization Pipeline</h4><p>Scan fragile heritage files &amp; link via WebOPAC tag 856.</p></div></div>
+              </div>
+            </div>
+            <div class="m-tile">
+              <div class="m-tile-head" style="background:var(--metro-teal);"><span class="mif-books"></span>For UiTM (Faculty of Information Science)</div>
+              <div class="m-tile-body" style="display:flex; flex-direction:column; gap:14px; justify-content:center;">
+                <div class="rec-row"><div class="rec-tag" style="background:var(--metro-cobalt); flex-direction:column; gap:4px;"><span class="mif-laptop mif-lg"></span>CURRICULUM</div><div class="rec-text"><h4>1. Pre-Deployment Koha &amp; DDC Labs</h4><p>Hands-on MARC21, RDA &amp; DDC 23rd ed. labs before Week 1.</p></div></div>
+                <div class="rec-row"><div class="rec-tag" style="background:var(--metro-indigo); flex-direction:column; gap:4px;"><span class="mif-calendar mif-lg"></span>STRUCTURE</div><div class="rec-text"><h4>2. Extend Duration (8 → 10 Weeks)</h4><p>Avoid holiday crunches; deepen 6-division &amp; project testing.</p></div></div>
+                <div class="rec-row"><div class="rec-tag" style="background:var(--metro-amber); flex-direction:column; gap:4px;"><span class="mif-truck mif-lg"></span>WELFARE</div><div class="rec-text"><h4>3. Regional Travel Stipends</h4><p>Support trainees rotating across mainland &amp; island branches.</p></div></div>
+                <div class="rec-row"><div class="rec-tag" style="background:var(--metro-emerald); flex-direction:column; gap:4px;"><span class="mif-checkmark mif-lg"></span>ADVISORY</div><div class="rec-text"><h4>4. Digital Logbook Alignment</h4><p>Standardize digital templates &amp; live mid-placement check-ins.</p></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="m-footer"><div class="m-footer-left"><div class="m-footer-strip"></div><span>IML310 Library Fieldworks | Muhamad Nasrul Bin Hussain (2024620964) | UiTM Kedah - PPAPP</span></div><div class="m-footer-num">27 / 29</div></div>
+      </section>
+
+      <!-- SLIDE 20: CONCLUSION -->
+      <section class="slide" style="--accent:var(--metro-emerald);" data-title="Conclusion & Reflections" data-note="16:25-17:00 | Close with authentic reflection: stepping beyond the university library after 18 years proved that technical standards, IT readiness, and empathetic outreach together serve Penang's communities. Emphasize the lasting open-source handover to BTM and thank both PPAPP and UiTM supervisors.">
+        <div class="m-header"><h1><span class="mif-trophy fg-emerald"></span>Conclusion &amp; Key Professional Reflections</h1><div class="m-badge"><span class="mif-checkmark"></span>Conclusion &amp; Recs</div></div>
+        <div class="m-body">
+          <div class="grid-2" style="grid-template-columns:1.15fr 1fr;">
+            <div class="m-tile">
+              <div class="m-tile-head" style="background:var(--metro-emerald);"><span class="mif-checkmark"></span>Synthesizing Academic Discipline &amp; Public Service</div>
+              <div class="m-tile-body">
+                <ul class="m-list" style="--lead-color:var(--metro-emerald); gap:18px; margin-top:8px;">
+                  <li><strong>Holistic Perspective:</strong> Six-division rotation connected acquisition, IT, reference, outreach &amp; mobile libraries.</li>
+                  <li><strong>Dual Standards Mastery:</strong> Bridged 18 years of academic LCC (PTAR) with public DDC 23rd ed. &amp; community access.</li>
+                  <li><strong>Lasting Digital Value:</strong> Delivered a 422-node 360° Virtual Tour owned and maintained by BTM via GitHub.</li>
+                  <li><strong>Gratitude:</strong> Heartfelt thanks to Puan Norlina, Cik Norma, PPAPP mentors, Dr. Noryana &amp; teammates.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="m-photo-tile">
+              <div class="m-photo-wrap"><img src="../media/report-figures/day38-cenderahati-btm-farewell.jpg" alt="Day 38 Farewell"></div>
+              <div class="m-photo-cap" style="--cap-bg:var(--metro-emerald);">Day 38 Live Presentation &amp; GitHub Handover with Encik Syariful Nahar &amp; BTM</div>
+            </div>
+          </div>
+        </div>
+        <div class="m-footer"><div class="m-footer-left"><div class="m-footer-strip"></div><span>IML310 Library Fieldworks | Muhamad Nasrul Bin Hussain (2024620964) | UiTM Kedah - PPAPP</span></div><div class="m-footer-num">28 / 29</div></div>
+      </section>
+
+      <!-- SLIDE 21: THANK YOU & Q&A -->
+      <section class="slide slide-dark" style="--rail-a:var(--metro-amber); --rail-b:var(--metro-cyan);" data-title="Thank You & Q&A" data-note="17:00+ | Thank the panel warmly and invite questions. Refer to presentation/IML310-QA-Defense-Guide.md for 3-step structured answers (Direct Answer -> PPAPP Evidence -> Best-Practice Rationale). You can also launch the live 360-degree Virtual Tour via the QR code or button if time permits.">
+        <div class="dark-rail-1"></div>
+        <div class="dark-rail-2"></div>
+        <div style="display:grid; grid-template-columns:1.8fr 1fr; gap:36px; height:100%; align-items:center;">
+          <div>
+            <h1 style="margin:0 0 18px; font-size:54px; line-height:1.1; font-weight:700; color:#fff;">Thank You.<br>Questions &amp; Discussion</h1>
+            <p style="margin:0 0 28px; font-size:21px; color:var(--metro-cyan); line-height:1.4;">Muhamad Nasrul Bin Hussain &nbsp;|&nbsp; 2024620964 &nbsp;|&nbsp; KCDIM1445E<br>Diploma in Library Informatics, UiTM Cawangan Kedah</p>
+            <div style="background:var(--metro-dark); border-left:14px solid var(--metro-amber); padding:22px 26px;">
+              <ul class="m-list" style="--lead-color:var(--metro-amber); gap:14px;">
+                <li style="color:#fff;"><span class="mif-earth fg-amber mif-lead"></span><strong>Live Project URL:</strong> <a href="https://aplikasi-perpustakaan.github.io/PPAPP-360-Virtual-Tour/" target="_blank" style="color:#93c5fd; text-decoration:underline;">https://aplikasi-perpustakaan.github.io/PPAPP-360-Virtual-Tour/</a></li>
+                <li style="color:#fff;"><span class="mif-camera fg-amber mif-lead"></span><strong>Coverage:</strong> 422 Interactive Nodes &nbsp;|&nbsp; 594 Markers &nbsp;|&nbsp; 7 PPAPP Locations</li>
+                <li style="color:#fff;"><span class="mif-bubbles fg-amber mif-lead"></span><strong>Open for Q&amp;A:</strong> Ready to discuss Issues, Best Practices, Koha/DDC &amp; Virtual Tour Architecture</li>
+              </ul>
+            </div>
+          </div>
+          <div class="m-photo-tile" style="height:400px;">
+            <div class="m-photo-wrap"><img src="../media/report-figures/ppapp_virtual_tour_qr.png" alt="Virtual Tour QR"></div>
+            <div class="m-photo-cap" style="--cap-bg:var(--metro-cobalt);"><span class="mif-qrcode mif-lead"></span>Scan to Launch Live 360° Virtual Tour</div>
+          </div>
+        </div>
+        <div class="dark-slide-num">29 / 29</div>
+      </section>
+
+    </div>
+  </div>
+
+  <div class="notes-drawer" id="notesDrawer">
+    <h4>Speaker Notes (Presenter Cue)</h4>
+    <p id="notesText"></p>
+  </div>
+
+  <div class="grid-modal" id="gridModal">
+    <div style="display:flex; justify-content:space-between; align-items:center;">
+      <h2 style="margin:0; color:#fff; font-size:22px;">Metro Slide Navigator (Click any tile to jump)</h2>
+      <button class="p-btn" onclick="toggleGrid()">Close (G / Esc)</button>
+    </div>
+    <div class="overview-cards" id="overviewCards"></div>
+  </div>
+
+  <div class="presenter-bar">
+    <div style="display:flex; align-items:center; gap:10px;">
+      <button class="p-btn" onclick="prevSlide()"><span class="mif-arrow-left"></span> Prev</button>
+      <span id="slideCounter" style="min-width:64px; text-align:center; font-weight:700;">1 / 29</span>
+      <button class="p-btn" onclick="nextSlide()">Next <span class="mif-arrow-right"></span></button>
+      <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+    </div>
+    <div id="slideTitleBar" style="color:#aaa; font-weight:600;">Title Slide</div>
+    <div style="display:flex; align-items:center; gap:8px;">
+      <button class="p-btn" id="notesBtn" onclick="toggleNotes()"><span class="mif-file-text"></span> Notes (N)</button>
+      <button class="p-btn" onclick="toggleGrid()"><span class="mif-apps"></span> Grid (G)</button>
+      <button class="p-btn" onclick="toggleFull()"><span class="mif-enlarge"></span> Fullscreen (F)</button>
+    </div>
+  </div>
+
+  <script>
+    const slides = Array.from(document.querySelectorAll('.slide'));
+    const stage = document.getElementById('stage');
+    const viewport = document.getElementById('viewport');
+    const counter = document.getElementById('slideCounter');
+    const titleBar = document.getElementById('slideTitleBar');
+    const progressFill = document.getElementById('progressFill');
+    const notesDrawer = document.getElementById('notesDrawer');
+    const notesText = document.getElementById('notesText');
+    const notesBtn = document.getElementById('notesBtn');
+    const gridModal = document.getElementById('gridModal');
+    const overviewCards = document.getElementById('overviewCards');
+    let current = 0;
+
+    function scaleStage() {
+      const vw = viewport.clientWidth - 24;
+      const vh = viewport.clientHeight - 20;
+      const scale = Math.min(vw / 1280, vh / 720);
+      stage.style.transform = `scale(${scale})`;
+    }
+
+    function buildOverview() {
+      overviewCards.innerHTML = '';
+      slides.forEach((sl, idx) => {
+        const card = document.createElement('div');
+        card.className = 'ov-card' + (idx === current ? ' current' : '');
+        card.innerHTML = `<div class="ov-num">Slide ${idx + 1}</div><div class="ov-title">${sl.dataset.title || ''}</div>`;
+        card.onclick = () => { showSlide(idx); toggleGrid(false); };
+        overviewCards.appendChild(card);
+      });
+    }
+
+    const STORAGE_KEY = 'iml310_active_slide';
+
+    function getSavedSlideIndex() {
+      const m = window.location.hash.match(/^#(?:slide=)?(\d+)$/i);
+      if (m) return Math.max(0, Math.min(slides.length - 1, parseInt(m[1], 10) - 1));
+      try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        if (saved !== null && !Number.isNaN(parseInt(saved, 10))) {
+          return Math.max(0, Math.min(slides.length - 1, parseInt(saved, 10)));
+        }
+      } catch (e) {}
+      return 0;
+    }
+
+    function showSlide(idx) {
+      current = Math.max(0, Math.min(slides.length - 1, idx));
+      slides.forEach((s, i) => s.classList.toggle('active', i === current));
+      counter.textContent = `${current + 1} / ${slides.length}`;
+      titleBar.textContent = slides[current].dataset.title || '';
+      progressFill.style.width = `${((current + 1) / slides.length) * 100}%`;
+      notesText.textContent = slides[current].dataset.note || '';
+      try { localStorage.setItem(STORAGE_KEY, String(current)); } catch (e) {}
+      const targetHash = `#slide=${current + 1}`;
+      if (window.location.hash !== targetHash) {
+        try { history.replaceState(null, '', targetHash); } catch (e) { window.location.hash = targetHash; }
+      }
+      if (gridModal.classList.contains('open')) buildOverview();
+    }
+
+    function nextSlide() { showSlide(current + 1); }
+    function prevSlide() { showSlide(current - 1); }
+    function toggleNotes() {
+      notesDrawer.classList.toggle('open');
+      notesBtn.classList.toggle('active', notesDrawer.classList.contains('open'));
+    }
+    function toggleGrid(force) {
+      const open = typeof force === 'boolean' ? force : !gridModal.classList.contains('open');
+      gridModal.classList.toggle('open', open);
+      if (open) buildOverview();
+    }
+    function toggleFull() {
+      if (!document.fullscreenElement) document.documentElement.requestFullscreen();
+      else document.exitFullscreen();
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight' || e.key === ' ' || e.key === 'PageDown') { e.preventDefault(); nextSlide(); }
+      else if (e.key === 'ArrowLeft' || e.key === 'PageUp') { e.preventDefault(); prevSlide(); }
+      else if (e.key.toLowerCase() === 'n') toggleNotes();
+      else if (e.key.toLowerCase() === 'g') toggleGrid();
+      else if (e.key.toLowerCase() === 'f') toggleFull();
+      else if (e.key === 'Escape' && gridModal.classList.contains('open')) toggleGrid(false);
+    });
+
+    window.addEventListener('hashchange', () => {
+      const target = getSavedSlideIndex();
+      if (target !== current) showSlide(target);
+    });
+    window.addEventListener('resize', scaleStage);
+    scaleStage();
+    showSlide(getSavedSlideIndex());
+  </script>
+</body>
+</html>

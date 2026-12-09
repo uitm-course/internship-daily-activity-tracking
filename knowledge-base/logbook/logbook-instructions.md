@@ -305,7 +305,7 @@ Based on the [attendance report](file:///D:/_ASSISTANTS/COURSES/SEM_5/IML310/INT
 | 11 | 10/08/2026 | Monday | Unit Sirkulasi | PUSAT |
 | 12 | 11/08/2026 | Tuesday | Unit Sirkulasi | PUSAT |
 | 13 | 12/08/2026 | Wednesday | Promosi @ Sek Keb Permatang Pasir (AM) / Unit Sirkulasi (PM) | LUAR / PUSAT |
-| 14 | 13/08/2026 | Thursday | Bahagian Teknologi Maklumat — Pembangunan 'Luna Dashboard' | PUSAT |
+| 14 | 13/08/2026 | Thursday | BPPM — Unit Sirkulasi & Rujukan | PUSAT |
 | 15 | 14/08/2026 | Friday | BPPM — Unit Rujukan & Bahan Bersiri | PUSAT |
 | 16 | 15/08/2026 | Saturday | BPPM — Perpustakaan Kanak-Kanak & Kaunter Hujung Minggu | PUSAT |
 | **Week 4** | | | | |

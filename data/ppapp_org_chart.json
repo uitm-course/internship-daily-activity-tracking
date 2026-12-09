@@ -9,12 +9,12 @@
   },
   "top_management": {
     "chairman": {
-      "id": "dir_chow",
-      "name": "YAB Tuan Chow Kon Yeow",
+      "id": "dir_mohamad",
+      "name": "YB Dato' Dr. Mohamad bin Abdul Hamid",
       "title": "Pengerusi Lembaga Pengarah PPAPP",
-      "grade": "Ketua Menteri Pulau Pinang",
+      "grade": "Timbalan Ketua Menteri I Pulau Pinang",
       "department": "Lembaga Pengarah",
-      "image": "extracted_staff_pictures/YAB CHOW KON YEOW.jpg"
+      "image": "extracted_staff_pictures/YB DATO DR MOHAMAD BIN ABDUL HAMID.png"
     },
     "deputy_chairman": {
       "id": "dir_heng",

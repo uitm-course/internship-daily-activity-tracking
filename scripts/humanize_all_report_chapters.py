@@ -75,7 +75,7 @@ def main():
     # -------------------------------------------------------------
     payload["sections"][10]["paragraphs"] = [
         "Penang Public Library Corporation, called PPAPP for short, is operating as a statutory state body that is providing free books, free internet access and lively reading activities to everyone living in Penang. State allocations are funding all public services. The main headquarters is sitting in Seberang Jaya on the mainland, where staff are welcoming thousands of children, parents and elderly visitors every week without charging any entrance fees.",
-        "This institution is carrying a rich history that was beginning in 1816 when British officers were opening the Prince of Wales Island Library along Farquhar Street in George Town. It is older than two centuries. Later in 1973, Penang state law was establishing it as a free public corporation, whereby administrators were moving the headquarters to Seberang Jaya so delivery vans are transporting books easily across all five districts."
+        "This institution is carrying a rich history that was beginning in October 1816 when British officers were founding the Prince of Wales Island Library in Penang before opening it to the public in January 1817, though wartime losses left the earliest site unconfirmed. Later in 1973, Penang state law was establishing it as a free public corporation based at Dewan Sri Pinang until the 1990s, whereby administrators relocated the headquarters to Seberang Jaya so delivery vans are transporting books easily across all five districts."
     ]
 
     payload["sections"][11]["paragraphs"] = [

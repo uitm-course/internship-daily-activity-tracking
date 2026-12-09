@@ -206,14 +206,14 @@
 ---
 
 #### Day 14 - 13/08/2026 (Thursday)
-- **Department/Unit:** Bahagian Teknologi Maklumat - Pembangunan 'Luna Dashboard'
+- **Department/Unit:** Bahagian Perkhidmatan Perpustakaan dan Maklumat (Unit Sirkulasi & Rujukan)
 - **Operational Location:** PPAPP Seberang Jaya (HQ)
 - **Clock-In / Clock-Out:** 08.30 AM - 05.30 PM
-- **Supervising Personnel:** Encik Hairul Fikri Bin Omar
+- **Supervising Personnel:** Cik Ummil Khairiah binti Azhar, Puan Norma Binti Abdullah @ Omar
 
 | DATE | EXACT NATURE OF WORK DONE | SUPERVISORS REMARKS |
 | :--- | :--- | :--- |
-| **13/08/2026**<br>*Thursday* | On Thursday morning, I was receiving new book delivery crates at Unit Sirkulasi & Rujukan sent down from Unit Pendokumentasian dan Teknikal. I was verifying barcode accession numbers in Koha and was attaching protective plastic covers to books. Next, I was arranging new fiction and non-fiction titles on display stands near the main entrance, where I was ensuring readers notice them immediately. Reflection. In my view, arranging fresh book displays was demonstrating how attractive presentations are encouraging readers to discover exciting stories. | **Verified & Signed**<br>*Encik Hairul Fikri Bin Omar*<br>PPAPP Official Chop |
+| **13/08/2026**<br>*Thursday* | On Thursday morning, I was receiving new book delivery crates at Unit Sirkulasi & Rujukan sent down from Unit Pendokumentasian dan Teknikal. I was verifying barcode accession numbers in Koha and was attaching protective plastic covers to books. Next, I was arranging new fiction and non-fiction titles on display stands near the main entrance, where I was ensuring readers notice them immediately. Reflection. In my view, arranging fresh book displays was demonstrating how attractive presentations are encouraging readers to discover exciting stories. | **Verified & Signed**<br>*Cik Ummil Khairiah binti Azhar*<br>PPAPP Official Chop |
 
 ---
 
